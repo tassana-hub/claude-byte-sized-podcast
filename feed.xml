@@ -7,6 +7,72 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Monday, 30 November</title>
+    <description>Good morning, and welcome to Byte-sized for Monday the thirtieth of November. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, a fresh Japanese seed fund. Tokyo venture firm ANOBAKA has closed its fourth fund at about six billion yen, roughly thirty-eight million dollars. That is modest by Silicon Valley standards, but it matters at home, because seed money is exactly where Japanese founders say the gap is widest. A fourth fund also means its backers have seen enough from the first three to keep writing cheques. Elsewhere on the same list, Scrum Ventures is hiring a senior investor in Tokyo, another small sign that Japanese early-stage teams are growing rather than shrinking. Via The V C Corner.
+
+Second, Asia&#x27;s chipmakers are about to have a very big year. A new industry estimate says global semiconductor sales could nearly double to around one and a half trillion dollars in twenty twenty-six, up from just under eight hundred billion last year, as data centre investment heads past four trillion dollars through twenty twenty-eight. Most of that money flows to companies in Taiwan, South Korea and Japan, from memory to packaging to materials. Strikingly, the forecast holds even after the recent A I sell-off, which wiped about eight trillion dollars off markets in forty-five days. Via The V C Corner.
+
+Third, Samsung is quietly the second-biggest corporate backer of the new A I labs. A C B Insights count finds Nvidia holds stakes in forty-eight of the one hundred and seven so-called neolabs that have together raised more than one hundred billion dollars. Samsung is next, with twenty-two. For a Korean conglomerate, that is a hedge: if one of these labs becomes the next big model maker, Samsung wants to be the one selling it memory. Japanese corporates, by comparison, barely appear on such lists. Via The V C Corner.
+
+And fourth, a small Australian win in space. Adelaide-based Myriota secured a first close of sixty million Australian dollars, about forty million US, for its Series C. It runs low-cost satellite links for industrial sensors in places without mobile coverage, think water tanks, livestock and pipelines. It is a useful reminder that the region&#x27;s space economy is not only rockets; the quieter money is in connecting things on the ground. Via The V C Corner.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, Simon Willison says coding is solved, so now what? The veteran engineer and blogger told Lenny Rachitsky&#x27;s podcast that his job has changed more in the past year than in the previous twenty-seven combined. He describes a state he calls A I mania, getting so carried away building things you do not even need them, and a quieter angst among engineers and mathematicians about what their skills are now for. Two claims stand out. He now thinks prompt injection, the trick of hiding malicious instructions inside content an A I reads, may actually be solvable, which he long thought impossible. And he argues every engineer now needs a marketing co-founder, because building is no longer the hard part; getting anyone to notice is. Via Lenny&#x27;s Newsletter.
+
+Second, the pace is still speeding up. Google DeepMind now projects effective computing power for A I growing at least tenfold a year, combining better algorithms, more investment and faster chips. Separately, the research group METR says the length of software tasks agents can complete is doubling roughly every eighty-nine days. In thirteen months, agents went from one-hour tasks to seventeen-hour tasks. Meanwhile the price of a fixed level of A I performance has been falling about thirteen times a year since twenty twenty-three. Via The V C Corner.
+
+Third, what companies are actually doing with it. Anthropic interviewed fifty-eight companies and found that A I mostly adds output rather than removing jobs; only two had seen it fully replace a role. But people at two-thirds of the companies said they are hiring less because of it, and nine had cut contractors. That is the quiet version of the labour story: not layoffs, but the job ads that never get posted. On the other side of the ledger, big tech and the A I labs have put more than seven and a half billion dollars behind so-called forward deployed engineers, people who sit inside customer companies to get the tools working. American job postings for the role passed seven thousand three hundred in nine months. Via The V C Corner.
+
+And fourth, shopping agents have taste, and it is trust. In more than eleven thousand test runs, a sixteen z found A I shopping agents picked the more trusted seller seventy-two per cent of the time. Better return policies won eighty-six per cent of equal-price contests, and guest checkout let agents finish the purchase in four out of five runs. Tyler Cowen also noted that agent-driven spending on Black Friday was up this year. The lesson for any online seller: your return policy and checkout form are now part of your marketing, because the first reader may be a machine. Via The V C Corner and Marginal Revolution.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, Sierra is now worth thirty billion dollars. The customer service agent company, co-founded by former Salesforce co-chief executive Bret Taylor, raised a one point seven five billion dollar Series F, co-led by Greenoaks and Lightspeed. Customer service has become the clearest place where companies pay real money for A I agents today, and Sierra is the category&#x27;s leader. Also in the week&#x27;s deals: Embo raised a one hundred and ten million dollar seed round led by Andreessen Horowitz to build the brains for humanoid robots, and Marlowe raised a two hundred and seventy-seven million dollar seed for A I cloud infrastructure. Seed rounds of that size would have been unthinkable three years ago. Via The V C Corner.
+
+Second, venture is concentrating at the top. Three firms took just over forty-eight per cent of all American venture fundraising in the first half of this year, as the biggest managers spread into new countries, stages and even health systems; General Catalyst&#x27;s health unit bought an Ohio hospital group for over five hundred million dollars. Even Benchmark, famous for keeping its funds small, has raised a one point two five billion dollar growth fund. The comparison being made is to Wall Street in the nineteen-twenties, when a few houses did everything. For founders, it means more money in fewer hands, and smaller firms competing hard on service. Via The V C Corner.
+
+Third, pitch the investors who have been in your shoes. The V C Corner has built a list of one hundred and fifty-three investors who founded a company before they started writing cheques. The useful part is the method, which you can apply to any list. Check four things before you reach out: their company looked like yours, their stage matches your round, they have invested in the past year, and there is a public route in. Then write the first email to match their story, because someone who sold to a big buyer reads a go-to-market slide very differently from someone who took a company public. Via The V C Corner.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, Britain&#x27;s appetite for A I computing. A new government report says United Kingdom demand for A I computing could reach more than one trillion graphics-chip hours a year by twenty thirty-one, from around thirty-five billion today. The striking number is that about three-quarters of that demand needs to be hosted inside the United Kingdom, for reasons of security, privacy or regulation. That is the sovereign A I argument in a single figure, and it is a template other mid-sized countries, Japan included, are likely to copy when they decide how much computing they must own at home. Via The V C Corner.
+
+Second, can America grow its way out of debt? The economist Justin Wolfers says no, arguing you would need impossible growth of around six per cent a year. Tyler Cowen disagrees, pointing to work co-authored by a former head of the Congressional Budget Office suggesting that an extra half a percentage point of productivity growth a year would bring debt down to about one hundred and thirty-six per cent of national output by twenty fifty-six. The difference comes down to two assumptions: whether faster growth also shrinks the deficit itself, and how high interest rates stay. It matters beyond Washington, because the A I growth story is increasingly being used to justify fiscal choices everywhere. Via Marginal Revolution.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: make self-improvement a group sport. The Do Lectures is launching what it calls the One Per Cent Happier experiment at the end of January, a cohort of one hundred people trying small, unglamorous habits together, a walk with a friend, an earlier night, a phone-free morning. The pitch is that small, frequent, consistent effort beats heroic bursts, and that doing it with others makes it both more fun and more effective. It is a format any community can borrow: a fixed start date, a capped group, a tiny daily action, and accountability built in. Via The Do Lectures.
+
+A second idea: turn a complaint into a canvas. In New York, a potter called Eujue and a community of around two thousand people are filling missing tiles in the subway with small pieces of art. Instead of a maintenance request, each gap becomes an invitation. The underlying move is worth remembering for any event or space you run: find the small, annoying flaw people already notice, and give them permission to fix it beautifully. Via The Do Lectures.
+
+And one for anyone managing A I helpers: Every asked its team how they stay focused while running several agents at once. The best habits were simple. Keep a written list of what is running and where. Run work that tests can check in parallel, and keep work that needs your judgment in one place. And when you come back, ask for a decision list, not a status report. Via Every.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+The investor Li Jin, writing about why technology is not destiny, points to a twenty twenty-five study in the American Economic Review of college students and their use of TikTok and Instagram. Many students said they valued the apps because their friends were on them, yet would actually prefer a world in which nobody used them at all. The researchers call this a product market trap: each person&#x27;s sensible choice keeps alive a market that everyone would collectively rather leave. Li&#x27;s point is that the same trap will shape A I, and that better technology alone will not get us out of it; that takes new institutions and incentives too. Via Li Jin.
+
+That&#x27;s all for today. Thanks for listening to Byte-sized, have a good start to the week, and I&#x27;ll see you tomorrow.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-30.mp3</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-30.mp3" length="4063104" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Week in review, 29 November</title>
     <description>Good morning, and welcome to Byte-sized, the week in review for the week of the twenty-third of November. It is Sunday the twenty-ninth, and we have six sections, so settle in. As always, we start in Japan and the Asia Pacific.
 
@@ -1945,64 +2011,6 @@ That&#x27;s Byte-sized for today. Thanks for listening, and see you tomorrow.
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-24.mp3</guid>
     <pubDate>Sat, 24 Oct 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-24.mp3" length="3044736" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Friday, 23 October</title>
-    <description>Good morning, and welcome to Byte-sized for Friday, the twenty third of October. Six sections today, and we begin, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, a social app that is booming in Japan and South Korea. Setlog is less than a year old and already has around ten million users. It prompts you to record a two second clip every hour, then stitches the day into a short day in the life video that you share only with chosen groups of friends. No editing is allowed, so what people see is your actual day, not your highlight reel. Scan Club reads it as a sign that online social life keeps shrinking from public feeds towards small, trusted circles, and a reminder to look beyond North America for what might arrive next. Via Scan Club.
-
-Second, the C S I S Japan Chair has rounded up its recent work. The themes are telling: how Japanese elite opinion is shifting on nuclear weapons, what Prime Minister Takaichi&#x27;s approval ratings mean for her second year in office, the implications of Japan&#x27;s new national intelligence bureau, food security with a fresh look at rice, and the potential for American and Japanese cooperation in creative industries. It also highlights discussions on Japan as a maritime power facing China. If you are talking to government people about Japan, those are the live conversations. Via C S I S.
-
-Now, over to AI and tech.
-
-Section two, AI and tech.
-
-First, the story of the week for anyone who runs a website. Two critical flaws in P H P, the language behind roughly seventy per cent of the web, were found with help from an OpenAI model, and patches have now been pushed. The bugs are around a decade old and let attackers take over servers without logging in. The American National Security Agency has urged anyone who cannot patch immediately to take systems offline, and government sites in Finland, Germany and the Netherlands did just that. Cloudflare says early attacks are emerging, and OpenAI says more significant finds are still being fixed. The lesson: old code is more fragile than anyone assumed, and AI is now finding the holes faster than people can. Via The Rundown A I and T L D R.
-
-Second, Anthropic has launched Claude Duet, a personal agent app that can act on your behalf around the clock, even when your devices are off. It carries over memory and connectors from Claude, and can check out through Shop Pay and Stripe&#x27;s Link using one time virtual cards. Anything involving deleting, paying or sending a message needs your sign off first. It is rolling out in waves to waitlisted American Pro and Max subscribers. Via The Rundown A I.
-
-Third, OpenAI has acquired Orchestra Bio, a platform that helps biopharma teams coordinate drug development, and will fold it into its life sciences effort to build agents that connect scientific discoveries to clinical studies and regulatory work. Separately, OpenAI is selling its models and Codex through Google Cloud. Via T L D R and The Rundown A I.
-
-Fourth, a quick one for software teams. Blacksmith, a continuous integration platform, hit a one billion dollar valuation after a sixty six million dollar round led by Sequoia, just two months after its previous raise. Its revenue has grown seventeen fold as A I coding agents generate more code that needs building and testing. Via T L D R.
-
-Now, over to start-ups and venture.
-
-Section three, start-ups and venture.
-
-First, fintech funding is concentrating. Globally it fell twenty one per cent year on year to ten point six billion dollars in the third quarter, while deal count dropped thirty one per cent to its lowest level since at least twenty eighteen. Investors are favouring payments, stablecoin rails and agentic commerce, and asking everyone else for proof of durable demand. In that climate, Ramp, fresh from raising one point eight five billion dollars at a sixty billion dollar valuation, has applied for a national trust bank charter in the United States. Via T L D R.
-
-Second, Europe keeps minting big rounds. Legal A I company Legora raised five hundred and fifty million dollars at an eight point eight billion dollar valuation, and the finance planning firm Pigment raised two hundred and fifty million in a Series E led by the European Union&#x27;s Scaleup Europe Fund. Also, Yann LeCun and Mistral&#x27;s Arthur Mensch backed Enact Intelligence&#x27;s thirty million dollar pre seed, said to be Switzerland&#x27;s largest. Via Sifted.
-
-Third, Salesforce has agreed to buy the customer engagement platform Braze for about five point six six billion dollars in cash, and Braze shares jumped more than fifty per cent. Via T L D R.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, Britain&#x27;s competition regulator has proposed much lower fees and fewer technical restrictions for companies that want to use the iPhone&#x27;s contactless payment technology, a direct attempt to loosen Apple&#x27;s grip on tap to pay. Via T L D R.
-
-Second, big banks are now industrial policy players. JPMorgan says it has invested five billion dollars of its own equity in companies tied to American national security, across advanced manufacturing, energy, supply chains and defence technology, on top of around two hundred and thirty billion dollars financed through its wider initiative. Expect more of this kind of private capital lining up behind government priorities. Via T L D R.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing. Two ideas worth stealing.
-
-First, from Scan Club, the unusual power of a pinned post. A court has ordered an influencer to pin a public apology to the top of her feeds for three and a half years after losing a defamation case. Whatever you think of the case, it shows how valuable that top slot is, and how it can be both an asset and a liability. The takeaway: treat whatever sits first on your page, your community space or your event site as your most valuable real estate, and choose it deliberately. Via Scan Club.
-
-Second, from Skift, a lesson in community resilience. Attendees of the Grace Hopper Celebration, an event that was cancelled, are rallying to create new programmes of their own. When an official gathering disappears, the community can still build one. One idea worth stealing: keep a small group of members who could run the event without you. Via Skift.
-
-Finally, section six, one interesting thing.
-
-From Why Is This Interesting, a Japanese car with a lesson in restraint. Toyota&#x27;s Century, first built in nineteen sixty seven, is a limousine favoured by Japan&#x27;s boardrooms, ministries and the Imperial household. It is now a standalone brand and, from twenty twenty eight, will be sold in America through a small group of Lexus dealers. The current model is hand finished, with a phoenix badge that takes six weeks to carve and black paint sanded by hand three times. The writer&#x27;s point is that the product is the absence of friction, and that Toyota is attempting something rare: to export restraint at a serious premium.
-
-That&#x27;s Byte-sized for today. Thanks for listening, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-23.mp3</guid>
-    <pubDate>Fri, 23 Oct 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-23.mp3" length="2725056" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
