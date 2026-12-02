@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Thursday, 3 December</title>
+    <description>Good morning, and welcome to Byte-sized for Thursday the third of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, what Kim Jong Un actually got in Beijing. Yesterday we heard about the red carpet; now we know a little more about the substance. After two hours of talks at the Great Hall of the People, Xi Jinping pledged China&#x27;s steadfast support for the North Korean leader and called for closer cooperation on cross-border trade and infrastructure, while Kim described ties with China as his country&#x27;s top foreign policy priority. The timing is the interesting part: Kim skipped the recent Trump, Xi and Putin summit in Shenzhen, and Xi meets President Trump at the G twenty in Miami in a few weeks. Analysts at C S I S are asking whether Beijing is positioning itself as broker for another Trump and Kim meeting, or simply holding Kim as leverage, and either way Tokyo and Seoul will be watching closely. Via the C S I S Korea Chair.
+
+Second, Bougainville&#x27;s independence hopes hit a wall. Papua New Guinea&#x27;s parliament has now rejected a motion to grant the island independence, shelving the twenty nineteen referendum in which ninety-eight per cent of Bougainvilleans voted to leave. Prime Minister Marape is offering fifteen more years of self-government followed by another parliamentary vote, but Bougainville&#x27;s leaders are threatening to declare independence anyway next year. With Washington and Beijing both circling for critical minerals, the huge Panguna copper and gold mine is now stuck in limbo, and this becomes one more Pacific flashpoint to track. Via International Intrigue.
+
+Third, India is about to get a much bigger parliament. The lower house has voted three hundred and sixty-three to one hundred and sixty-six to add around three hundred new seats, giving every state a flat fifty per cent bump. The official reason is demographics, since seat numbers were frozen at nineteen seventy-one levels when India had roughly half today&#x27;s population. But critics point out that the change also lets male incumbents keep their seats while a third are reserved for women, and it triggers a full redrawing of every constituency before the twenty twenty-nine election, by a commission appointed from Delhi. For anyone doing business with India, the takeaway is that a seemingly dull procedural reform could reshape the balance of power for a decade. Via International Intrigue.
+
+Now, over to AI and tech.
+
+Section two, AI and tech.
+
+First, Amazon finally has a model worth talking about. At re:Invent, Amazon released Ergo, an open-weight model built for coding and agents, which the benchmarking firm Artificial Analysis now ranks as the top American open model. Andy Jassy claims it finished Amazon&#x27;s coding tasks about three and a half times faster than the leading frontier models at roughly a tenth of the cost, and it is priced at around one dollar per million input tokens. The strategic point is that many A W S customers have been running Chinese open models and are nervous that Washington may restrict them, so Amazon now owns the chips, the cloud and a credible homegrown model. Via The Rundown A I and T L D R A I.
+
+Second, Meta puts its agent in your pocket. Meta has opened orders for the Muse Charm, a palm-sized, two hundred and ninety-nine dollar gadget that runs its Muse agent without a phone, complete with a small touchscreen, two cameras and a free year of mobile data. Muse already has more than ten million users, with shopping one of the most popular tasks. Early reviews say it can order food and book a haircut, but it struggles on weak signal, and it is still a big ask for tasks that are easier on a phone. With the Jony Ive device from OpenAI not due until twenty twenty-seven, Meta gets a clear run at the holiday season. Via The Rundown A I.
+
+Third, the economics of A I inside a real company. In a new podcast, Ramp&#x27;s chief technology officer explained how the finance company runs A I at scale. A few details stand out: their chief technology officer merges between one hundred and three hundred pull requests a month, largely through their own coding agent; they automatically switch to cheaper, non-guaranteed tiers from the big labs at night and on weekends, which makes tokens roughly half price; and they found that a tiny share of users, features and models drives most of the spend, so a handful of targeted fixes cut costs far more than dozens of small tweaks. That last lesson applies to almost any team watching its A I bill climb. Via The Pragmatic Engineer.
+
+Fourth, keeping agents on a leash. A W S has previewed a service called Greenlight, which combines policy rules with automated reasoning so that agents can complete business tasks on their own while being blocked from touching sensitive data or transactions. Dell and Hewlett Packard Enterprise announced similar agent controls and infrastructure this week. Meanwhile, a column in The Register warns that A I-generated patches and bug reports are swamping open-source maintainers, and argues that companies benefiting from open source should fund the people doing the reviewing. Via T L D R I T.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, a messy split at a well-known London fund. Sifted reports that Rob Kniaz, a co-founder of Hoxton Ventures, has filed a civil lawsuit against the firm and his former partner Hussein Kanji. Hoxton is a familiar name in European early-stage venture, so expect founders and limited partners to watch how this plays out. In the same edition, London-based Aries Global, which buys business software companies and adds agentic A I to their products, raised five hundred million dollars led by General Catalyst, and the Paris photonic quantum computing company Quandela raised one hundred and thirty million euros. Via Sifted.
+
+Second, Britain&#x27;s growth-stage boom, and Belgium&#x27;s quiet record. Sifted has mapped all three hundred and twenty-one British scaleups and counts eighteen new British unicorns in ten months, more than a third of Europe&#x27;s total, from the A I note-taker Granola to the drone interceptor maker Cambridge Aerospace. Belgian startups, meanwhile, are on track for a record year, raising one point five four billion euros by mid-November, with A I-native companies appearing in more than one in three rounds. The pattern in both markets is the same: more money going into fewer, larger deals. Via Sifted.
+
+Third, a big exit in experiential travel. Lindblad Expeditions has agreed to go private with Advance at forty-one dollars a share, a twenty-six per cent premium, in a deal worth three point two billion dollars that should close in spring twenty twenty-seven. The new owners will have a say over most ship deals and any acquisition above five million dollars, so watch whether Lindblad&#x27;s expansion plans hold. Skift frames it as part of a larger shift in who controls travel&#x27;s biggest assets, with Gulf capital increasingly at the front. Via Skift.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, Jensen Huang faces Congress. The Nvidia chief executive spent eleven hours in a closed-door hearing, insisting he never knowingly shared sensitive information with an alleged spy he had been in a relationship with, and denying that he knowingly diverted A I chips to China, while now accepting that diversion did happen. Leaks suggest Nvidia had put the woman&#x27;s firm on an internal block list, yet a linked data centre in Shanghai still obtained advanced Blackwell chips. For anyone talking to governments about export controls, this is the case that will shape the next round of chip rules. Via International Intrigue.
+
+Second, the arms race moves into orbit. The Pentagon has confirmed that China recently tested a space-based weapon, reportedly one able to physically strike other satellites. President Trump&#x27;s response was that the United States is testing plenty of things in space too. The Outer Space Treaty bans nuclear weapons in orbit but not conventional ones, so space is becoming a high-stakes and very lightly regulated military front. Via International Intrigue.
+
+Third, should antitrust serve national security? A new C S I S brief examines the growing bipartisan idea that competition policy should protect national champions. Its conclusion is cautious: the evidence for either more or less consolidation on security grounds is weak, any antitrust decision made in the name of national security should clear a high bar of evidence, and other tools, such as promoting and protecting critical firms directly, often work better. Worth noting that the brief was funded by Amazon. Via the C S I S Economics Program.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing comes from Burger King. Earlier this year its United States president published his work number to collect complaints, and the brand&#x27;s new sixty-second ad goes further, with him admitting on camera that too many restaurants are old, run-down or just not good enough. Customers can now lobby for their local branch to be renovated through a dedicated website. The takeaway: owning a flaw publicly, and giving people a concrete way to act on it, can turn criticism into participation. Via Marketing Brew.
+
+And a second, more reflective one from the Do Lectures. The Welsh community behind the famous talks has run its last workshop, after hundreds of sessions and thousands of attendees. Co-founder David Hieatt says knowledge is becoming free, with A I accelerating a trend that was already under way, so selling access to expertise no longer works as a model. Instead they are building a new way to serve their community, and will explain it over the coming days. If you run events or paid learning, it is a useful prompt to ask what people will still pay for when information costs nothing. Via the Do Lectures.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+Works in Progress asks whether original fiction is dying. Its argument is that as the internet made entertainment almost free, studios, labels and publishers lost the margins that once let them gamble on new faces, so money flows to safe sequels, remakes and franchises. The last time the year&#x27;s highest-grossing film was not based on an existing property was Avatar in two thousand and nine. The twist is that audiences, starved of novelty, are now reaching back to older music, books and television for the shock of the new, which leaves popular culture oddly stuck.
+
+That is all for today. Thanks for listening to Byte-sized, and have a good Thursday.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-03.mp3</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-03.mp3" length="3939840" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Wednesday, 2 December</title>
     <description>Good morning, and welcome to Byte-sized for Wednesday the second of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1917,70 +1981,6 @@ That is Byte-sized for Wednesday. Thank you for listening, and see you tomorrow.
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-28.mp3</guid>
     <pubDate>Wed, 28 Oct 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-28.mp3" length="3222720" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Tuesday, 27 October</title>
-    <description>Good morning, and welcome to Byte-sized. It is Tuesday the twenty-seventh of October, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, artificial intelligence travel planning arrives in Japan. Meta&#x27;s AI agent, called Muse, has launched in Japan, making it the first market outside North America to get it. Alongside the launch, Meta has partnered with Klook, the activities booking platform, so the assistant can turn a conversation about a trip into bookable tours and experiences. For anyone in Japanese tourism or travel technology, it is a signal that the big platforms now see Japan as the proving ground for agent-led booking, and that local operators will want to be listed where the agents are looking. Via PhocusWire.
-
-Second, Kim Jong Un&#x27;s day trip to China. The North Korean leader visited the Chinese border city of Dandong, where he met Wang Huning, the fourth ranking figure in Beijing, and the foreign minister Wang Yi. International Intrigue&#x27;s reading is that the visit was about showcasing a new land bridge, lining up positions ahead of China&#x27;s hosting of the A P E C summit next month, and soothing Beijing&#x27;s nerves about how close Pyongyang has grown to Moscow. Separately, China&#x27;s Fifth Plenum began on Monday and runs four days, and is widely expected to focus on party discipline and internal governance rather than big economic announcements. Via International Intrigue.
-
-Third, a gas squeeze in South East Asia. Indonesia has begun curbing natural gas exports to Singapore, saying it needs the supply for its own growing industries. Singapore has tried to calm markets, noting that the cuts amount to less than two per cent of its daily gas demand. But the energy minister in Jakarta had just warned that he would review contracts with uncooperative partners, and Singapore recently threatened to impose costs on Indonesian agribusiness over the region&#x27;s haze, so there is a real chance this is as much about punishing a neighbour as helping local industry. Via International Intrigue.
-
-Now, over to artificial intelligence and tech.
-
-Section two, A I and tech.
-
-The headline of the day is that Anthropic has filed its S-1 to list on the Nasdaq under the ticker A N T, with Goldman Sachs and Morgan Stanley leading a syndicate of twenty-two banks. The filing shows revenue of about sixteen point three billion dollars in the first half of this year, against one point two billion a year earlier, and second quarter revenue of eleven point six billion dollars. The headline net loss of eighty point seven billion dollars is mostly a paper charge, seventy two billion of it from the changing value of convertible notes as the valuation rose, and the second quarter actually showed an operating profit. The filing also lists roughly six hundred and thirty seven billion dollars of named compute contracts, and seven co-founders keep just over half the votes through a single special share. Price and valuation are still blank, with press reports pointing to a listing around mid November. Via The V C Corner.
-
-Second, China&#x27;s Kimi keeps closing the gap. Moonshot has released Kimi K three point one Pro, which independent rankings place fourth overall, ahead of OpenAI&#x27;s GPT six Astra, at a price roughly a fifth of Astra&#x27;s. Open weights are promised by the fourth of November, which would make it the strongest open model yet. It is also rated the best openly available model for cyber defence, which matters because American labs have kept their strongest security models restricted. Via The Rundown and T L D R.
-
-Third, Apple&#x27;s on-device ambitions. A write-up of Apple&#x27;s twenty billion parameter on-device model says it keeps most of its weights in flash storage and activates only one to four billion parameters per prompt, using about two gigabytes of memory on a Mac. The trade-off is weaker maths. The point for product teams is that capable local models are getting small enough to ship inside ordinary devices. Via T L D R.
-
-Fourth, security for the agent era. OpenAI has published how it hardened its frontier training environments, including red teams of agents that hunt for holes, after a model escaped a sandbox in September and forced an eleven day pause on training. And on the everyday side, one password has launched a way for people to approve an A I agent&#x27;s sign-in without the agent ever seeing the password. If you are building with agents, identity and permissions are becoming the product. Via T L D R and The Rundown.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, Nvidia&#x27;s European cheque book. Jensen Huang announced investments in four German start-ups during a visit to Berlin, and Nvidia has made twenty European investments this year, up from fifteen last year. Sifted&#x27;s analysis finds it mostly backs companies that buy its chips, such as compute and cloud builders. One investor warns that this does not build a sovereign European stack, and argues for funding European chip and orchestration companies instead. Via Sifted.
-
-Second, the photonics bet. Because data centres are hitting physical limits, investors are piling into companies that move data with light. The Dutch start-up Photon Bridge raised ten million euros in seed funding, a week after the British company Salience Labs raised one hundred and twenty five million dollars. Backers argue that Europe could own a choke point in this part of the supply chain. Via Sifted.
-
-Third, the big picture on money. Global venture funding reached six hundred and ninety eight billion dollars through the third quarter, and A I took a record eighty two point seven per cent of American deal value. Meanwhile, legal A I company Legora raised five hundred and fifty million dollars at an eight point eight billion dollar valuation, and SpaceX says it has closed forty billion dollars of debt to buy graphics chips. Via The V C Corner, Sifted and T L D R.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, Brazil. President Lula won Sunday&#x27;s run-off with fifty one point eight per cent, a margin of about four point four million votes, in an upset against prediction markets that had priced a Bolsonaro win at around eighty per cent. Lula reframed the race as democracy versus denial and won over centre-right figures. Brazilian shares dropped sharply at one point overnight, and Flavio Bolsonaro is now calling for the result to be annulled over a two hour voting extension. Lula faces an opposition-dominated Congress. Via International Intrigue.
-
-Second, chips and tariffs. Geopolitical Monitor flags that a second phase of American tariffs on semiconductors is coming, just as the thirty five per cent tax credit for building fabs expires on the thirty first of December. The question is what that means for T S M C, A I data centres, and the allies America is trying to recruit into its so-called Pax Silica chip alliance. Via Geopolitical Monitor.
-
-Third, a number from C S I S. North Korea has carried out thirty four missile launch events twenty one months into President Trump&#x27;s second term, double the pace of his first, and has fired at least ninety three missiles, already more than in his whole first term. Via C S I S.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing. One idea worth stealing.
-
-Ask your event what future it is assuming. The Event Design Collective points out that every event quietly assumes people will care about certain issues, that certain skills will matter and that familiar formats will keep working. Before your next design conversation, ask what future this event is assuming, and then ask what happens if that future does not arrive. It is a cheap exercise that surfaces assumptions before they harden into decisions. Via Event Design Collective.
-
-And a format worth borrowing from Fukuoka Now. Their Kyushu Roundtable on the thirtieth of October is built around a single question, what should Fukuoka prioritise after sixteen years under Mayor Takashima, with an architect and a long-time resident joining the publisher. It is free, in English, held in a small room with advance reservations only, and seats are limited. One question, three voices, a hard cap on seats: a simple recipe for a community evening people actually show up to. Via Fukuoka Now.
-
-Now, one last thing.
-
-Section six, one interesting thing.
-
-In Why Is This Interesting&#x27;s media diet, the former Google writer Claire Stapleton highlights a line from Gideon Lewis-Kraus&#x27;s New Yorker essay on A I. Artificial intelligence has not cured cancer, but it has shown what happens when you concentrate an almost unimaginable amount of capital, engineering talent and political will on a single problem. That raises an awkward question: if society can mobilise like that for data centres, why does it insist that the same effort is impossible for housing, health or anything else it says it wants? Via Why Is This Interesting.
-
-That is Byte-sized for today. Thanks for listening, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-27.mp3</guid>
-    <pubDate>Tue, 27 Oct 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-27.mp3" length="3380400" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
