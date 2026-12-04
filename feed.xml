@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Saturday, 5 December</title>
+    <description>Good morning, and welcome to Byte-sized for Saturday the fifth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, Japan&#x27;s largest power generator has been hacked. JERA, Japan&#x27;s biggest power generation company, has disclosed that an unauthorised party got into its data. The exposed material includes business partner information and an undisclosed number of email addresses, but no payment details, and JERA says there was no impact on operations. It lands in a week when Foxconn confirmed a server breach under a fifteen million dollar extortion demand, and when Britain announced plans to ban hospitals, schools and power plants from paying ransoms at all. For anyone talking to Japanese infrastructure or enterprise clients, supplier and partner data is clearly now the soft underbelly. Via T L D R Information Security.
+
+Second, another round of American tariffs for Southeast Asia. The United States Trade Representative has accused fourteen trading partners of structural overcapacity in manufacturing and proposed new tariffs under Section three oh one. Vietnam faces up to thirty-five per cent, falling to twenty if it signs a trade deal, and that deal is widely expected this month. Singapore is the striking case. It is the only country in the region with a free trade agreement with the United States, and it actually runs a trade deficit with America of about twenty-seven billion dollars, yet the report claimed a surplus of the same size. Singapore&#x27;s foreign minister called it sloppy staff work, and Prime Minister Lawrence Wong called the tariffs misguided and wrong. The quieter story is diversification: Canada has wrapped up trade deals with the Association of Southeast Asian Nations and with the Philippines, Indonesia has signed with the European Union, and Manila and Jakarta have formally begun joining the Comprehensive and Progressive Trans-Pacific Partnership, the trade pact Japan did so much to keep alive. Via the C S I S Southeast Asia Program.
+
+Third, a Japanese travel company goes shopping. Adventure, the Japan-based online travel agency, is expanding into Korea and India with two acquisitions. It expects the deals to add roughly six hundred and eighty million dollars in annual bookings, taking its total to about one point one billion. It is a useful example of a Japanese mid-cap using acquisitions rather than organic growth to go regional, at a time when inbound and outbound Asian travel are both booming. Via PhocusWire.
+
+Fourth, China&#x27;s open models keep coming. Alibaba has released Qwen 4, including a version with around thirty-five billion parameters that only uses about four billion at a time, built to run on phones and laptops with a context window of a million tokens. MiniMax has launched M4, and claims it can serve around three times as many users on Huawei chips as a rival model can on Nvidia&#x27;s top hardware. Yet there is a twist: DeepSeek has published a policy saying it may stop releasing the weights of its most powerful models if they prove as risky as the leading American ones, citing cyberattacks. The era of free, frontier-grade Chinese models may not last for ever. Via T L D R A I and The Rundown A I.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, the encryption alarm. Apple, Google, OpenAI, Anthropic and others have jointly urged organisations to move to quantum-resistant encryption as soon as possible. This follows a statement from three American security agencies that A I labs had disclosed findings affecting some of the cryptography in use today. Nothing has actually been broken, the standard that protects banking and websites has not been cracked, and officials say there is no immediate or widespread threat. But Britain&#x27;s cyber agency called the findings new and valid, and Cloudflare has pulled forward its own upgrade deadline from twenty twenty-nine to twenty twenty-seven. For ordinary users, the fix will arrive quietly through software updates. For any organisation with long-lived sensitive data, this should now be on the board&#x27;s risk register. Via The Rundown A I, T L D R and Sifted.
+
+Second, A I systems have become the hottest target for attackers. Amazon&#x27;s network of decoy servers recorded about an eight-fold increase in exploit attempts against A I systems between the first and third quarters of this year, compared with less than double for other technology. The time for a new exploit to reach one of those decoys has fallen from nearly twenty hours in twenty twenty-four to under two hours. Attackers are using agents too: one gang used open-source A I agents to probe twenty-six payment providers at roughly three dollars per target, breaching eight and stealing more than seven hundred thousand card numbers. Perplexity has written up how it fended off a similar autonomous attacker. The defences that worked were old-fashioned ones, such as blocking requests to internal addresses and spotting throwaway accounts that share the same details. Via T L D R A I and T L D R Information Security.
+
+Third, a small tip worth five minutes of your weekend. Rowan Cheung of The Rundown suggests building an About Me file you own: ask your usual A I assistant to write a document about you, covering your projects, how you like it to talk to you, and what to avoid, then answer its follow-up questions and save the result somewhere you control. Paste it into any new tool and you skip weeks of it getting to know you. With so many new assistants arriving, keeping your context portable is simply sensible. Via The Rundown A I.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, Cognition reaches seventy-eight billion dollars. The company behind the A I software engineer Devin has raised more than three billion dollars at that valuation, just three months after raising at forty-eight billion. The justification is revenue: its annualised run rate has grown from nearly nine hundred million dollars in September to more than one point four billion today, and it is pushing into software security. That is a tripling in value in about half a year. Via T L D R A I and The Rundown A I.
+
+Second, Britain&#x27;s growth-stage boom, and Europe&#x27;s security moment. Sifted reports that British companies between Series B and a stock market listing have raised almost twenty-two billion euros this year, forty per cent of all growth-stage funding in Europe and more than double last year&#x27;s figure. Forty-eight British companies are now worth a billion dollars or more, and twelve crossed that line this year, a record. Meanwhile the secondhand marketplace Vinted is reportedly in talks to raise at a sixteen billion euro valuation, and European cybersecurity start-ups have raised one point seven billion euros so far this year, more than double twenty twenty-four, a figure that will only rise after this week&#x27;s encryption warnings. Via Sifted.
+
+Third, how a top European investor picks deals. Balderton partner James Wise makes only one to three new investments a year. When he does commit, he wants as much of the round as possible, and Balderton leads eighty to ninety per cent of the rounds it joins. This year he wired money the day after a team of former frontier lab researchers legally incorporated their company. He describes illiquidity as a feature, because it gives founders time to ride out bad years, and he is blunt about where he would invest today: cyber, where the problems outnumber the people working on them. Via The V C Corner.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, Jensen Huang&#x27;s second grilling. Nvidia&#x27;s chief executive faced the Senate Banking Committee this week and conceded that computers containing Nvidia chips are being smuggled into China, while saying the company cannot track who ultimately uses them. Senators from both parties were scathing, and the hearing also covered an affair and whether he should have reported it for a security clearance he says he was unsure he still held. President Trump, who personally helped restore him, now says he could very easily change his mind. The Commerce Secretary testifies on the seventeenth of December, and Democrats take over the committee in January. The lasting consequence is likely to be tighter rules on tracking where chips end up, which will touch every A I company and every allied government buying American hardware. Via The Rundown A I and International Intrigue.
+
+Second, why the new tariffs may backfire. A C S I S analysis of the overcapacity findings argues that, apart from China, the fourteen targeted countries are being penalised for practices they largely are not committing. The tariffs would lift the average American tariff rate by about two and a half percentage points, and mostly recreate the emergency tariffs the Supreme Court struck down in February. The author&#x27;s warning is that this makes it harder, not easier, to build a coalition of partners to tackle China, the real driver of global overcapacity. Japan and South Korea, as major allies and manufacturers, should read this one closely. Via the C S I S Economics Program.
+
+Third, Europe&#x27;s nuclear umbrella widens. Denmark and France have signed an agreement to cooperate on nuclear deterrence, including joint exercises and deeper intelligence sharing. International Intrigue reads it as a sign of declining allied trust in American security guarantees, and as a rebuff to Moscow&#x27;s demand that France withdraw its umbrella from its allies. Via International Intrigue.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: flip the room. David Hieatt of the Do Lectures noticed that people kept telling him the real reason they came to his workshops was the other people in the room, while he was doing most of the talking. So he is redesigning the format. Attendees watch a sixty-minute lecture before they arrive. On the day there are no slides, just four questions, one big circle of chairs, and everyone gets a turn to speak. People get to know each other by listening to each other&#x27;s answers. If you run meet-ups or workshops, this is easy to try: move the content to beforehand, and spend the precious time together on conversation. Via the Do Lectures.
+
+And a second: hand out your failures as references. When founders ask James Wise why they should work with Balderton, he gives them his full list, including the companies that stalled and never got off the ground, and invites them to call anyone. It is a powerful trust signal because it is so rare. The same works for any consultancy, agency or community programme: offer prospective clients the people for whom things did not go perfectly, and let them hear how you behaved. Via The V C Corner.
+
+Now, over to our closer.
+
+Section six, one interesting thing.
+
+Eradicating smallpox, the disease that once killed around one child in twenty before their fifth birthday, cost under two billion dollars in today&#x27;s money, roughly the price of a dozen miles of American motorway. Works in Progress tells how it nearly never happened: the World Health Organization&#x27;s own director general expected it to fail, and the budget passed by just two votes. The breakthrough came from a shortage. With too little vaccine in eastern Nigeria, Bill Foege&#x27;s team vaccinated only the contacts surrounding each case, a method called ring vaccination, and stopped outbreaks while vaccinating less than a tenth of the population. Today the savings come to more than ten billion dollars a year, so the whole effort pays for itself every two months. Via Works in Progress.
+
+That&#x27;s all for today. Have a lovely Saturday, and I&#x27;ll see you tomorrow for the week in review on Byte-sized.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-05.mp3</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-05.mp3" length="4349808" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Friday, 4 December</title>
     <description>Good morning, and welcome to Byte-sized for Friday the fourth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1913,70 +1977,6 @@ That is all for today. Thank you for listening, and have a good weekend.
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-30.mp3</guid>
     <pubDate>Fri, 30 Oct 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-30.mp3" length="3056256" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Thursday, 29 October</title>
-    <description>Good morning, and welcome to Byte-sized. It is Thursday the twenty-ninth of October, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, a serious breach at one of Japan&#x27;s biggest internet companies. G M O Internet says an attacker got into its Onamae Desktop Cloud service, which is used by financial traders. The hackers reportedly demanded around fifty million dollars, and G M O shut the service down on the twenty-first of October. Up to twenty-seven thousand servers may be affected, customers have reported unauthorised activity in their trading accounts, and some alleged customer data has now appeared online. The company is verifying the leak, asking users to reset passwords and collecting customer devices to check for malware. For anyone selling cloud or fintech services into Japan, this is the kind of incident that will shape procurement questions for months. Via T L D R.
-
-Second, Japan is leading on nuclear abolition again. A United Nations General Assembly committee has adopted, by majority vote, Japan&#x27;s annual resolution calling for the abolition of nuclear weapons. It is a routine diplomatic ritual in one sense, but in a year of loud nuclear signalling elsewhere, it keeps Tokyo&#x27;s long-standing position on the record. Via the C S I S Nuclear Policy News, citing the Japan Times.
-
-Third, Kim Jong-un has made a surprise weekend visit to the Chinese border city of Dandong, crossing the New Yalu River Bridge. The C S I S Korea Chair held a special podcast on what it means, under the title Bridge to Beijing. Pyongyang edging back towards Beijing, while it also deepens ties with Moscow, is a shift worth watching for anyone with exposure to Northeast Asian security. Via C S I S.
-
-Fourth, Australia says its nuclear-powered submarine plans are on track. Defence Minister Richard Marles said the country remains on course to receive its first submarine from the United States in the early twenty-thirties, which keeps the AUKUS pact, and the wider Indo-Pacific balance it supports, on schedule. Via C S I S Nuclear Policy News, citing Reuters.
-
-Now, over to artificial intelligence and tech.
-
-Section two, A I and tech.
-
-First, Google DeepMind has unveiled Genie 4, its latest world model. It generates photorealistic, interactive environments in real time, now with its own sound, and characters inside the world that can hold live conversations. Scenes stay consistent for up to two minutes, double the last version. A demo showed a simulated humanoid robot playing checkers, which hints at the real ambition: training robots inside generated worlds. It is in research preview for trusted testers, with Google&#x27;s top tier subscribers and partners next. Via The Rundown and T L D R.
-
-Second, Anthropic is moving into drug development. It shared early results with pharmaceutical partners and said it is now running its own programmes, including acquiring Mithril Medicine, a one-person biotech with a muscular dystrophy candidate that showed promise in mice. At one partner, Claude drafted a key regulatory filing in four hours instead of roughly three months. Anthropic&#x27;s own recent filing warns these bets may never generate revenue, but the direction is clear: the frontier labs now want to own scientific outcomes, not only sell tools. Via The Rundown and T L D R.
-
-Third, mathematics. The start-up Axiom has completed the first fully computer-checked proof of the classification of finite simple groups, often described as the longest proof ever written, at around fifteen thousand pages. Dozens of A I agents worked for twenty-four days and produced over forty million lines of code in the Lean proof language. They even caught a false claim in one step and patched it. Via The Rundown.
-
-Fourth, the chip and cash race. Google will put its T P U chips inside Oracle&#x27;s cloud from twenty twenty-seven, the first time a rival cloud will offer them. And Meta has lined up four billion dollars from Nvidia and A M D as part of a ninety-five billion dollar fundraise, with both firms expanding the hardware in its data centres. Via The Rundown and T L D R.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, Lovable. Sifted reports the Swedish vibe-coding start-up is offering employees an eighty million dollar cash-out at a valuation of thirteen point three billion dollars. Secondary sales like this are a useful signal: the company is rewarding staff without raising a fresh primary round, and investors are still comfortable with that price. Via Sifted.
-
-Second, the Bank of England has ordered a review of Revolut&#x27;s internal controls over new product launches, only months after it won its long-awaited U K banking licence. It is a reminder that a licence is the start of scrutiny, not the end. Via Sifted.
-
-Third, funding for hardware and applied A I. London robotics firm Machenta raised forty million dollars in seed funding led by Creandum and Union Square Ventures, and a London A I start-up founded by a former senior police officer has reportedly reached a valuation of around four hundred million dollars, backed by Sequoia and General Catalyst. Via Sifted.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, Russia&#x27;s nuclear signalling. A Russian Pacific Fleet submarine test-fired a Bulava intercontinental missile from the Sea of Okhotsk, and Vladimir Putin oversaw a demonstration of strategic nuclear forces just hours after rare talks with the leaders of Finland and Norway about the war in Ukraine. The lesson is that Moscow is pairing diplomacy with pressure. Meanwhile Paris and London are creating a Nuclear Steering Group to coordinate their deterrents, a quiet sign of Europe thinking harder about its own defence. Via C S I S Nuclear Policy News.
-
-Second, Iran. The head of the U N nuclear agency said there is no sign Tehran has tried to repair or rebuild the facilities damaged in American and Israeli strikes. That lowers short-term risk, but leaves the longer question of inspections unresolved. Via C S I S Nuclear Policy News, citing the Associated Press.
-
-Now, over to community, events and marketing.
-
-Section five, one idea worth stealing.
-
-First, a one-person go-to-market team. A reader shared a workflow in The Rundown: connect Claude to your live pipeline database, and open each morning with a scoreboard of what moved, what is stuck and who needs a touch. Outreach is drafted against a written style rulebook, and the human reviews and sends. The clever part is logging every social post in the same table as its analytics, so the model can rank past posts and spot patterns before drafting the next. The takeaway for any small team is to keep content and results in one place. Via The Rundown.
-
-Second, Marketing Brew looks at Major League Baseball bringing more influencers into ballparks, a reminder that live events can be turned into creator content engines. Via Marketing Brew.
-
-Finally, one interesting thing.
-
-Section six, one interesting thing.
-
-Experimental History tells of a researcher who inserted a hundred deliberate errors into ten psychology papers and asked several A I models to find them. No single model did especially well, but together they caught ninety-three per cent. A second study found both human and A I judges preferred A I peer reviews to those from a paid Harvard service. The author&#x27;s point is that humans were rarely doing that quality control at all, so A I flagging problems is not replacing labour, it is doing labour that never happened. Via Experimental History.
-
-That is Byte-sized for today. Thanks for listening, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-29.mp3</guid>
-    <pubDate>Thu, 29 Oct 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-29.mp3" length="2960496" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
