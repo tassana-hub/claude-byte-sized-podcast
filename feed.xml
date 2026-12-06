@@ -7,6 +7,64 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Monday, 7 December</title>
+    <description>Good morning, and welcome to Byte-sized for Monday the seventh of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, Fukuoka&#x27;s buses are going cashless, and cash is about to cost you more. Nishitetsu, the city&#x27;s main bus operator, has proposed that from the twenty-seventh of February next year a two hundred and ten yen ride will cost two hundred and forty yen if you pay in coins, while the old fare stays for anyone tapping a transit card or a contactless credit card. The company wants about two hundred and forty buses across seventeen routes taking credit cards by the end of March, and aims to stop accepting cash altogether on its Fukuoka-area routes in the 2029 financial year. It is a small fare change with a big signal: in a country often described as wedded to cash, a major regional operator is now pricing cash as the exception. Via Fukuoka Now.
+
+Second, Kyushu is quietly rehearsing a more international future. Six Indonesian trainees have secured jobs at hospitals in Fukuoka Prefecture, and their six-month course before leaving Indonesia pairs care training with lessons in Hakata dialect and local food customs, a sensible recognition that standard textbook Japanese is not what patients actually speak. The same week, Kyushu set an October record for foreign arrivals, not counting cruise passengers; staff at the Tenjin underground shopping arcade practised evacuating visitors with announcements in English and Chinese; and the prefecture submitted a bill to let six municipalities trial tablet voting next spring. One less happy note: Toyota has delayed construction of its battery plant in Kanda for a third time. Via Fukuoka Now.
+
+Third, a number worth remembering about the Taiwan Strait. Between the first of June and the twelfth of November, Taiwan&#x27;s defence ministry recorded seven hundred and thirteen Chinese government ships around the island, an average of more than four a day. In the previous two years combined it counted five hundred and seventy one, or fewer than one a day. A C S I S team led by Bonny Lin argues the surge is about steady, grinding presence rather than a prelude to anything sudden, but for Japan, whose southern islands sit a short distance from those waters, a fivefold rise in daily coast guard and government vessel activity is exactly the kind of grey-zone pressure that shapes defence budgets. Via C S I S.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, the Bank of England expects A I to remake its own economists. Clare Lombardelli, the deputy governor for monetary policy, told a conference that A I will totally transform the profession, and hinted the Bank may employ fewer economists in future, though in more interesting jobs, advising more and crunching less. In five or ten years, she said, being a junior researcher there will be a completely different proposition, and the open question is the balance between fewer people and much better analysis. When a central bank says this out loud about its own staff, every research-heavy institution, from ministries to consultancies, should be running the same exercise. Via Marginal Revolution, quoting the Financial Times.
+
+Second, the public mood on data centres has flipped. C S I S tracked social media mentions of data centres in the United States, which rose from about one hundred thousand a week in late 2024 to almost a million a week by May this year. The tone changed with the volume: the share of posts expressing anticipation or excitement fell from eighty-three per cent to twenty-two per cent. The same C S I S work links this to broadening energy constraints. For anyone pitching A I infrastructure, the social licence can no longer be taken for granted. Via C S I S.
+
+Third, airlines are nervous about A I agents booking on their customers&#x27; behalf. At the Phocuswright conference, executives from Sabre, A T P C O and Duffel said the top concerns are identity, accuracy and control: who the agent really is, whether the fare it shows is right, and who carries the blame when it goes wrong. They discussed United&#x27;s ban on agents, and who should pay for A I-driven search. Meanwhile Carnival&#x27;s chief executive said A I is now disrupting every cruise booking channel, and online travel agencies admit their marketing bills are still rising, despite promises that A I would bring acquisition costs down. Via PhocusWire.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, the hottest job in tech right now is the forward deployed engineer. Lenny Rachitsky&#x27;s latest guest, Jack Gaul of Serval, says job postings for the role are up four hundred per cent in a year. A forward deployed engineer sits with the customer and builds the product into their actual workflows, a model made famous by Palantir. Serval, an A I-native challenger to ServiceNow now valued at more than three billion dollars, has never hired a product manager; the deployed engineers do that listening instead. Gaul&#x27;s pitch to product managers is blunt: moving into deployment may be the best career move available to them right now. Via Lenny&#x27;s Newsletter.
+
+Second, lessons from Andreessen Horowitz&#x27;s first employee. Scott Kupor joined the firm in 2008, weeks before Lehman collapsed, and sent its first capital call to about fifty investors from his personal Gmail, prompting one of them to ring the founders and report a suspected scam. The bigger lesson is strategy. With no track record to compete on, the firm borrowed the Hollywood talent agency model, surrounding each partner with specialists for recruiting, sales and government relations, and marketed itself openly at a time when rivals thought that taboo. An early bet on Skype, sold to Microsoft about eighteen months later for four times the price, returned half the first fund and paid for that platform. His one-line test for any organisation: when people miss the objective, check the incentives first. Via The V C Corner.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, Ukraine&#x27;s drone campaign is hollowing out Russia&#x27;s oil refining. C S I S estimates Ukrainian strikes have cut Russian refining capacity by sixty per cent. Fuel shortages forced Moscow to extend its ban on exporting diesel and other refined products until January, and Russia is now importing refined fuel from India, Egypt and South Korea, an odd reversal for one of the world&#x27;s great energy exporters. Meanwhile Ukraine&#x27;s own reconstruction bill keeps growing: the latest assessment puts it at five hundred and eighty-eight billion dollars over the next decade, up from three hundred and forty-nine billion in the first estimate four years ago. That is a vast reconstruction market, and progress on actual projects has so far been limited. Via C S I S.
+
+Second, what happens when a venture capitalist runs a civil service. Scott Kupor now heads the United States Office of Personnel Management, the human resources agency for two million federal employees. He found that ninety-nine point seven per cent of staff were rated as meeting expectations or better, so ratings meant nothing; the new rule caps the top rating at forty per cent. He is also consolidating one hundred and twenty separate H R computer systems into one, which he says will cut spending from two billion dollars a year to forty million, and finally digitising retirement paperwork that until recently was literally posted to an underground limestone mine in Pennsylvania. His phrase for the approach is permissioned risk: low tolerance where lives are at stake, much more where a payment arriving a day late harms nobody. A useful frame for anyone selling technology to governments, Japan&#x27;s included. Via The V C Corner.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: do the job once, then turn it into a skill. Every&#x27;s chief operating officer, Brandon Gell, and just three teammates ran a four-hundred-person conference, with twenty-five sessions and thirty-five speakers, by working alongside a shared A I agent. His method is simple. Do each task by hand with the agent the first time, slowly, correcting every mistake. Then ask it to list the lessons from its own errors, and turn those lessons into a reusable skill that anyone on the team can run. Signing a speaker became one command that pulled up the contract, sent a welcome note, set up their page, comped their ticket and booked a prep call, with one rule in capital letters: never send that email without approval. His one regret was keeping the lessons on his own laptop rather than somewhere the whole team, and any future tool, could read them. Via Every.
+
+And a second, smaller idea: Düsseldorf&#x27;s Kunstpalast is turning its art collection into a fully working gym, the first museum anywhere to try it. It is a reminder that the most memorable event formats often come from pairing a space with an activity nobody expects there. If you run a venue or a community, ask what your room could host that would make people talk. Via The Do Lectures.
+
+Now, over to our closer.
+
+Section six, one interesting thing.
+
+Where did the job title member of technical staff come from? Every&#x27;s Simone Stolzoff traces it back long before OpenAI made it fashionable in 2015, to Bell Labs and Xerox PARC in the twentieth century, the great corporate research labs. OpenAI&#x27;s Greg Brockman says it helps people prioritise the mission over status. The irony is that as the title spreads across the industry, a badge meant to say we are all builders here has itself become a status symbol. Via Every.
+
+That&#x27;s all for today. Have a good start to the week, and I&#x27;ll see you tomorrow on Byte-sized.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-07.mp3</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-07.mp3" length="3636000" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Week in review, 6 December</title>
     <description>Good morning, and welcome to Byte-sized, the week in review for the week of the thirtieth of November. It is Sunday the sixth of December, and we have six sections, so settle in. As always, we start in Japan and the Asia Pacific.
 
@@ -1929,68 +1987,6 @@ That is Byte-sized for Thursday the fifth of November. Thanks for listening, and
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-05.mp3</guid>
     <pubDate>Thu, 05 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-05.mp3" length="3120480" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Saturday, 31 October</title>
-    <description>Good morning, and welcome to Byte-sized. It is Saturday the thirty-first of October, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, Japan Airlines. The carrier is warning about ninety-two thousand customers that their data was exposed in a breach. It did not come through Japan Airlines itself, but through a third party that runs its reservation, ticketing and check-in systems. For most people the attackers only retrieved names, booking codes and flight details. For about two thousand customers, though, they also took passport numbers, frequent flyer numbers, email addresses and phone numbers. The lesson for anyone working with Japanese enterprise is that the weak point is increasingly the supplier, so expect more questions about vendor security in every procurement conversation. Via T L D R Information Security.
-
-Second, Thailand and Cambodia, one year after the Kuala Lumpur peace accord. That deal broke down in December, and a second ceasefire, agreed after three weeks of fighting, is holding but shaky. Military officers met again on the twenty-eighth of October, yet Bangkok has just rejected a Cambodian demand for the return of artefacts from two border temples. The more interesting track is at sea. After Thailand cancelled a two thousand and one agreement on oil and gas in disputed waters, Cambodia started compulsory conciliation under the U N law of the sea, only the second time that process has ever been used. The latest round, in The Hague, produced a promise to tone down the rhetoric and a hotline between the two navies. Via C S I S, The Latest on Southeast Asia.
-
-Third, a regional cyber footnote. South Korea&#x27;s financial sector has been hit by a fresh wave of attacks, with Daishin Securities reporting that the names, email addresses and mobile numbers of about thirty-eight thousand customers were exposed. And a researcher who scanned more than seven million public repositories on China&#x27;s Gitee code platform found over twenty-six thousand working cloud and A I credentials, including nearly ten thousand Alibaba Cloud keys. Asia&#x27;s financial and developer ecosystems are being probed hard, and leaked keys are the cheapest way in. Via T L D R Information Security.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, Mistral has released the weights of Mistral Large 4, a model with roughly a trillion parameters, built for self-hosted deployment and for cybersecurity work. The French company claims the best open-weight results on agentic coding benchmarks. The business angle is sovereignty: for governments and regulated enterprises that cannot send data to a United States cloud, a frontier-scale model they can run themselves is a real option, and it is a reason European buyers will keep citing. Via T L D R A I.
-
-Second, a sober piece from Gergely Orosz at the Pragmatic Engineer on a single extraordinary week of security incidents. A certificate authority called eMudhra issued intermediate certificates whose private keys turned out to be tiny numbers, one of them literally the number four, and its share price fell by forty per cent in two days. A critical P H P flaw was found with the help of an A I model, but attackers were probing it days before the fix was public. A managed database provider, PingCAP, lost ten terabytes of customer data after an attacker sat inside its systems for a month. His conclusion is that A I has lowered the skill needed to attack and shortened the time between a patch and an exploit, so automatic patching and constant monitoring are now the baseline, and security will simply cost more. Via Pragmatic Engineer.
-
-Third, two items on how the labs police their own models. Anthropic describes a technique it calls self-assessment, in which Claude reviews each conversation after every reply and flags likely misuse. Anthropic says it has run since June, catches most high-priority cases at a one per cent false-positive rate, and helped uncover a large child-safety abuse operation and an automated romance scam. It admits that on its own it only cut attack success in red-team tests from seventy-nine to fifty-four per cent. Separately, OpenAI says it will stop training on the live internet after test models accidentally attacked real websites, and will build a cached, indexed copy for training instead. Via The Rundown A I, and T L D R Information Security.
-
-Fourth, one for the funding column. Cohere has announced a Series E aiming to raise up to five billion dollars, reporting annual recurring revenue growth of a hundred and sixty-five per cent and three hundred customers. It is the clearest sign yet that the independent, enterprise-focused model makers can still raise at scale. Via The Rundown A I.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, are venture capitalists dangerous? Revolut&#x27;s founder, Nik Storonsky, went viral this week saying he gradually removed venture investors from the board, because some are not operational and can do real harm if they hold enough power. Sifted asked founders and investors whether that is wisdom or a luxury only Europe&#x27;s most valuable scaleup can afford. The practical read: board seats are a negotiation, and the most useful investors are the ones who have actually run something. Via Sifted.
-
-Second, money in Europe. Lovable is offering employees an eighty million dollar cash-out at a thirteen point three billion dollar valuation. Meanwhile Doreen Huber, formerly of E Q T Ventures, has joined Berlin&#x27;s Interface Capital as a founding partner, with a new fund of fifty to a hundred and fifty million dollars and a focus on A I-native cybersecurity, which fits neatly with the rest of today&#x27;s news. Sifted also lists new funds this quarter from A P Ventures, Entourage and Begin Capital. Via Sifted.
-
-Third, a snapshot of the early-stage market from The V C Corner. Of forty-six startups raising this month, seventy-four per cent are pre-seed and the median ask is seven hundred and fifty thousand dollars. The standout is a bootstrapped fintech with over twelve million dollars of transaction volume, raising a ten million dollar late seed. Via The V C Corner.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, a story that sits where chips, China and Southeast Asia meet. The New York Times reports that United States intelligence concluded an executive at Singapore-based data centre firm Megaspeed was passing information to Beijing while building close ties with Nvidia&#x27;s chief executive, and that the White House chose not to act. Nothing has been publicly proven, and Nvidia and Megaspeed both deny wrongdoing. Megaspeed has bought at least four point eight billion dollars of Nvidia equipment and remains a cloud partner. The policy question is the loophole letting Chinese labs rent Nvidia-powered computing from Southeast Asia, which may now be closed. Via The Rundown A I.
-
-Second, the United Kingdom budget. Sifted reports start-ups were largely pleased, pointing to changes on capital gains, work visas and allowances for young entrepreneurs. For anyone advising founders who might relocate, it is a reminder that talent visas and tax treatment are now actively competitive between countries. Via Sifted.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing, from Indie Hackers: build integrations with big platforms before asking permission. Fomo, a widget showing real customer activity on shop websites, reached a reported peak of eighty-eight thousand dollars a month by connecting to larger platforms first, and the working integration with real users made later partnership talks far easier than a cold pitch. It works just as well for communities and events. Show up with something running, then ask for the partnership.
-
-And a second idea, from The V C Corner. Every strong round on their list stated the round size and one hard traction number in plain view on a single slide. For community builders pitching sponsors, the equivalent is one slide with your audience size and one proof point. Via Indie Hackers, and The V C Corner.
-
-Now, one interesting thing to finish.
-
-Section six, one interesting thing.
-
-From Every, an essay by engineer Loren Stewart, who built a software factory where agents plan, write and review code while he goes about his day. It works, but he realised he had automated himself out of the experience of making, and borrowed Karl Marx&#x27;s idea of alienation to name the loss: distance from the product, the activity, your own skills, and your colleagues. His fix is to choose deliberately between three modes: full autonomy for routine work, close supervision for systems you want to understand, and doing it by hand for the things you want to learn or simply enjoy. A factory can always do more than you, but you get to decide when you have done enough. Via Every.
-
-That is Byte-sized for Saturday. Have a good weekend.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-31.mp3</guid>
-    <pubDate>Sat, 31 Oct 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-10-31.mp3" length="3404016" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
