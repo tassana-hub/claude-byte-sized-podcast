@@ -7,6 +7,72 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Wednesday, 9 December</title>
+    <description>Good morning, and welcome to Byte-sized for Wednesday the ninth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, Prime Minister Takaichi&#x27;s new Indo-Pacific vision gets a close reading. In a new C S I S paper, Tsuneo Watanabe looks at the updated Free and Open Indo-Pacific strategy that Sanae Takaichi announced in May, the successor to the vision her mentor Shinzo Abe set out a decade ago. His central argument is blunt: Japan&#x27;s old guiding principle, which boiled down to upholding the American-led order, is no longer enough on its own. The new version leans harder on economic and energy security, and tries to make up for Washington&#x27;s fading soft power in the region by building Japan&#x27;s own standing with Southeast Asian countries, while still deepening the alliance with the United States. If you are talking to government people this week, that is the frame: Japan as a regional leader in its own right, not just a loyal deputy. Via C S I S.
+
+Second, the Yellow Sea is getting busier. C S I S&#x27;s Asia Maritime Transparency Initiative tracked ship data from March to November and counted thirty-nine encounters between Chinese and South Korean vessels in a shared fishing zone between the two countries. Thirty-four of those were Korean ships going to inspect Chinese fish-farming structures that Seoul objects to, compared with just twelve such visits in the whole of the previous year, and in at least twenty-six cases the China Coast Guard shadowed them, sometimes at under two hundred metres. The worrying part is the pattern: Korean ships come and go, while Chinese ships stay permanently. That is the same grey-zone playbook Beijing uses in the South China Sea, and it matters for anyone in Asia, Japan included, facing China&#x27;s huge coast guard fleet. Via C S I S.
+
+Third, a cyberattack has stopped a major Korean battery maker in its tracks. L G Energy Solution cut its networks after an attack and halted production at all fifteen of its factories worldwide. Seven sites in South Korea were running again by Monday afternoon, with the rest waiting on safety checks. For anyone in manufacturing, including Japanese suppliers in the electric vehicle chain, it is a sharp reminder that a single breach can take down a global footprint in an afternoon. Via T L D R I T.
+
+Fourth, Australia has made a rare foreign interference arrest. Federal police in Sydney charged a forty-year-old naturalised citizen, an accountant, with compiling files on politicians, officials, religious leaders and a pro-democracy Hong Kong activist, at one point allegedly hiring a private investigator to follow someone. Australia&#x27;s foreign interference laws date from 2018 and have produced only two convictions so far. The wider point is a tricky one for every democracy in the region: diaspora communities are a real asset, but authoritarian governments see them as a target for surveillance. Via International Intrigue.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, the big A I companies are promising to let you take your context with you. OpenAI, Microsoft, Nvidia and Notion have signed an open letter and formed a working group to back shared standards, so that the instructions, skills, plug-ins and files you set up for one A I agent can move to another without starting from scratch. It builds on standards already spreading, such as the Model Context Protocol. For businesses, this is the important bit: it lowers the cost of switching providers, which is exactly the kind of lock-in buyers have been worried about. Via The Rundown A I and T L D R A I.
+
+Second, the era of cheap A I may be ending. Google&#x27;s introductory discounts on its newest Gemini coding models have expired, doubling the standard price to four dollars per million tokens going in and twenty dollars per million coming out, and the cheaper Flash model doubles in January too. Airbus offers a sensible response: it now tests whether every A I business case still works if model costs rise fivefold, and builds a human fallback into each agent from day one in case A I becomes unavailable or too expensive. That is a habit worth copying. Via T L D R I T.
+
+Third, the Nvidia saga keeps rolling. C B S News reported on a 2020 deal Nvidia struck with China&#x27;s market regulator to win approval for its purchase of the Israeli networking firm Mellanox, which a congressional committee chair says included a confidential promise about where key technology would be kept. Jensen Huang calls it non-public rather than secret, and Vice President J D Vance says Huang is not under Justice Department investigation. Benedict Evans thinks the bigger issue is being missed: until last month, Chinese firms could legally rent large numbers of Nvidia servers as long as the hardware sat in Malaysia. That loophole is now closed, which raises the question of where that demand goes next. Huang is back before Congress on Thursday. Via The Rundown A I and Benedict Evans.
+
+Fourth, China is restricting exports of humanoid robot technology. Beijing has announced export controls on technologies for the humanoid robots it is trying to dominate. As Benedict Evans points out, this is a practical problem for any company outside China building software for robots, because you cannot build and test without the parts. For Japan, with its long robotics tradition and an ageing workforce that badly needs automation, this is one to watch closely. Via Benedict Evans.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, fintech founders face a new kind of fundraising fear. As A I pulls investor attention away from financial technology, the question for investors has changed, says Jessica Sparrfeldt of Flow and Partners. A few years ago it was whether a company would grow fast enough to earn its next round. Today, it is whether the company reaches the next round at all, and what happens if it does not. Founders are being judged on whether they can survive without new cash. Deals are still happening, though: Manchester&#x27;s Veridox raised six and a half million dollars for A I fraud detection for insurers, and commodity trading startup Initiativ raised a four million euro seed round. Via Sifted.
+
+Second, a small business story worth hearing. Daniel Pope runs a small marketing agency in Knoxville, Tennessee, and is not a developer. He built a tool that stores a company&#x27;s offers, prices and voice, then writes each part of a campaign, using the A I app builder Lovable, in about a month and for around seven hundred and fifty dollars. It now brings in about twelve thousand dollars a month in sales. Most of the growth came from launching on the deals site AppSumo, where monthly signups went from about ten to ninety-four, and from a simple prompt asking active users for a review, good or bad, which produced more than thirty testimonials in three months. As he puts it, he was paid to test the product, improve it and collect testimonials. Via Indie Hackers.
+
+Third, face-to-face A I has its first viral moment. Emma, a real-time A I you can video chat with, built by Seattle startup Nuance Labs, which was founded by former Apple researchers and raised fifty million dollars in September, has gone from research preview to live streams and Shaquille O&#x27;Neal&#x27;s Instagram in about four weeks. The underlying model listens and talks at the same time, rather than chaining separate tools together. The actress whose face and voice Emma uses licensed them, and asked for limits on topics such as race and religion herself. It is a sign that lifelike A I avatars are close to the mainstream, for better or worse. Via The Rundown A I.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, an attack on a flagship mine in Pakistan has wider consequences. Separatist fighters drove a car bomb at the gates of the Reko Diq gold and copper mine in Balochistan, run by the Canadian company Barrick, then kidnapped twenty staff. Eight hostages died, including two South Africans and an Australian, and Barrick has halted operations. This matters beyond Pakistan because Reko Diq is one of the rare places where Washington and Beijing want the same thing: China has poured billions into the region through its Belt and Road programme, and the United States approved one point two five billion dollars of financing for this exact mine to loosen China&#x27;s grip on critical minerals. Each successful attack raises the cost of investing there. Via International Intrigue.
+
+Second, Washington&#x27;s budget fight is spilling into alliance politics. A draft Pentagon memo, apparently leaked deliberately, says Defence Secretary Pete Hegseth would freeze all support for Ukraine and pull American troops from Europe if the government shuts down, which could happen as soon as Friday without a funding deal. Even if it is a bluff, using alliance credibility as leverage in a domestic fight is the kind of thing partners in Tokyo and Seoul notice too. Via International Intrigue.
+
+Third, trade remains on the boil. On the latest C S I S Trade Guys podcast, Bill Reinsch and Scott Miller discuss the administration&#x27;s proposed new tariffs on fourteen trading partners, whether American export controls can actually stop advanced chips reaching China, and why the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, the Japan-led trade pact, is looking to expand again. With Washington outside that deal, its growth is one of the quiet ways Japan shapes the regional trade order. Via C S I S.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing comes from close to home. At Fukuoka Now&#x27;s final Kyushu Roundtable of the year, on where bicycles belong in Fukuoka, host Nick Szasz opened with a simple show of hands: who feels unsafe riding a bike here? Then he handed the microphone to whoever answered. One attendee said he felt unsafe on the pavement as a pedestrian; another described taxis parked right on the blue cycle-lane arrows. The format is the lesson: a local, everyday topic, a provocative opening question, guests as the speakers, and a year-end party straight afterwards so the conversation could carry on until the lights went out. They also announced the next date, in February, with a fresh topic, schooling for international residents, before people had even gone home. Via Fukuoka Now.
+
+And a quick marketing tactic: be the first brand on a new platform. Threadless, which sells T-shirts designed by independent artists, was around the fifteen hundredth user on Twitter and says it was the first brand on Instagram, and an early deal got Twitter to promote its account. Early platforms are hungry for brands to show off, so arriving first can buy you attention you could never pay for later. Via Indie Hackers.
+
+Now, over to our closer.
+
+Section six, one interesting thing.
+
+Adam Mastroianni of Experimental History has a theory about life&#x27;s big lessons. After witnessing a frightening car crash, he vowed to cherish every moment, and then promptly forgot, just as he had after several earlier accidents. His conclusion is that the secrets of life are not complex at all; they are things everyone already knows, like don&#x27;t sweat the small stuff, with the words but for real added on the end. We seem only able to hold one at a time, and stories, he argues, are how we keep finding them again, which is a good reason to be a little more choosy about what we watch.
+
+That&#x27;s all for today. Thanks for listening, and I&#x27;ll see you tomorrow on Byte-sized.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-09.mp3</guid>
+    <pubDate>Wed, 09 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-09.mp3" length="4326624" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Tuesday, 8 December</title>
     <description>Good morning, and welcome to Byte-sized for Tuesday the eighth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1923,70 +1989,6 @@ That is all for today. Have a lovely weekend, and I will be back tomorrow with t
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-07.mp3</guid>
     <pubDate>Sat, 07 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-07.mp3" length="2994192" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Friday, 6 November</title>
-    <description>Good morning, and welcome to Byte-sized. It is Friday the sixth of November, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific. A quick note: there was no fresh Japan-specific mail today, so the first section looks at the wider region.
-
-Section one, Japan and Asia Pacific.
-
-First, Google has announced a fifteen billion dollar investment in Malaysia over the next two years, for data centres and supporting infrastructure to meet surging demand for artificial intelligence. It is another sign that the big cloud companies are spreading their capacity across South East Asia, which matters for anyone in Japan thinking about regional hosting, latency and energy supply. Via T L D R I T.
-
-Second, Indonesia. After President Prabowo arrested his chief of staff and several security chiefs over an alleged wiretapping ring, he has now deployed more than twenty thousand troops to Jakarta, although officials call it a routine rotation. The emerging theory is a factional fight with the camp of the former president, Jokowi, whose son is now vice president. Investors in the region should expect nerves. Via International Intrigue.
-
-Third, New Zealand votes this Saturday, and final polls suggest neither the conservative government nor the centre-left opposition will win an outright majority. A small centrist party could decide the result, and with it how far Wellington leans into Western security partnerships. Via International Intrigue.
-
-Fourth, two quick regional notes. In Hong Kong, the activist Joshua Wong has received a further ten year sentence under the national security law. And Revolut has secured a banking licence in New Zealand, its seventh licence overall, bringing it to licensed bank status in thirty-four territories. Via International Intrigue, and T L D R Fintech.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, agents are learning to use the telephone. Grok Bot, from SpaceXSI, can now sit on hold, book appointments and negotiate bills on United States numbers. The terms make the user the caller of record, and legally responsible for every call. It is a small step, but it hints at a world of bots phoning bots. Via The Rundown A I.
-
-Second, the politics of data centres. In Tuesday&#x27;s midterms, voters backed limits on data centres in thirty-eight of the thirty-nine local measures fully counted, and an exit poll found seventy-six per cent would oppose one in their own community. Goldman Sachs reportedly sees forty-five per cent of planned United States capacity at risk of temporary freezes. For anyone building A I infrastructure, power and local consent are now as important as chips. Via The Rundown A I.
-
-Third, security for agents. CrowdStrike has launched an A I Kill Switch that lets security teams cut an agent&#x27;s access to models through connected gateways, with broader controls such as revoking agent permissions still in development. Via T L D R I T.
-
-Fourth, OpenAI is acquiring Pierre, the startup behind code review tools inside Codex, while the coding startup Conductor is joining Meta. The race for developer tooling continues to consolidate. Via The Rundown A I.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, Sequoia is rewinding twenty years of expansion. It is closing its London office, ending its Arc accelerator and Scouts programme, merging early and growth investing, and dropping its Monday partner meeting, after raising about ten billion dollars to run a more concentrated model. The signal for founders is fewer bets, and deeper ones. Via T L D R Fintech, and Sifted.
-
-Second, Revolut has completed a secondary share sale at a one hundred and fifteen billion dollar valuation, up fifty-three per cent in a year. It now has more than eighty million retail customers and plans a United States national bank in the first half of twenty twenty-seven. Via T L D R Fintech.
-
-Third, a sobering look at A I economics. One analysis argues that A I labs face a squeeze: token prices are falling while the graphics chips behind them cost more to rent, and that labs will push buyers into multi-year commitments. Separately, data from Ramp suggests the top one per cent of A I spenders cut spending per employee between July and September. Treat both with care, but they are worth watching. Via T L D R Founders.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, how the midterms look from abroad. International Intrigue argues that Iran, China, Russia and Europe are all recalculating. A Congress controlled by Democrats cannot dictate foreign policy, but it can use the Pentagon&#x27;s purse strings. Beijing is pleased with the stabilised relationship, yet uneasy about a cornered president. Watch the A P E C summit in China later this month, where Mr Trump may meet both Xi and Putin. Via International Intrigue.
-
-Second, a European view. Sifted asked investors what a Democratic Congress means for defence start-ups. One worry is that Texas, where several defence manufacturers have factories, may lose state support now that its politics have shifted. Most expect little change on Ukraine. Via Sifted.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing. One idea worth stealing.
-
-Every, the media and software company, is holding its first conference, Thesis twenty twenty-seven, with a free livestream and a prize giveaway. The idea to steal is a hybrid format: sell the in-person day, but give the wider audience a free digital ticket, so the event keeps growing your list well after the day itself. Via Every.
-
-And in marketing, Marketing Brew reports that creators are inventing unusual ad inventory, and brands are buying it. If you run a small audience, consider what unconventional placements you could package and sell. Via Marketing Brew.
-
-Now, one interesting thing.
-
-Section six, one interesting thing.
-
-Why Is This Interesting looks at a political embarrassment in South Africa. Before the local elections, the ruling party&#x27;s candidate lists were still uploading at five to five on the deadline day, and nobody pressed the final submit button. A hundred and eighty-one candidates were left in limbo, and the Constitutional Court eventually intervened, forcing six point six million extra ballots to be printed. The writer&#x27;s point is that we are bad at judging deadlines that matter most to us, and that procrastination is really about managing mood, not discipline. Via Why Is This Interesting.
-
-That is Byte-sized for Friday the sixth of November. Thanks for listening, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-06.mp3</guid>
-    <pubDate>Fri, 06 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-06.mp3" length="2591136" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
