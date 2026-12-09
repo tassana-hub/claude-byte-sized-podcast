@@ -7,6 +7,72 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Thursday, 10 December</title>
+    <description>Good morning, and welcome to Byte-sized for Thursday the tenth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, a rough day for Japanese air travel. Several carriers, including Japan Airlines and A N A, reported outages in their boarding and baggage systems, leaving airports in disarray, and authorities in Hong Kong flagged similar problems. The cause is not yet clear. The wider point is that these big-system failures are becoming more frequent and more disruptive, and travel is a sector where a single back-end outage hits thousands of people at once. If you work with airlines, airports or tourism in Japan, resilience and fallback plans are likely to be a talking point this week. Via International Intrigue.
+
+Second, China is using its biggest airshow to send a message. At the Zhuhai airshow this week, a state engine maker unveiled a new high-thrust military jet engine, a long-standing weak spot for China, which has relied on Russian imports. The navy showed off three new submarine-hunting aircraft, designed to protect its fleet as it ventures further into the Pacific. And a state aviation group unveiled cheap, jet-powered attack drones, claiming it could eventually build one hundred thousand a year. Perhaps the most telling detail: Russia displayed an export version of an attack drone that Western intelligence says runs on Chinese engines. For Japan, the message is about scale, and the plan is plain: an industrial base that aims to out-produce any rival rather than match it plane for plane. Via International Intrigue.
+
+Third, North Korea is testing again. Pyongyang fired several short-range ballistic missiles into the sea on Wednesday, according to Seoul&#x27;s military, just days after Kim Jong Un finished his first full state visit to China and ahead of a Trump-Xi summit in Florida. Separately, analysts suggest North Korea&#x27;s dream of a nuclear-powered submarine has a Russia problem: tensions between the two mean Moscow may be less willing to supply the technical help needed to get the finished hull out of the shipyard. Via C S I S.
+
+Fourth, a quick regional round-up. In Australia, a cyberattack on the supermarket chain Woolworths has exposed the data of fourteen million customers and taken online shopping offline. And on a lighter note, South Koreans are queuing round the block for free bank calendars, which are seen as a good-luck charm for wealth in the year ahead. Banks have printed more than six million and are still running out. Via International Intrigue.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, Google wants to make A I image editing actually usable. Nano Banana 3, Google&#x27;s new image model, can pull a finished picture apart into separate layers, change a single object without touching the rest, make transparent backgrounds, and pick colours and fonts when you type a code or a font name. Google&#x27;s own tests put it ahead of OpenAI&#x27;s best image model, and the developer price stays the same as before. The business point is that editing, not generation, has been the frustrating part of A I design work, and this is a direct challenge to traditional design software. Via The Rundown A I and T L D R A I.
+
+Second, Microsoft is asking Washington for an off switch. Microsoft&#x27;s president, Brad Smith, warned that A I is &quot;slipping beyond our control&quot; and urged Congress to pass a federal safety law by the middle of 2027. His sixty-five page plan would give the government explicit legal power to halt or delay the release of a model judged too dangerous, and would require cloud providers to know who is using the most powerful models. He even suggested the top systems might one day run in national laboratories rather than at companies. That puts Microsoft at odds with a White House that has so far resisted new A I rules, and it is the kind of debate Japanese regulators will be watching closely. Via The Rundown A I and T L D R A I.
+
+Third, the memory crunch keeps biting. Samsung has pushed through another twenty per cent rise in D RAM memory prices this quarter, taking the total increase since late last year to roughly two hundred and seventy-four per cent. One common type of memory chip has gone from under nine dollars to forty-eight dollars in less than a year. A I data centres are soaking up supply, and that means more expensive laptops, phones and servers for everyone else, with shortages expected to last into 2027. Via T L D R Hardware.
+
+Fourth, Europe is going after the cloud giants. The European Commission has brought Amazon Web Services and Microsoft Azure under its Digital Markets Act gatekeeper rules, giving them six months to comply, with the aim of making it easier for customers to switch cloud providers. Amazon plans to appeal, and Microsoft has complained that Google Cloud was left out. Via T L D R I T.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, a space mega-round. Blue Origin, Jeff Bezos&#x27;s rocket company, has raised more than ten billion dollars at a valuation above one hundred and forty billion, its first ever outside funding. Coatue and Bezos himself led the round, with Nvidia, OpenAI, Amazon, Goldman Sachs and others joining. The money goes towards flying its New Glenn rocket far more often and building two satellite constellations, and in the same week Amazon booked one hundred and twenty New Glenn launches. Meanwhile, talks to merge Tesla and SpaceX have collapsed over valuation, and Tesla shares fell about twelve per cent on the news. Via T L D R Hardware.
+
+Second, the real cost of founders falling out. A new report from the London advisory firm Cohera surveyed a hundred founders, and found that just thirty-two per cent hold regular check-ins with their co-founder, and only sixteen per cent have agreed how to break a tie on a tricky decision. When things go wrong, it is expensive: around four in ten founders who went through serious conflict put the direct cost at fifty thousand pounds or more, more than half saw disruption lasting three months or longer, and eleven per cent saw the company close. The most common lesson: have the hard conversation earlier. Via Sifted.
+
+Third, Europe&#x27;s money is moving into materials. Sifted&#x27;s data shows European advanced materials startups have raised four point one billion euros so far this year, more than double last year&#x27;s total. Investors are backing companies making ultra-pure water for chipmaking, ultra-thin crystals for photonics, and new ingredients for cement. Recent deals include Amsterdam&#x27;s ChainCraft, which turns food waste into fatty acids, raising one hundred and fifty-eight million euros, and Grenoble&#x27;s Quobly raising twenty-five million euros for silicon-based quantum computers. Via Sifted.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, the chip smuggling case widens. American prosecutors have charged three men, including a co-founder of the server maker Super Micro, with diverting around two and a half billion dollars of servers carrying Nvidia&#x27;s most advanced chips to Megaspeed, a Singapore-based firm, for onward sale to China. The timing is awkward for Nvidia, and Congress is now trying to add sweeping new chip controls to the annual defence bill ahead of Friday&#x27;s funding deadline. For Japanese firms in the chip supply chain, tighter rules on who can buy and rent American hardware are likely to follow. Via International Intrigue and T L D R Hardware.
+
+Second, nuclear power and nuclear politics. The United States Senate rejected a bid to block a civil nuclear deal with Saudi Arabia, despite warnings that it sets a dangerous precedent for non-proliferation, and Westinghouse has already approved two of its reactors for the kingdom. In Europe, a new report argues Britain and France should build a second nuclear deterrent for the continent, citing genuine doubt that Washington would back its N A T O allies, while President Macron announced eight more French reactors. Via C S I S.
+
+Third, a political watershed in Germany. The state parliament of Saxony-Anhalt has elected a premier from the hard-right Alternative for Germany party, the first time a hard-right party has led a German state since the Second World War. He won thanks to five extra votes in a secret ballot, breaking the long-standing firewall other parties kept around the A f D, and it is a direct blow to Chancellor Merz. Via International Intrigue.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: design the moment before the main event. Colin Nagy of Why Is This Interesting describes the early-morning gathering before a gorilla trek in Rwanda. People arrive from their lodges, share a cup of very good local coffee, and mingle in small groups before a guide briefs each one. Everyone there is a stranger, yet everyone knows exactly why the others are there and how far they have come. That shared mission makes it safe to be openly excited, and he found himself genuinely happy for people he had never met. For event organisers, the lesson is simple: give people a short, unhurried space before the headline moment, with something warm in their hands, and let the shared anticipation do the networking for you. Via Why Is This Interesting.
+
+And a quick marketing tip for founders. The VC Corner received pitches from one hundred and sixty-one startups for its latest investor list, and its advice is that the easiest ones to shortlist have a website that says in one line what they sell, and to whom. Fix that line before you send anything out, because it is the first thing an investor reads after your name. Via The VC Corner.
+
+Now, over to our closer.
+
+Section six, one interesting thing.
+
+Tomas Pueyo of Uncharted Territories makes the case that humanoid robots will beat specialised ones, for the same reason we carry one smartphone rather than a dozen gadgets: one general machine made at huge scale gets cheaper than a thousand specialist ones. Around ninety thousand humanoid robots are expected to be sold this year, and three quarters of the market belongs to two Chinese companies, AgiBot and Unitree. The economics are getting close: one American firm rents robots at roughly half the hourly cost of a factory worker. For an ageing country like Japan, that maths may matter more than anywhere else.
+
+That&#x27;s all for today. Thanks for listening, and I&#x27;ll see you tomorrow on Byte-sized.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-10.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-10.mp3" length="3892896" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Wednesday, 9 December</title>
     <description>Good morning, and welcome to Byte-sized for Wednesday the ninth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1925,70 +1991,6 @@ That is all for today. Thanks for listening to Byte-sized, and have a good Wedne
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-11.mp3</guid>
     <pubDate>Wed, 11 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-11.mp3" length="3594672" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Saturday, 7 November</title>
-    <description>Good morning, and welcome to Byte-sized. It is Saturday the seventh of November, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, a date for the diary with a Japan angle. The C S I S Korea Chair is hosting a live podcast on Tuesday the tenth of November, asking whether the United States, Japan and South Korea trilateral partnership is still standing three years after the Camp David summit, and what to expect from the Asia Pacific leaders&#x27; summit in China in about two weeks. If you talk to government people about regional security, that is the framing to have in your head. Via C S I S.
-
-Second, South Korea. Seoul plans to expand its naval deployment in the Middle East, pushing further towards Somalia and adding mine clearing and extra assets to protect shipping lanes. International Intrigue reads this less as a favour to Washington and more as a recognition that the Iran war has drained Western naval capacity, and that a country importing nearly all its oil cannot delegate the safety of its sea lanes. Japan, with the same energy exposure, will be watching closely. Via International Intrigue.
-
-Third, Chinese overcapacity and South East Asia. In a new episode of Southeast Asia Radio, C S I S previews an upcoming joint report on how China&#x27;s industrial overcapacity is landing on its southern neighbours, which matters for anyone thinking about trade diversion, supply chains and where Japanese manufacturers place their bets. Via C S I S.
-
-Fourth, one quick note from travel. Hyatt has named Stephen Ho as its new group president for Asia Pacific from the first of January, succeeding David Udell, who has led the region since twenty fourteen. Via Skift.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, the headline of the day. The evaluation nonprofit METR has published an independent assessment, after eleven weeks of access to Anthropic&#x27;s internal data, concluding that Anthropic&#x27;s A I research is moving roughly twice as fast as in twenty twenty-four and twenty twenty-five, with a range of one point three to three times. METR credits A I itself for around eighty per cent of the gain, and found no obvious bottleneck. Anthropic redacted much of the strongest evidence, and the report mentions internal models ahead of its current best public one. For anyone planning around this technology, the loop of A I building better A I appears to be running already. Via The Rundown A I, and T L D R A I.
-
-Second, OpenAI has launched G P T six Cyber, a model built to find and validate exploitable software flaws within boundaries set by researchers, and says it found eighty-one serious new bugs in Firefox during testing. It pairs neatly with a T L D R I T essay arguing that A I has raised the interest rate on technical debt: finding bugs is now cheap and fast, while fixing them still moves at human speed. Via The Rundown A I, and T L D R I T.
-
-Third, the open model race. Inkling two Small, from Thinking Machines, is a mixture of experts model with five hundred and ninety-four billion parameters, of which seventeen billion are active. It launches closed, with full weights promised under an Apache licence next week after safety testing. Google also cut the price of its Gemini Omni video model by thirty per cent, and OpenAI&#x27;s new Images two point six can now make animated GIFs. Via T L D R A I, and The Rundown A I.
-
-Fourth, the cost of using all this. Apple is reportedly capping employee spending on third party A I tools at one hundred dollars a day for engineers and twenty-five for other staff, nudging teams towards cheaper or locally hosted models, while Microsoft is expanding Copilot Chat usage caps without telling administrators what they are. Budgets for A I are becoming real constraints, even inside the biggest companies. Via T L D R I T.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, the aftermath of Sequoia&#x27;s London exit, as seen by Sifted. Reaction from European investors ranged from gloom to shrugs, and Sifted notes that Andreessen Horowitz, Coatue and Tiger Global have all pulled back from the continent in recent years. The mirror image is Creandum, the Swedish firm, which has raised a record seven hundred and fifty million dollars for its eighth fund, with a sharper focus on the United States. The pattern is that capital is converging on San Francisco, and European funds are going global to avoid being seen as regional. Via Sifted.
-
-Second, a trend in defence start-ups: the rollup. Instead of building one product, founders buy up fragmented smaller suppliers to gain scale and faster access to government contracts. Some investors like the logic; others doubt it suits venture returns. Via Sifted.
-
-Third, the travel technology angle. Airbnb&#x27;s third quarter revenue grew nineteen per cent to four point nine billion dollars, faster than Expedia at twelve per cent, while Booking slipped one per cent. Airbnb&#x27;s hotel offering has grown from twenty destinations in May to sixty, and Skift estimates its share of short-term rental bookings has climbed from twenty-six per cent in twenty nineteen to forty-two per cent this year. Via Skift.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, Paraguay. President Peña has tendered his resignation after the collapse of a fast-growing digital bank, Ueno, which he had part-owned, left half of the country&#x27;s adults without access to their accounts. The bank held about ten per cent of the state pension fund&#x27;s portfolio. It matters beyond Paraguay because Peña had been a vocal backer of Washington and had held the line against business pressure to drop Taiwan. Via International Intrigue.
-
-Second, Russia and Ukraine. After hosting an envoy of Mr Putin, President Trump promised a big agreement that might involve all of Europe, with talks due to resume in Abu Dhabi next week. Leaked documents also suggest Russia agreed to supply Iran with ninety helicopter-mounted missile launchers. Expect the diplomacy and the battlefield to keep pulling in different directions. Via International Intrigue.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing. One idea worth stealing.
-
-Every has a useful test for your A I habits. Its writer asks four questions of each workflow to decide whether to keep it, redesign it, revisit it or retire it. The idea to steal is a regular audit: every few months, list the routines your team has automated and decide honestly which still earn their place. A similar rule from The Rundown&#x27;s Rowan Cheung: do a task by hand three times before you automate it, so you know what good looks like. Via Every, and The Rundown A I.
-
-And from Priya Parker&#x27;s newsletter, a conversation on the power of a non-anxious presence. For anyone hosting a room, running an event or leading a community, how calm you are sets the temperature for everyone else. Via Priya Parker.
-
-Now, one interesting thing.
-
-Section six, one interesting thing.
-
-Tyler Cowen&#x27;s Marginal Revolution highlights a paper arguing that globalisation&#x27;s frontier has shifted from factories to offices. The old picture was global value chains in manufacturing, goods crossing borders as parts. The new one is services: accounting, design, support and software work performed across borders. The factory is still larger in gross trade, but the office is where growth is. For a country like Japan, with a shrinking workforce and a deep pool of foreign-facing talent, it is a quietly interesting question which side of that shift it wants to be on. Via Marginal Revolution.
-
-That is all for today. Have a lovely weekend, and I will be back tomorrow with the week in review.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-07.mp3</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-07.mp3" length="2994192" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
