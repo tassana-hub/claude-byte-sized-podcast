@@ -7,6 +7,68 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Saturday, 12 December</title>
+    <description>Good morning, and welcome to Byte-sized for Saturday the twelfth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, a Russian spy is back in Tokyo, and Japan has little power to remove him. Earlier this year, a Russian military intelligence officer called Maksim Filchenkov was exposed running a network that bought equipment for Russia&#x27;s war effort, working under the old cover of an Aeroflot airline representative. He left Japan after The New York Times named him in July, but Bloomberg now reports he quietly came back in August and still visits the Russian embassy freely. The problem is legal: Japan launched a new national intelligence agency this year, but it still has no law that makes spying a crime in itself, and no register of foreign agents. A draft bill is not expected until twenty twenty-seven. International Intrigue also notes the timing is awkward, because Russia is still holding a Japanese journalist, which gives Moscow leverage. For anyone talking to government people in Tokyo, the anti-espionage bill is one to watch next year. Via International Intrigue.
+
+Second, Nvidia&#x27;s plan to stop its chips leaking to China. Jensen Huang has set out how Nvidia wants to stop its most advanced chips being diverted to banned buyers. Instead of selling parts to the smaller cloud providers, sometimes called neoclouds, Nvidia would sell them complete systems that it still owns, so they cannot be resold. Those providers would have to disclose every end customer, get American export licences where needed, and allow physical inspections. Every neocloud outside the United States would also have to run Nvidia&#x27;s monitoring software, which tracks what the chips are doing after they are installed. For data centre builders across Asia, including in Japan, that means more paperwork and much closer scrutiny of who their customers really are. Via T L D R Hardware.
+
+Third, a Chinese-linked spying campaign hiding in plain sight. The security firm Apiiro has published a detailed account of what it calls Operation ShadowCloud, a two-year campaign linked to China that targeted twenty-three countries across Africa, Asia and the Americas. The attackers used public GitHub code repositories to disguise their activity, but the platform kept more than eighty thousand commands they had tried to delete. Those records show they were hunting for diplomatic cables, defence files and even WhatsApp chats. The lesson for Asian governments and companies is that espionage increasingly hides inside ordinary developer tools. Via International Intrigue.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, Time magazine has named Anthropic&#x27;s chief executive, Dario Amodei, its Person of the Year. Last year the title went to a whole group of A I builders; this year Amodei stands alone, after a year that included a one and a half trillion dollar stock market listing, a standoff with the Pentagon, and a run of leading models. He is only the eighth business leader to win the title on his own. The profile is far from flattering, though. An early investor says the industry race Anthropic helps lead will likely end badly for humanity, and former colleagues say Amodei is speeding up the very race he warns about. Amodei himself told Time he expects things to get worse for a while before the world ends up, in his words, fundamentally better. Via The Rundown A I.
+
+Second, Anthropic&#x27;s proactive assistant goes global. Claude Duet, the agent that watches your inbox, calendar and chats and starts tasks without being asked, is out of its trial phase and now available on paid plans in more than one hundred and fifty countries, with apps for iPhone, Android and Mac. Users get a free weekly allowance of agent work on top of their normal plan, and they can watch Duet use its web browser and take over mid-task. The notable gap is Europe: the European Union, the United Kingdom and Switzerland are still left out, even though rival agents from Meta and OpenAI have already launched there. Via The Rundown A I.
+
+Third, a data centre that gives power back when the grid is stretched. In Manassas, Virginia, a ninety-six megawatt facility with Nvidia as its tenant can cut its electricity demand by about a fifth when the local grid is under strain. It does this by slowing, pausing or delaying A I jobs and capping power on some chips, rather than switching to diesel generators. Software from a start-up called Emerald A I decides which jobs to throttle, based on signals from the power company. With electricity bills now a political issue for A I, flexible data centres like this could become the price of getting new ones approved, and that applies in power-constrained Japan just as much as in America. Via T L D R Hardware.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, the pricing decision that saved Gamma. In late twenty twenty-two, the presentation software company Gamma had a dozen staff and little more than a year of cash left. After it rebuilt the product around A I, users ran out of their free credits and flooded support asking how to pay, before Gamma even had a checkout. It spent a single month on pricing, launched at about twenty dollars a month, and within a couple of months reached one million dollars in annual revenue and turned a profit. It passed one hundred million dollars in annual revenue with only about fifty people. Its rival Tome raised around eighty-one million dollars, gave its A I away free for a year and a half, and shut its slides product. The VC Corner&#x27;s takeaway: when users ask to pay, that is the best pricing research you will ever get, so be ready to take their money. Via The VC Corner.
+
+Second, a huge bet on rebuilding American manufacturing. Amca has closed a nine hundred and sixty million dollar Series C, made up of six hundred and sixty million in equity led by Andreessen Horowitz and three hundred million in debt arranged by J P Morgan. The company buys old, specialist component suppliers, the kind that make hard-to-find parts for fighter jets and submarines, and uses A I and modern engineering to build on what those firms already know. Not Boring describes it as a machine for compounding manufacturing know-how rather than squeezing out cost. Via Not Boring.
+
+Third, a quick tour of European venture. Sifted counts one hundred and thirty-four European start-ups using A I to do back-office work, such as bookkeeping, tax, audit and contracts. They have raised two point three billion euros since the start of twenty twenty-four, nearly three-quarters of it this year. Meanwhile Nik Storonsky, the Revolut founder, is reportedly aiming to raise one billion dollars for a new growth fund at his firm QuantumLight. And a note of caution: the British infrastructure company Nscale has paused a data centre it was building for Anthropic and dropped a one point six five billion dollar acquisition. Via Sifted.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, middle powers are building their own spy services. Canada&#x27;s Prime Minister Mark Carney has announced the country&#x27;s first foreign intelligence service, codenamed Arcturus for now, housed inside the existing domestic security service. His reasoning was blunt: middle powers can no longer rely on others for their eyes and ears. Germany is moving too. German broadcasters report that its foreign intelligence service has set up a unit to give Ukraine the locations of military sites inside Russia itself, backed by a new intelligence law that takes effect on the first of January. Put this together with Japan&#x27;s new agency, and a pattern emerges: allies that once leaned on American intelligence are building their own. Via International Intrigue.
+
+Second, the race for the next United Nations chief is stuck. A secret vote in the Security Council to choose António Guterres&#x27;s successor has been postponed at Britain&#x27;s request, with barely two weeks left. Britain is the last holdout against the candidate from the United Arab Emirates, Lana Nusseibeh, while Latin American leaders argue it is their region&#x27;s turn. The issue may land at next week&#x27;s G twenty summit in Florida, which Saudi Arabia&#x27;s crown prince is now expected to skip. One option on the table is an interim caretaker. Via International Intrigue.
+
+Third, Washington wants to know who downloads powerful open A I models. Two members of Congress, one from each party, have introduced a bill called the TRACE Act. It would require sites such as Hugging Face and GitHub to verify the identity of anyone who posts or downloads powerful open models linked to rival countries such as China. Whether or not it passes, it signals that open-model sharing is becoming a national security question, which matters for any Japanese company building on open models. Via The Rundown A I.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: go wide with small voices instead of chasing one big name. Gamma built much of its growth on a creator programme of more than a thousand micro-influencers, people with small but trusting audiences, such as teachers, paid from a few hundred to a few thousand dollars each. The founder, Grant Lee, onboarded the early ones personally, with live walkthroughs, so they could tell the story in their own words. His striking finding was that about ninety per cent of the reach came from fewer than ten per cent of the creators, and there was no way to predict which ones in advance. The only way to find the winners was to work with many. Every free deck also carries a small Made with Gamma badge, so each shared presentation doubles as an advert. For a community or event, the equivalent is simple: recruit many small hosts and ambassadors, support them personally, and make everything your members share quietly carry your name. Via The VC Corner.
+
+And a quick practical habit from The Rundown A I: for anything important, get a second A I opinion. Ask your usual assistant, paste the same question into a different one, then give the second answer back to the first and ask where they disagree. A second model has no reason to agree with the first, so it catches mistakes that asking one model to check itself will miss. It takes about two minutes, and it works just as well when preparing for a meeting as for a health or contract question. Via The Rundown A I.
+
+Now, over to our closer.
+
+Section six, one interesting thing.
+
+In Every, the composer and engineer Kieran Klaassen describes building his own professional music studio software in just five days with an A I model. He had used the same commercial program for years, but kept getting distracted by its endless options, sitting down to make ambient music and ending up making house music. So he built an app designed around one idea of how he likes to compose, with more than two dozen instruments and ninety effects, for an audience of exactly one. His point is that personal software no longer has to be small: if you know your craft well, you can now build the whole tool around the way you work.
+
+That&#x27;s all for today. Thanks for listening, and I&#x27;ll see you tomorrow on Byte-sized.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-12.mp3</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-12.mp3" length="4162032" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Friday, 11 December</title>
     <description>Good morning, and welcome to Byte-sized for Friday the eleventh of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1919,72 +1981,6 @@ That is all for today. Have a lovely Friday, and I will see you tomorrow.
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-13.mp3</guid>
     <pubDate>Fri, 13 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-13.mp3" length="3959136" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Thursday, 12 November</title>
-    <description>Good morning, and welcome to Byte-sized. It is Thursday the twelfth of November, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, SoftBank has swung to a quarterly loss of about one point one two trillion yen, roughly seven billion dollars. Most of it comes from writing down non-refundable deposits it paid to lock in power generation equipment for its American A I data centres, including an eight gigawatt project in Ohio, with a fall in its Intel shares adding to the damage. It is a striking reminder that the A I build-out is now as much an energy story as a chip story, and that even Japan&#x27;s most aggressive A I investor is paying the price for securing power early. Via T L D R Hardware.
-
-Second, Taiwan&#x27;s T S M C has put serious money behind the boom. Its board approved around forty-one billion dollars of capital spending on advanced chips, advanced packaging and new fabs, alongside a quarterly net income of about seven hundred and sixty billion Taiwan dollars. More unusually, it also approved stakes of up to five hundred million dollars each in Anthropic, at its listing price, and in OpenAI. The world&#x27;s most important chipmaker is now taking direct equity positions in its biggest end customers, which tightens the links between Taiwan and the American A I labs. Via T L D R Hardware.
-
-Third, security in North-East Asia ahead of the A P E C summit in two weeks. The C S I S Korea Chair has released a special podcast episode asking whether the American, Japanese and South Korean partnership agreed at Camp David three years ago is still standing. Meanwhile, Seoul has reaffirmed it will keep the International Atomic Energy Agency closely informed about its nuclear-powered submarine programme, as both North and South Korea step up underwater weapons development. And sources tell the South China Morning Post that China, Russia and the United States may use A P E C to commit to keeping A I under control in nuclear arsenals. Via C S I S.
-
-And one number to keep in mind: China&#x27;s trade surplus has passed one trillion dollars in the first ten months of the year, on course to beat last year&#x27;s record. International Intrigue&#x27;s read is that, however much capitals complain, nobody else can yet match China&#x27;s mix of price, quality and speed. Via International Intrigue.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-OpenAI has opened ChatGPT for business. A new beta called Businesses in ChatGPT lets companies claim a verified profile, see how often ChatGPT mentions them, and spot topics where they are missing from answers. Eligible American online retailers can also set up their own A I agent to answer shoppers&#x27; questions, and paid ads in ChatGPT can now point straight to that agent. If search engine optimisation defined the last twenty years of marketing, getting recommended by the chatbot may define the next few. Via The Rundown A I, and T L D R A I.
-
-Anthropic is pushing further into the office. It has launched Claude Sheets and Whiteboards in beta, made its Claude Data analytics tool generally available, and announced Claude Meetings, which will sit in on video calls, take notes and update documents. Partner apps like Adobe and Atlassian now open directly inside Claude, and plugins from Salesforce, NetSuite and Workday bring ready-made skills for sales, finance and H R. Separately, Anthropic has launched the roadshow for its stock market listing, planning to offer eight hundred and twenty-five million shares at between seventy and seventy-eight dollars each, on Nasdaq under the ticker A N T. Via The Rundown A I, and T L D R A I.
-
-Google&#x27;s Gemini four Carbon is now out. It is available to paying developers and businesses, and rolling out to top-tier subscribers. Google says it leads several coding and automation benchmarks at less than half the cost per task of the next best outside model, at the same price as the previous Gemini. It also previewed a feature called swarm, where a team of named agents splits up a job and coordinates on a shared message board. Every&#x27;s early verdict: a very strong coder, but its judgement has not kept pace. Via T L D R A I, and Every.
-
-And a sobering forecast. The group behind the influential A I twenty twenty-seven scenario has brought its timelines forward again. Its biggest reason is an outside review by the evaluator M E T R, which estimated that Anthropic is now improving about twice as fast as before, mostly thanks to A I itself. The forecasters now put the arrival of an A I that matches the best human A I researchers somewhere between May and November of next year, and argue that, if they are right, a deliberate pause should become the industry&#x27;s top priority. Via The Rundown A I, and T L D R A I.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-OpenAI has bought Odessia, a months-old A I travel agent founded by Francis Davidson, who previously built and ran the short-term rental company Sonder. Odessia is accredited to sell airline tickets, and Skift&#x27;s read is that OpenAI was buying a team and a founder with a decade of lodging experience rather than revenue. The question for Booking dot com and Expedia is whether ChatGPT becomes the place where travellers start and finish their trip, leaving the online travel agencies as mere suppliers. Via Skift, and T L D R A I.
-
-Europe is finally building its own A I chip base. Sifted has mapped more than a hundred European chip startups, from inference processors to photonics and chipmaking equipment, and says investors are now backing them at a pace that would have been hard to imagine two years ago. Among the latest deals, Cambridge-based Hiverge, which Nvidia has backed, has quietly raised about nineteen million dollars ahead of a larger Series A, and the A I-native accounting platform Sumary raised a twenty-five million dollar seed round. Via Sifted.
-
-And a useful number for founders. A SaaStr analysis finds A I startups still keep about eighteen per cent of staff in sales, close to traditional tech, while customer support shrinks to under two per cent and engineering grows to nearly half the company. One practical test from the same issue: for your last ten deals, divide the annual contract value by the human hours it took to win. If that number falls as you hire more sales reps, fix your pricing and packaging before you hire again. Via T L D R Founders.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-The Nvidia espionage story has moved on from scandal to evidence. International Intrigue has laid out the four biggest public red flags around Alice Huang, the former executive linked to Jensen Huang: an early career at state-owned employers who do not remember her, a sudden leap to running Megaspeed, which bought five to seven billion dollars of restricted Nvidia chips, a reshuffle of ownership into a new Singapore entity as American investigators closed in, and her disappearance since mid twenty twenty-five. American investigators found around fifty thousand of Megaspeed&#x27;s chips had vanished, and Singapore has confirmed it is investigating the company. Intrigue&#x27;s point is that modern intelligence work is a spectrum, from trained officer to useful contact, rather than a simple spy or not spy question. Via International Intrigue.
-
-Two other security stories worth knowing. British police have arrested a serving senior United States Army soldier at a key NATO headquarters in England, on suspicion of spying for Russia, an uncomfortable moment for allied intelligence sharing. And in Paris, France has launched the Paris Call for A I Safety and Security, with OpenAI, Anthropic and Mistral among the signatories committing to build emergency off switches into their most advanced models. Via International Intrigue, and The Rundown A I.
-
-And in South Asia, Bangladesh&#x27;s ousted former leader Sheikh Hasina says she plans to return home from exile in India, despite facing a death sentence. Intrigue reads it as a bet that her arrest would rally her supporters, and her backers are already clashing with security forces. It is one to watch for anyone with business in the region. Via International Intrigue.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing, from Sifted: the creator in residence. As audiences tire of A I-generated content, companies are bringing a trusted storyteller in-house to become a face of the brand, rather than paying creators post by post. Sifted points to Marks and Spencer Food, where a product development director&#x27;s behind-the-scenes videos about new flavours have won the brand a younger audience. One survey it cites found seventy-eight per cent of people think a brand becomes cringey when it leans on A I too much. As one Sifted editor puts it, content is no longer scarce; trust is. Via Sifted.
-
-And from Skift, a reframe for anyone who runs events or markets a place: more and more trips start with something to do, not somewhere to go. Live Nation research found seven in ten surveyed fans plan trips around events in places they have never visited, and that around sixty per cent of trip spending happens outside the ticket and the venue. The takeaway for organisers is to get into the purchase path straight after someone commits, with nearby places to stay, eat and explore, rather than waiting for them to plan the rest on their own. Via Skift.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-Adam Mastroianni at Experimental History argues that before launching any big social programme, we should sacrifice a goat, not for the gods, but as a ritual reminder of how little we know. His list of well-meant interventions that did nothing is long: three billion dollars of American school improvement grants, a decade of One Laptop Per Child in Peru, and a hundred million dollar gift that made New York University&#x27;s medical school free yet changed neither who applied nor which specialties they chose. His diagnosis is an illusion of control: we are so sure our good intentions will work that we often never check, so the cure is not giving up, but humility and testing. Via Experimental History.
-
-That is all for today. Thanks for listening to Byte-sized, and have a good Thursday.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-12.mp3</guid>
-    <pubDate>Thu, 12 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-12.mp3" length="3872304" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
