@@ -7,6 +7,68 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Monday, 14 December</title>
+    <description>Good morning, and welcome to Byte-sized for Monday the fourteenth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, a new fund is betting on the bridge between Silicon Valley and Japan. Scale Asia Ventures has closed its second fund at forty-five million dollars, and its whole thesis is backing American A I startups as they expand into Japan and South Korea. It is a small fund, but a telling one: it treats Japan not as an afterthought market, but as the natural second stop for A I companies that need large enterprise customers. It also lands in a week when Asian early-stage funds were busy elsewhere, with three Indian firms, YourNest, Sauce and Mela, all raising new deep-tech or consumer funds. If you work with Japanese corporates looking for A I partners, expect more of these American founders arriving with a dedicated investor already in their corner. Via The V C Corner.
+
+Second, a number to carry into any conversation about Chinese competition. The C S I S weekly figures put China&#x27;s total industrial policy spending between twenty nineteen and twenty twenty-four at more than five trillion dollars on the highest estimate. The next biggest spender, the United States, managed roughly nine hundred and ninety billion, less than a fifth of that. This is the headline figure behind last week&#x27;s More Red Ink report, which showed Japan, Korea and Taiwan speeding up their own subsidies in response. For Japanese policy people, the uncomfortable point is the scale gap: matching China yen for yen is not realistic, so the question is where to concentrate. Via C S I S.
+
+Third, China&#x27;s biotech engine is now running faster than America&#x27;s. China overtook the United States in annual clinical trials in twenty twenty-two, and by twenty twenty-five was registering around seven thousand trials a year against about four thousand in America. An early-stage, or phase one, trial takes about nine months to set up in China, against up to two years in the United States, and costs fifty to sixty per cent less. C S I S still describes the sector as interdependent with the West, but for Japanese drug makers, who have long run trials at home and in America, the regional alternative is becoming hard to ignore. Via C S I S.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, a striking estimate of how much work A I agents are now doing. The security researcher Joshua Saxe calculates that between March and November the software and I T work done by agents rose tenfold, to around eighty-five million human-equivalent hours a week, roughly the output of two point one million full-time staff. By his modelling, almost half of those hours are unsupervised, and where people do watch, they approve about ninety-seven per cent of permission requests. His argument is that, so far, agents do less damage per hour than people, and that the bigger risk is humans using A I for crime or surveillance rather than agents going rogue. Tyler Cowen says he has yet to see a convincing rebuttal. Whatever your view on safety, the practical point for any company is the ninety-seven per cent figure: if your people are clicking yes to everything, your controls are on paper only. Via Marginal Revolution.
+
+Second, the economics of agents are squeezing software margins. Autonomous agents burn roughly a thousand times more tokens than a simple question and answer, which keeps the average A I product&#x27;s gross margin around forty-five per cent. The legal A I company Harvey reportedly saw its gross margin swing from plus fifty per cent to minus fifty per cent after a twentyfold jump in token use. The response is a pricing shift: forty-three per cent of companies now combine a subscription with usage-based charges. And on spending, Ramp&#x27;s A I index showed business spend on Anthropic up five and a half per cent in November while spend on OpenAI fell six point two per cent, with the total almost flat. Companies also move to the most capable, most expensive models as they mature, from a quarter of their spend in the first month to nearly two thirds by month twenty-one. Via The V C Corner.
+
+Third, travel is becoming a test case for agents replacing marketplaces. Hopper&#x27;s chief executive, Fred Lalonde, argues that online travel agencies exist so that people can compare hotels and flights by hand, and that once agents do that legwork, their role becomes unclear. Meanwhile, Meta has expanded its Muse personal A I agent to the European Union, with partners including Accor, eDreams Odigeo, GetYourGuide and Sixt for planning and booking. Expedia&#x27;s business-to-business chief says its recent acquisitions will hit full speed in the second half of twenty twenty-seven, and warns that companies building with A I will underestimate the importance of customer service. For Japan&#x27;s inbound tourism sector, the question is which agent your future guests will book through, and whether your inventory is visible to it. Via PhocusWire.
+
+Fourth, a reminder that public trust in A I leaders is fragile. After Time named Anthropic&#x27;s Dario Amodei its Person of the Year, a detail from the profile, that he talks big decisions through with his horse, spawned a parody horse account that gained more than twenty-five thousand followers in two days. Packy McCormick of Not Boring argues the ridicule is a healthy social check on anyone seen to be placing themselves above the group, and he was openly critical of the interview&#x27;s tone. Whatever you make of that argument, the lesson for communications teams is that in A I, the messenger&#x27;s manner can become the story. Via Not Boring.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, the megarounds keep coming. Blue Origin raised more than ten billion dollars in its first ever outside round, led by Coatue and Jeff Bezos himself, at a valuation above one hundred and forty billion dollars, to speed up rocket launches and its satellite networks. Elsewhere, the A I search company Exa raised five hundred million dollars at a seven billion valuation, Atom Computing raised three hundred and fifty-five million for fault-tolerant quantum computers, and the financial research platform Rogo raised four hundred million. In the first ten days of December, startups raised about thirteen point six billion dollars across one hundred and seventeen rounds, and just twenty-one rounds of a hundred million or more took eighty-six per cent of it. Via The V C Corner.
+
+Second, the barbell is now the shape of venture. Andreessen Horowitz argues that the rise of megafunds is simply a response to what founders want: one investor with concentrated resources and the scale to help them win, and who stays with them for longer. At the other end, Jason Lemkin reports that some investors now expect agent-based business software startups to win deals at least twice the size of the old software they replace, with the money coming not from I T budgets but from the headcount, agency and outsourcing lines. For founders pitching in Japan, that is a useful framing: sell against the outsourcing bill, not the software bill. Via The V C Corner.
+
+Third, a grounding voice on product. On Lenny&#x27;s podcast, Jeff Patton, author of User Story Mapping, argues that the fundamentals of building good products have not changed, and that A I often just lets teams do the wrong things faster. He separates output, outcome and impact, calls many A I products dancing bearware, impressive that they work at all rather than useful, and suggests dropping the familiar &quot;as a user, I want&quot; story template. Via Lenny&#x27;s Newsletter.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, how A I labs govern themselves. Byrne Hobart of The Diff highlights an interview with the legal scholar Noah Feldman, who has helped write constitutions for Iraq and Tunisia and more recently advised Anthropic. Feldman&#x27;s view is that constitutions work when they reflect the real balance of power and evolve with it. Hobart compares Anthropic&#x27;s layered structure, with different rights and vetoes for its nonprofit, founders and staff, to the old French Estates General, and notes that OpenAI&#x27;s twenty twenty-three boardroom crisis showed real power can sit somewhere very different from the formal chart. As governments draft A I laws, this is the question underneath: who actually holds the brakes. Via The Diff.
+
+Second, two numbers from C S I S on fragile states. Under President Ahmed al-Sharaa, the share of Syrian territory under government control has grown from about sixty-eight per cent in November twenty twenty-five to ninety-six per cent a year later, though tensions remain over how newly integrated areas are absorbed. And in Somalia, which plans direct elections in twenty twenty-seven, the insurgent group al Shabaab still controls roughly thirty per cent of the country, collecting taxes and running its own courts. Both matter for shipping and energy routes that Japan depends on. Via C S I S.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+The first idea worth stealing: depth beats reach. Chenell Basilio of Growth in Reverse profiles Jessica Lackey, who spent years chasing a big social audience, with courses, a social media team and a twenty-five-thousand-dollar mastermind, and got nowhere. She switched to email, and now earns about three hundred thousand dollars a year from a list of roughly two thousand subscribers, about seventy-five dollars per subscriber against a typical ten to fifteen. Most of those subscribers arrived ten or twenty at a time. In the same issue, the sports publisher Front Office Sports dropped subscriptions altogether and is set to pass twenty million dollars from advertising, largely by leaning into newsletters. For anyone running a community in Japan, the takeaway is to measure value per member, not member count. Via Growth in Reverse.
+
+The second idea worth stealing: how to get a team to share its A I shortcuts. Natalia Quintero at Every notes that the heaviest A I users in most companies build private libraries of prompts and skills their colleagues never see. Her three steps: start by automating a task everyone despises, pair an enthusiast with a sceptic, and agree what &quot;good enough&quot; looks like before anyone builds. One team member used this to cut a client&#x27;s one-hundred-and-sixty-hour monthly workflow down to minutes. A colleague, Mike Taylor, adds a twist that suits event organisers: the context A I cannot learn lives offline, in what people will only say face to face. That is a strong argument for in-person gatherings in the year ahead. Via Every.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+Old medicines may be the cheapest breakthroughs left. Once a drug goes generic, nobody has much reason to pay for research into what else it might treat, even though aspirin turned out to prevent repeat heart attacks, and the cheap steroid dexamethasone cut deaths among ventilated Covid patients by roughly a third. A I tools such as Harvard&#x27;s open-source TxGNN can now suggest new uses across around seventeen thousand diseases, and the philanthropy Coefficient Giving has just launched a one-hundred-and-thirty-five-million-dollar fund to pay for the large trials needed to prove them. The appeal is simple: once a trial works, the world already knows how to make the drug, and patients can already afford it. Via Every.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and have a good Monday.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-14.mp3</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-14.mp3" length="4250736" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Week in review, 13 December</title>
     <description>Good morning, and welcome to Byte-sized, the week of the seventh of December in review. We have six sections today, starting as always in Japan and the Asia Pacific, and this time the goal is not to give you more news, but to tell you which of this week&#x27;s stories still matter by Sunday.
 
@@ -1929,70 +1991,6 @@ That is the week. Thanks for listening to Byte-sized, enjoy the rest of your Sun
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-15.mp3</guid>
     <pubDate>Sun, 15 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-15.mp3" length="5842368" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Saturday, 14 November</title>
-    <description>Good morning, and welcome to Byte-sized. It is Saturday the fourteenth of November, and today there are six sections, beginning, as ever, in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, Japanese money is backing Europe&#x27;s robots. Agile Robots, the Munich-based robotics company, has raised a five hundred million dollar round led by SoftBank, with Nvidia and Hitachi also taking part. Two of Japan&#x27;s best-known industrial and investment names are in the same deal, which says something about where Japanese capital sees the next wave of automation coming from. For anyone in Tokyo talking to manufacturers, it is a reminder that Japan&#x27;s large groups are now buying exposure to physical A I abroad, not only building it at home. Via Sifted.
-
-Second, Europe and Asia are drifting closer. Bankers at the tech investment bank G P Bullhound recently spent two weeks in Seoul, Osaka and Singapore, and say European deep tech came up in almost every meeting. Their summary is neat: Asia has the factories and the customers, Europe has the inventions and is short of growth capital. The clearest example is Samsung, which has become one of European tech&#x27;s kingmakers this year. Before twenty twenty-six it had led only two small rounds on the continent. This year Samsung Electronics itself led Mistral&#x27;s three billion euro Series D and a two hundred million euro round for the A I infrastructure company Euclyd. If Korean and Japanese corporates keep writing cheques of this size, European founders will start building Asia into their plans from day one, and Japan has a chance to be the first stop rather than an afterthought. Via Sifted.
-
-Third, a quieter story worth tracking. Indonesia&#x27;s vice president has stepped down, which International Intrigue flags as leaving a possible power vacuum in one of the region&#x27;s most overlooked but important countries. Indonesia is a major destination for Japanese investment in nickel, batteries and infrastructure, so any political instability in Jakarta is a live question for Japanese boardrooms. Details are thin for now, as International Intrigue is taking a short break and returns on Monday. Via International Intrigue.
-
-And one for the China watchers. The C S I S Freeman Chair has released a podcast episode going behind the scenes of the Chinese Communist Party&#x27;s Fifth Plenum, the meeting where Xi Jinping moved to strengthen the Party and his own control of it. The panel, including the political scientist Victor Shih, looks at why plenums still matter under one-man rule and what this one means for relations with the United States. Alongside it, the C S I S Korea Chair is running a live session taking stock of the American and South Korean alliance. Both are useful background for Japan&#x27;s position between Washington, Beijing and Seoul. Via C S I S.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-The story of the week has reached its end point: Jensen Huang has resigned as chief executive of Nvidia, and from its board, with immediate effect. He co-founded the company thirty-three years ago and took it from gaming graphics cards to the hardware behind modern A I. The exit followed his admission of infidelity after reports linking him to a woman American officials suspect of being a Chinese intelligence asset, then a New York Times report of a second relationship with an Nvidia executive, and, after the resignation, a Reuters report of a third with another employee. The finance chief, Colette Kress, becomes interim chief executive, and long-time director Harvey Jones becomes Nvidia&#x27;s first ever board chair. The board says the product roadmap is unaffected, and analysts point out it is largely set through twenty twenty-eight, so the real uncertainty is about the next big architecture bets and new deals. President Trump has publicly suggested Tim Cook for the job. Nvidia reports quarterly results on the seventeenth of November, and House committee chairs want a closed-door briefing from Huang. Via The Rundown A I, T L D R A I and T L D R Hardware.
-
-Second, Google is having a good week while its biggest rival in chips is in turmoil. It released Gemini 4 Hydrogen, a fast, efficient model aimed at coding and agent work, priced at one dollar fifty per million input tokens. It opened pre-orders for its first Gemini-powered smart glasses, built with Samsung, with frames from Warby Parker and Gentle Monster starting at three hundred and ninety-five dollars. They go on sale in December in the United States and South Korea, and Google is pitching privacy as the selling point: bystanders&#x27; faces are blurred before Gemini sees them, and recording stops if the light is covered. Meta currently ships about four in five A I glasses, so this is a direct challenge. And Google DeepMind released AlphaGenome 2, which predicts what stretches of D N A do in specific cell types, roughly doubling the share of disease-causing variants it can identify compared with the first version. Via The Rundown A I, T L D R A I and Not Boring.
-
-Third, the agent economy keeps creeping into real transactions. Replit&#x27;s coding agent can now buy business supplies and run Google Ads campaigns, with the owner approving the final total before payment. Meta&#x27;s assistant, Muse, can now phone businesses on your behalf for all paid subscribers. And Travelport completed a live flight purchase made by an A I agent, using existing airline distribution and payment systems. For enterprises, the question is shifting from whether agents will transact to who controls the rails when they do. Via T L D R A I, T L D R Founders and PhocusWire.
-
-And a forensic footnote with policy weight: an analysis of publicly released models suggests that DeepSeek, Moonshot A I, MiniMax and Ant Group have had access to Nvidia&#x27;s export-controlled Blackwell chips, based on numerical fingerprints in six models released since April. It does not establish where the chips were or whether any rules were broken, but it lands awkwardly in a week when Nvidia&#x27;s China ties are under the microscope. Via T L D R A I.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, what Huang&#x27;s exit means for European startups. Nvidia has been the most active backer of megarounds in Europe, joining thirteen rounds in the past twelve months, including Revolut and Mistral, and Huang toured Europe only a month ago pledging billions. Not everyone is worried. One American investor told Sifted that Huang&#x27;s departure does not change the demand picture: hyperscalers, national A I programmes and the big labs are still short of capacity, with budgets locked in for years. Meanwhile, the defence money keeps flowing in Europe: Uforce raised seven hundred million dollars backed by the United Kingdom&#x27;s National Wealth Fund, and Munich-based S E three raised thirty million dollars led by Accel for voice-controlled drone software. Via Sifted.
-
-Second, a shift in how venture firms find deals. Sequoia has just closed its scout programme after seventeen years. At the same moment, Northzone, the investor behind Spotify and Klarna, has launched one, called Northstars, with twenty-five operators from A I-native companies such as ElevenLabs and Black Forest Labs. Most are not senior executives but chiefs of staff, heads of engineering and talent leads, the people who actually see which teams are good. Via Sifted.
-
-Third, two sharp lessons on the business of software from T L D R Founders. A well-designed business agent can double what a customer pays each year, because it taps labour budgets rather than software budgets, while most bolt-on A I features barely move the price. And a cautionary tale: the founder of Groove, a profitable five million dollar support software company, has stopped selling new subscriptions, because A I is shrinking his customers&#x27; support teams and with them the number of seats they pay for. Seat-based pricing is quietly becoming a liability. Via T L D R Founders.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-The Nvidia story is now formally a national security matter in Washington. Congressional committee chairs are seeking a closed-door briefing from Huang, and the board, which earlier said it had no reason to believe security or company secrets were compromised, will now pick a successor who inherits Nvidia&#x27;s role at the centre of American export controls. Read alongside the evidence of Blackwell chips in Chinese models, expect pressure for tighter enforcement, which matters to Japanese chip equipment makers and to Tokyo&#x27;s own economic security policy. Via The Rundown A I and T L D R A I.
-
-Second, the international picture remains crowded. International Intrigue reports early tension in the peace talks between Ukraine, the United States and Russia, and says Vice President Vance has been removed from the American talks with Iran. Separately, Ukraine&#x27;s President Zelenskyy says that SpaceX&#x27;s Starshield service has been limited so that terminals moving faster than about one hundred and sixty kilometres an hour lose their link, which breaks its use for drone interception. SpaceX denies any change, and it is unclear who would have imposed such a limit. That is a reminder of how much battlefield capability now depends on a single private company. Via International Intrigue and T L D R Hardware.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing comes from Priya Parker, writing about traditions that no longer fit. Families, friend groups and teams change, but their rituals often do not, and a gathering that once brought people together can start asking too much of them. Her first question is the useful one: what is still precious here? Before changing the format of anything recurring, whether it is a family dinner, an annual offsite or a community&#x27;s monthly meetup, work out what meaning people are actually protecting. Sometimes the form has to change so the meaning can survive. If you run a long-standing event, try putting that question to your regulars before you redesign it. Via Priya Parker.
-
-And a second, tactical one from the go-to-market world. The startup Needle booked three hundred and twenty-one sales calls on LinkedIn in two months by writing only to people who had just commented on posts about the problem it solves. Those people replied about a third of the time, against roughly one in ten for followers of the company page. A I found the comments and drafted each note, but a person approved every message, and the team kept that human step after hundreds of attempts to remove it. For community builders, the lesson travels: reach people at the moment they have shown they care, and keep a human in the loop. Via T L D R Founders.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-Next Wednesday, Voyager 1 will become the first human-made object to be one light-day from Earth, forty-nine years after it was launched. Its signals will take a full twenty-four hours to reach us. And yet, as Not Boring points out, after all that time it has covered only about one thirty-four-trillionth of the width of the observable universe, so at this pace the full journey would take around one point six seven quadrillion years. It is a fine thing to hold in mind: a triumph of engineering, and a reminder of how much is still left to explore. Via Not Boring.
-
-That is all for today. Have a lovely weekend, and I will see you tomorrow for the week in review.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-14.mp3</guid>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-14.mp3" length="4282848" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
