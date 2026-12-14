@@ -7,6 +7,72 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Tuesday, 15 December</title>
+    <description>Good morning, and welcome to Byte-sized for Tuesday the fifteenth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, all eyes on a dinner in Miami. World leaders are gathering at President Trump&#x27;s Doral golf resort for a two-day G twenty summit, and the moment to watch is a private dinner between Trump and Xi Jinping tonight, ahead of the United States and China trade truce that expires on the tenth of January. International Intrigue expects no big breakthrough, because the structural disputes over Taiwan, tariffs and technology have not moved. Meanwhile, in Beijing, President Xi is reported to be uneasy that Shanghai&#x27;s booming A I sector is growing faster than Party oversight, and last week&#x27;s economic agenda flagged A I-driven job losses as a risk for the first time. For Japanese exporters, the truce deadline is the date to circle: if it lapses, tariff uncertainty returns just as budgets for twenty twenty-seven are being set. Via International Intrigue.
+
+Second, the chip war is becoming a question of physics. A proposed test would make each Nvidia A I chip prove its identity to a trusted server at a known location, and use the round-trip delay to cap how far away it can be. A reply within one millisecond puts the chip within about a hundred and fifty kilometres of the server, which, with a server in Taiwan, is enough to rule out mainland China. the only member of Congress with a doctorate in physics is pushing it as an export-control requirement, while Jensen Huang has resisted. At the same time, Washington now requires a licence to ship large helium refrigeration systems and several other quantum and chip-making technologies to any country at all, not just named adversaries. And on the other side, Huawei says it shipped more than a million Ascend A I products this year, ahead of plan, and expects tenfold growth in five years. For Japan&#x27;s equipment and materials makers, worldwide licensing rules mean export compliance now applies even to sales to allies. Via T L D R.
+
+Third, the regional chip roadmap from this week&#x27;s big semiconductor conference. T S M C will detail its A fourteen process, about twenty per cent denser than its current two-nanometre generation, with volume production in twenty twenty-eight. Samsung showed a prototype that bonds a light-based chip directly to a four-nanometre electronic one, part of a plan to offer full co-packaged optics by twenty twenty-nine, in direct competition with T S M C. Optical links are how the next generation of A I data centres will move data between chips, so this is where Japanese component suppliers will want to be in the room. Via T L D R.
+
+Fourth, a warning from Southeast Asia. Indonesia&#x27;s new vice president says his first official trip will be to the highland Papua region to address unrest, at a time when the Council on Foreign Relations describes the country as unravelling quickly in its biggest crisis since nineteen ninety-eight, with a slumping economy and a treason probe against a former police chief. Separately, Geopolitical Monitor looks at Thailand&#x27;s attempt to lead regional action against scam centres, working with both the F B I and Chinese police, but held back by grey money in its own politics and distrust of Cambodia. Via International Intrigue and Geopolitical Monitor.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, OpenAI&#x27;s comeback model. OpenAI has released G P T six point three Astra, which watches video and listens to audio directly rather than working from transcripts, and can work on a single problem for up to a full day. It sits about a point behind Anthropic&#x27;s Claude Fable five point two on one widely followed overall index, at roughly a quarter of the cost, and beats it on legal, science and finance tests. Sam Altman says OpenAI is &quot;so back&quot;, weeks after asking users to forgive the previous model. Claire Vo, on Lenny&#x27;s How I A I podcast, used it to delete almost a quarter of a million lines of old code overnight, but warns it is an excellent engineer and a poor product strategist. The business backdrop matters too: The Wall Street Journal reports OpenAI was behind its fourth-quarter revenue plan, yet Byrne Hobart notes it is still aiming to float in the first half of twenty twenty-seven. Via The Rundown A I, Lenny&#x27;s Newsletter and The Diff.
+
+Second, agents are reaching ordinary subscribers. Anthropic has opened Claude Duet, its proactive work agent, to paid subscribers in more than a hundred and fifty countries, everywhere except the European Economic Area, the United Kingdom and Switzerland. It now asks permission about a third less often for email, calendar and document work, but still asks before payments or deletions. Anthropic also published an updated risk report saying the danger from a misaligned model has risen, tied to how much stronger its newest internal system is than its August models. And in a large survey of nearly half a million people, safer A I was the most common request worldwide, while better access topped the list in lower-income countries. Via T L D R and The Rundown A I.
+
+Third, who pays when A I gets it wrong. Byrne Hobart argues the next big A I balance sheet is not debt but insurance. Lenders fund the known upfront cost of data centres; insurers will cover the unknown future cost of A I mistakes, such as an accounting firm&#x27;s A I-designed tax scheme that goes badly wrong. He notes that Google already hints it may reinsure the cyber policies it promotes, which starts to put a real price on misbehaving A I. For any company deploying agents with clients, the practical question is whether your professional indemnity cover even mentions A I. Via The Diff.
+
+Fourth, the physical strain of the A I boom. The American price index for computers rose ten and a half per cent in a year to November, the biggest jump since records began in nineteen ninety-seven, as memory chip costs feed through. In Texas, two thirds of the four hundred and twenty-nine proposed data centres seeking grid connections have no customer lined up yet, and regulators have started reclassifying these phantom projects. And the cooling startup Karman raised three hundred and twenty million dollars for rocket-style heat pumps that use carbon dioxide instead of water. Via T L D R.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, deeptech as a flight to safety. Sifted reports that the London firm Dawn Capital, known for business software bets, has scrapped plans to raise a new fund, widely read as a casualty of what investors now call the SaaS-pocalypse. In contrast, Bullhound Capital has closed three hundred and twenty million euros of a four hundred million euro fund, after switching to deeptech five or six years ago and hiring science doctorates instead of finance graduates. European deeptech funding is up about two point seven times on last year, at more than forty-eight billion euros so far. One anonymous investor puts it bluntly: venture is a succession of technology waves, and you adapt or die. Via Sifted.
+
+Second, American money keeps flowing into Europe, even as Andreessen Horowitz and Sequoia close their London offices. United States investors took part in two thirds of Europe&#x27;s rounds above a hundred million euros this year, and led nearly half. A I agents are their busiest category, while defence and robotics are growing fastest. Sifted&#x27;s founder argues Europe&#x27;s own institutions are the problem: European pension funds put roughly a quarter as much of their assets into venture as American ones do. That is a familiar argument in Tokyo too. Notable rounds include the A I startup Viktor, which raised a hundred million dollars at a two billion dollar valuation months after nearly running out of money, the A I safety company White Circle with sixty million, and Graphcore&#x27;s co-founder Nigel Toon, who is reportedly seeking hundreds of millions for a new chip startup. Via Sifted.
+
+Third, a quiet signal in hotels. The Indian hospitality group Prism, parent of Oyo, is finally going public after two false starts, and Marriott has bid for around five hundred million rupees of its shares. It is a small cheque for Marriott, but it rarely takes stakes in other hotel businesses. Prism today owns Motel Six, runs a growing premium brand called Sunday, and operates in more than thirty-five countries on a technology platform built in India. Skift asks whether Marriott is buying a window into how hotel operations are being rebuilt around software. Via Skift.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, a suspicious explosion in Serbia. A series of blasts destroyed the state-owned Prva Iskra plant outside Belgrade, one of Europe&#x27;s last two T N T factories, killing at least fourteen people. The plant has a history of accidents, but International Intrigue lists four red flags pointing at Russia: Moscow&#x27;s spies had publicly threatened Serbia over arms reaching Ukraine, Serbia had quietly resumed those shipments weeks ago, Europe has seen a string of suspected sabotage attacks, and a Russian intelligence officer expelled from Bulgaria over similar explosions recently turned up at the Russian embassy in Belgrade. Even without proof, every defence plant manager in Europe now has to wonder if they are next. Via International Intrigue.
+
+Second, a G twenty guest list that tells its own story. Russia&#x27;s foreign minister is attending, Ukraine&#x27;s President Zelensky was excluded as &quot;not a member&quot;, and full member South Africa was disinvited after disputes with Washington. Saudi Arabia&#x27;s crown prince is also absent. The read from International Intrigue is that Miami is less a forum for consensus and more a stage for rewarding friends and sidelining critics. Via International Intrigue and Geopolitical Monitor.
+
+Third, regulators are getting sharper teeth on A I and cloud. Virginia&#x27;s governor has proposed an A I agenda that includes using emergency powers to cut off computing power for models judged dangerous, and criminal charges for removing an open model&#x27;s safety guardrails. In Europe, the designation of Amazon Web Services and Microsoft Azure as gatekeepers could give companies more leverage at their next cloud renewal, though analysts advise testing an exit with a real workload before relying on it. Via The Rundown A I and T L D R.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+The first idea worth stealing: measure what people do, not who has access. The recruiting software company Metaview went from under twenty per cent to nearly ninety per cent weekly A I use in less than a year. The trick was to track use by person, team and tool, not count licences, which revealed surprises such as British sales staff shipping code. Its operations and finance teams, with no database background, replaced a master spreadsheet that only one person understood with a shared system anyone can question. And once use is that high, the remaining non-users are visible and can get tailored support. For anyone running a community or an internal programme, swap &quot;how many signed up&quot; for &quot;what did they actually do this week&quot;. Via Lenny&#x27;s Newsletter.
+
+The second idea worth stealing: the &quot;ask me&quot; rule. The Rundown&#x27;s guide to answering customer emails with A I starts by turning your website, prices and three past replies into a one-page fact sheet. The A I drafts replies using only that sheet, and wherever it does not know something it must write &quot;ask me&quot; rather than guess. As they put it, a gap you can see takes seconds to fill, but a discount it made up is one you have to honour or take back. It works just as well for event enquiries and sponsor emails. Via The Rundown A I.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+A I may change how we study the past. The economist Alice Evans points out that a single researcher can now read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking how ideas change over centuries, using archives that scholars spent decades putting online. Instead of picking a few telling examples, historians can be systematic: she recently analysed two hundred thousand Roman burial inscriptions. Tyler Cowen highlights it as a genuine advance, and for anyone with an interest in Japanese history, decades of digitised records are waiting to be read in the same way. Via Marginal Revolution.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and have a good Tuesday.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-15.mp3</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-15.mp3" length="5086512" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Monday, 14 December</title>
     <description>Good morning, and welcome to Byte-sized for Monday the fourteenth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1913,84 +1979,6 @@ That is all for today. Thank you for listening to Byte-sized, and have a good st
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-16.mp3</guid>
     <pubDate>Mon, 16 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-16.mp3" length="3978432" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Week in review, 15 November</title>
-    <description>Good morning, and welcome to Byte-sized, the week in review for the week of the ninth of November. It is Sunday the fifteenth, there are six sections, and the short version is this: a week that began with a model launch ended with the most important chief executive in technology out of a job. As ever, we start in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-Where the week landed: Japanese and Asian capital is now fully exposed to the cost of the A I build-out, both its upside and its bills, and the security climate around chips and North-East Asia has tightened sharply.
-
-First, SoftBank showed what the A I race costs. It swung to a quarterly loss of about one point one two trillion yen, roughly seven billion dollars, mostly from writing down deposits it paid to lock in power generation equipment for its American data centres, including an eight gigawatt project in Ohio. Yet by Saturday the same group was leading a five hundred million dollar round for Munich&#x27;s Agile Robots, alongside Nvidia and Hitachi. Put those two stories together and you get the shape of Japanese strategy: pay heavily for energy and infrastructure now, and buy exposure to physical A I abroad rather than wait to build it all at home. For anyone talking to Japanese manufacturers or investors, the question to ask is which of those two bets they are on. Via T L D R Hardware, and Sifted.
-
-Second, Asia is binding itself more tightly to the American labs and to European deep tech. Taiwan&#x27;s T S M C approved around forty-one billion dollars of capital spending and, more unusually, stakes of up to five hundred million dollars each in Anthropic and OpenAI. Meanwhile bankers at G P Bullhound came back from Seoul, Osaka and Singapore saying European deep tech came up in nearly every meeting, with Samsung now one of Europe&#x27;s kingmakers after leading Mistral&#x27;s three billion euro round. The line worth remembering is theirs: Asia has the factories and the customers, Europe has the inventions and is short of growth capital. Japan has a real chance to be the first stop for European founders, rather than an afterthought, if its corporates keep writing cheques of this size. Via T L D R Hardware, and Sifted.
-
-Third, security in North-East Asia ahead of the A P E C summit, now less than two weeks away. C S I S spent the week asking whether the American, Japanese and South Korean partnership agreed at Camp David three years ago is still standing, how durable the Russia and North Korea axis really is, and what the Chinese Communist Party&#x27;s Fifth Plenum means now that Xi Jinping has tightened his grip again. Seoul says it will keep the International Atomic Energy Agency informed about its nuclear-powered submarine programme, and there are reports that China, Russia and the United States may use A P E C to commit to keeping A I under human control in nuclear arsenals. For Tokyo, the thread running through all of it is the same: more uncertainty in its own neighbourhood, at the very moment Washington&#x27;s attention is stretched. Via C S I S.
-
-And one number to carry into the new week: China&#x27;s trade surplus has passed one trillion dollars in the first ten months of the year, on course for another record. Alongside it, keep an eye on Indonesia, where the vice president&#x27;s resignation has raised questions about stability in a country that matters enormously to Japanese investment in nickel, batteries and infrastructure, and on India, where states such as West Bengal are now offering investment support worth up to one hundred and twenty per cent of eligible spending on plant and machinery. Manufacturers hedging away from China have more suitors than ever. Via International Intrigue, and C S I S.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-Where the week landed: the model race barely paused, but the real story was the people and the money. Nvidia lost its founder, Anthropic set out to make the largest stock market debut in history, and agents started spending real money.
-
-The story of the week, and probably of the quarter: Jensen Huang has resigned as chief executive of Nvidia and left its board. It unfolded in stages. On Tuesday, Huang apologised for an affair with a former Singapore-based executive whom American intelligence believes was working for China&#x27;s Ministry of State Security, and who ran Megaspeed, a firm that bought billions of dollars of restricted Nvidia chips. By Thursday, The New York Times had reported a second relationship with a vice president reporting to him, and the board was preparing to remove him. By Friday he was gone, and Reuters had reported a third. The finance chief, Colette Kress, is interim chief executive, and long-time director Harvey Jones becomes the company&#x27;s first board chair. Nvidia lost more than four hundred billion dollars in market value in two sessions. The product roadmap is largely set through twenty twenty-eight, so the near-term risk is less about chips and more about the big architecture bets and partnerships that Huang personally drove. The next date to watch is Tuesday the seventeenth, when Nvidia reports quarterly results. Via The Rundown A I, T L D R A I, and T L D R Hardware.
-
-Second, the money. Anthropic has launched the roadshow for its listing on Nasdaq under the ticker A N T, at seventy to seventy-eight dollars a share. That would value it at about one point four trillion dollars and raise up to sixty-four billion, and Bloomberg reports the order book is already several times oversubscribed. It would be the largest debut ever, ahead of SpaceX. OpenAI, for comparison, reportedly raised eleven billion dollars at a one point two five trillion dollar valuation, short of the thirty billion it was said to want, though it also posted its first ten billion dollar quarter. The read from the week: investors are getting choosier about A I valuations, but not about the leaders. Via T L D R Fintech, T L D R A I, and The Rundown A I.
-
-Third, the models. Anthropic opened the week with Claude Fable and Mythos five point two, cheaper and faster, with Fable going straight to the top of the Artificial Analysis leaderboard, and followed it with spreadsheets, whiteboards and a meetings assistant inside Claude. Google answered with Gemini four Carbon, strong on coding at less than half the cost per task of its nearest rival, and then Gemini four Hydrogen, a faster and cheaper model for agents, plus its first Gemini smart glasses, built with Samsung. Meta&#x27;s small Muse Ember model is going after the budget end. The pattern is clear: price per task, not raw intelligence, is where the competition now sits. And in the background, the forecasters behind the A I twenty twenty-seven scenario brought their timelines forward again, now putting an A I that matches the best human A I researchers somewhere between May and November of next year. Via The Rundown A I, T L D R A I, and Every.
-
-Fourth, the agents went shopping. OpenAI let businesses claim verified profiles inside ChatGPT and set up their own shopping agents. Replit&#x27;s agent can now buy supplies and run Google Ads campaigns, Meta&#x27;s assistant can phone businesses for you, and Travelport completed a live flight purchase made by an A I agent. PhocusWire&#x27;s weekend wrap called it quite a week for agentic news in travel, yet travel executives on earnings calls admitted that only a trickle of bookings is actually coming through these channels so far. And some businesses are closing the door: United Airlines is blocking unauthorised agents from its app and website. The open question for the new week is who controls the rails when agents transact, and who gets to say no. Via The Rundown A I, T L D R A I, T L D R Founders, Skift, and PhocusWire.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-Where the week landed: Europe&#x27;s chip and defence startups are suddenly flush, the travel industry discovered OpenAI as a competitor, and the business model of software is quietly shifting under founders&#x27; feet.
-
-First, Europe is finally funding its own A I hardware. Fractile, a British company designing inference chips, confirmed a five hundred and forty million pound round backed by the United Kingdom&#x27;s Sovereign A I fund and the British Business Bank, the largest semiconductor round Europe has ever seen. Sifted counts about three point two five billion euros raised by European chip startups this year, almost four times the whole of last year, and has mapped more than a hundred of them. Defence is just as hot: Onodrim raised three hundred million dollars to roll up defence and space manufacturers, and Uforce raised seven hundred million dollars. The obvious question after Friday is whether Huang&#x27;s exit cools this, since Nvidia joined thirteen European megarounds in the past year. The early answer from investors is no: demand from hyperscalers, national A I programmes and the big labs is locked in for years. Via Sifted.
-
-Second, OpenAI bought its way into travel. It acquired Odessia, a nine-month-old A I travel agent founded by Francis Davidson, who previously ran Sonder, a day after PhocusWire named it one of its Hot twenty-five travel startups for twenty twenty-seven. Skift&#x27;s read is that OpenAI was buying a team with a decade of lodging experience, not revenue. The strategic question for Booking dot com and Expedia is whether ChatGPT becomes the place where trips start and finish, leaving them as suppliers in the background. Via Skift, and PhocusWire.
-
-Third, the lessons on the business of software were the most useful of the week. A SaaStr analysis found A I startups still keep about eighteen per cent of staff in sales, while support shrinks below two per cent. A well-designed business agent can double what a customer pays, because it draws on labour budgets rather than software budgets. And the founder of Groove, a profitable support software company, has stopped selling new subscriptions because A I is shrinking his customers&#x27; teams, and with them the seats they pay for. Add Lenny Rachitsky&#x27;s job market data, with forward deployed engineers up nearly fivefold in a year, and Sequoia closing its scout programme while Northzone opens one built on hands-on operators, and the message is consistent: the value is moving to people who deploy A I inside real businesses, and seat-based pricing is becoming a liability. Via T L D R Founders, Lenny&#x27;s Newsletter, and Sifted.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-Where the week landed: the Nvidia affair turned into a national security story, chip export controls look set to tighten, and Western governments are learning to regulate A I by folding it into existing rules rather than building new fences.
-
-First, chips and espionage. What started as a scandal became a matter for congressional committees, who want a closed-door briefing from Huang. The evidence is uncomfortable: around fifty thousand of Megaspeed&#x27;s chips reportedly vanished, Singapore is investigating the company, and a separate forensic analysis suggests DeepSeek, Moonshot A I, MiniMax and Ant Group have had access to Nvidia&#x27;s export-controlled Blackwell chips. That analysis does not show where the chips were or whether rules were broken, but the political direction is plain. Expect tighter oversight of chip sales routed through Southeast Asia, and perhaps a push to treat key chip firms more like defence contractors. That matters directly to Japanese chip equipment makers and to Tokyo&#x27;s own economic security policy. Via International Intrigue, The Rundown A I, and T L D R A I.
-
-Second, A I governance moved in two directions at once. In Paris, France launched the Paris Call for A I Safety and Security, with OpenAI, Anthropic and Mistral committing to build emergency off switches into their most advanced models. In Washington, the Office of the Comptroller of the Currency told bank examiners not to treat A I as a separate risk category at all, a technology-neutral approach. For conversations with Japanese regulators and enterprises, both are worth knowing: Europe is setting safety norms at the frontier, while American financial regulators are absorbing A I into ordinary supervision. Via The Rundown A I, and T L D R Fintech.
-
-Third, the wider picture stayed crowded. In Washington, the President replaced his chief of staff with the immigration hardliner Stephen Miller after the midterm losses. Christine Lagarde will leave the European Central Bank early, in February, to lock in a technocratic successor before France&#x27;s twenty twenty-seven election. Talks on Ukraine resumed in Abu Dhabi and quickly ran into tension, and the American position on Iran remains muddled, with Vice President Vance removed from the talks. Through all of it, the theme for Asia-facing businesses is a United States more focused on home and the Americas, and allies being asked to carry more of the weight themselves. Via International Intrigue.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-Where the week landed: as A I floods every channel, the ideas that stood out were about trust, tangible things and human judgement.
-
-The idea worth stealing this week comes from Priya Parker, who wrote twice about traditions that no longer fit. Families, teams and communities change, but their rituals often do not, and a gathering that once brought people together can start to ask too much of them. Her method is simple: ask what is still precious, then keep, edit or cut parts of the tradition, starting small. If you run a recurring meetup or an annual offsite, try asking your regulars that one question before you redesign it. Via Priya Parker.
-
-A second theme ran through several sources: in an age of generated content, people want proof that a human was involved. Sifted described the creator in residence, where brands bring a trusted storyteller in-house instead of paying creators post by post, citing a survey in which seventy-eight per cent of people said brands feel cringey when they lean on A I too much. Scan Club reported the rise of the adult goodie bag, small take-home objects that give guests tangible proof they were there. And the startup Needle booked three hundred and twenty-one sales calls in two months by writing only to people who had just commented on posts about its problem, with A I drafting each note and a person approving every one. The common thread: reach people when they have shown they care, give them something real, and keep a human in the loop. Via Sifted, Scan Club, and T L D R Founders.
-
-And one format to borrow for the new year: Fukuoka Now&#x27;s Kyushu Roundtable, which takes a single theme and a single expert, then ends with a social. The next one, on the fourth of December, is on cycling and urban mobility, followed by a year-end party. One theme, one guest and time to talk afterwards is a recipe any community can repeat. Via Fukuoka Now.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-Of all the ideas this week, the one most worth keeping comes from Tomas Pueyo, who asked what happens to a profession when A I makes its work ten times cheaper. Using American tax returns, he notes professionals already file about eighty-eight million of the roughly one hundred and sixty-six million returns each year, so even if every remaining filer signed up, customers could rise by less than ninety per cent. If prices fall by ninety per cent, revenue for the whole industry would still shrink by at least four fifths. Whether any job grows or shrinks, he argues, comes down to one question: does cheaper work unlock enough new demand to make up for the lower price. It is a useful test to apply to your own field before the coming year does it for you. Via Uncharted Territories.
-
-That is the week. Thanks for listening to Byte-sized, enjoy the rest of your Sunday, and I will see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-15.mp3</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-15.mp3" length="5842368" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
