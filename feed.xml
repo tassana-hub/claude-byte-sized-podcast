@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Saturday, 19 December</title>
+    <description>Good morning, and welcome to Byte-sized for Saturday the nineteenth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, how Japan rerouted its oil. The Strait of Hormuz has been effectively closed to normal commercial shipping since the end of February, and new analysis from the C S I S Japan Chair uses ship-tracking data to show what that has done to Japan&#x27;s energy imports. Crude oil took the heavier hit, but Japanese companies adapted by loading at alternative ports and sailing longer routes, while liquefied natural gas was much less affected because Japan relies far less on the Middle East for gas. The catch is that longer voyages mean higher costs and less predictability, and the new routes have not removed Japan&#x27;s exposure to conflict so much as moved it somewhere else that is also risky. The author argues the episode shows how much Japan&#x27;s energy security rests on private companies moving quickly, and that the next step is closer work with the United States and other partners to diversify supply. Via the C S I S Japan Chair.
+
+Second, Seoul heads to Mar-a-Lago. South Korean President Lee Jae-myung is meeting President Trump in Florida, and the C S I S Korea Chair convened a panel including Victor Cha and former ambassador Mark Lippert to take stock of the alliance beforehand. The context is a year of tariff pressure, arguments over who pays for American troops, and uncertainty about North Korea policy. For Japan, any shift in the Washington to Seoul relationship matters directly, because so much of Tokyo&#x27;s regional security planning assumes the two alliances move together. Via the C S I S Korea Chair.
+
+Third, putting numbers on the Australia alliance. The C S I S Australia Chair has launched a United States to Australia economic dashboard with more than sixty interactive charts on trade, investment, critical minerals, energy and research, all drawn from official data. Their point is that the economic side of the alliance has long been underweighted, and the data has been scattered across more than twenty institutions using different units and timetables. The same week, the chair testified to the Senate on the shortage of skilled, security-cleared workers for the AUKUS submarine programme. For anyone in Japan building a case for Japan to Australia cooperation on minerals or defence, it is a useful model of how to make an alliance legible to business. Via the C S I S Australia Chair.
+
+Fourth, a Tokyo idea for cheaper A I memory. Researchers at the University of Tokyo have shown a way to stack forty-eight memory chips on their edges and wire them through an organic layer underneath, without the expensive vertical drilling that today&#x27;s high-bandwidth memory needs. With memory now the most profitable part of the A I hardware boom, a cheaper way to pack it densely next to a processor is exactly the kind of research Japanese equipment makers will want to commercialise. Via T L D R Hardware.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, Claude goes digging in biology. Anthropic has published an open catalogue of two hundred and seventy candidate discoveries in molecular biology, found by Claude agents combing through public genetic data. The agents produced around two point three million raw leads, other agents critiqued and checked them against the literature, and about sixty thousand reached review before the final cut. Ideas include a possible new family of D N A cutting enzymes that might help gene editing, and a suggestion that a widely used mouse cancer model may actually be four unrelated tumours. Anthropic&#x27;s own lab has early support for four of them, and it is offering researchers up to one hundred million dollars in grants and credits to test the rest. This year&#x27;s big A I breakthroughs were in mathematics; biology was always expected to be the harder test. Via The Rundown A I.
+
+Second, Washington wants a kill switch on A I chips. Commerce Secretary Howard Lutnick told the Senate his department is drafting a rule, expected within a month, that would require chipmakers such as Nvidia to build in software that can remotely shut down export-restricted chips if they turn up in China. In a combative three-hour hearing, he defended Nvidia&#x27;s chief executive and said the Justice Department will soon indict people linked to a smuggling network. The pressure is real: Foxconn has just fired workers at a server subsidiary for allegedly stealing hundreds of Nvidia&#x27;s top chips, believed to have been sent to China. The risk is that hardware Washington can switch off becomes hardware other countries would rather not buy, which could speed up China&#x27;s push for its own chips. Via The Rundown A I and T L D R Hardware.
+
+Third, the fight over open models. Gergely Orosz at The Pragmatic Engineer argues that open models, mostly Chinese, are eating into the big labs&#x27; business. On one developer platform, open models went from three per cent of A I spending in May to thirty-one per cent now, and companies such as Pinterest report cost cuts of around ninety per cent by switching. Into that comes the TRACE Act, a bipartisan bill that would force hosting platforms like Hugging Face and GitHub to verify the identity of anyone downloading certain foreign models. Orosz reads Microsoft&#x27;s and Anthropic&#x27;s calls for strong safety rules as, in effect, protecting their position. On the other side, Jeff Dean, Yann LeCun and Andrew Ng have signed an open letter against the bill. For Japanese companies building on cheap open models, this is one to watch closely. Via The Pragmatic Engineer and The Rundown A I.
+
+Fourth, two numbers on the A I economy. Microsoft three six five Copilot added about five million paid seats last quarter, down from thirteen million the quarter before, the slowest growth since Microsoft began reporting the figure, and it quietly left the number out of its latest earnings. Meanwhile memory maker Micron posted sixty-three point six billion dollars of revenue in a single quarter, more than four and a half times a year earlier, with profit margins that look more like a software company&#x27;s. The money in A I is still flowing to the picks and shovels faster than to the software seats. Via T L D R I T and T L D R Hardware.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, Europe&#x27;s unicorn class of twenty twenty-six. Fifty-five European startups crossed a one billion dollar valuation this year, almost double last year and the most since twenty twenty-one. But the mix has changed: the money is going into chips, robots and defence rather than delivery apps and marketplaces. London produced more unicorns than any other European country, three companies hit unicorn status in the same year they were founded, and A I agents have overtaken payments as the most prolific category. Via Sifted.
+
+Second, the squeeze on small funds. A record eight thousand, six hundred and twenty-five American startups raised a first round in the first nine months of the year, but only two hundred and eleven emerging venture funds closed, against nine hundred and twenty-seven in twenty twenty-two. That is forty-one startups for every new small fund, while established firms on their fourth fund or later took a record eighty-eight per cent of venture dollars. The advice from The V C Corner is that first and second funds beat the median more often, move faster and care more about each cheque, so founders should line up two or three of them before bringing in a lead. Via The V C Corner.
+
+Third, who actually becomes a founder. A new study by Raj Chetty and colleagues, linking tax records for ten million business founders, finds that the strongest driver of starting a high-growth company is not family money or childhood neighbourhood, but early-career experience working in entrepreneurial sectors. Their counterfactual: if young people from poorer families and low-startup regions got the same early jobs as their richer peers, America would create about thirty per cent more high-growth firms. For anyone designing startup programmes in Japan, the lesson is that internships and first jobs in startups may matter more than grants. Via Marginal Revolution.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, China&#x27;s retaliation playbook has grown up. A C S I S commentary by Francesca Ghiretti argues that Beijing has replaced its old, blunt and deniable coercion, such as quietly slowing rare earth shipments to Japan in twenty ten, with a fast, formal, legal toolkit of export controls, entity lists and supply-chain security rules. Export licensing now doubles as intelligence gathering, giving Beijing a map of foreign companies&#x27; vulnerabilities, and its targeting has become far more precise. Her advice: assume retaliation is likely for any measure touching a sector China sees as strategic, treat calm periods as time to prepare, and build collective defence so no single country faces China alone. With China&#x27;s suspended rare earth rules up for renewal in January, this is timely for anyone advising Japanese firms. Via the C S I S Economics Program.
+
+Second, Britain bets on A I sovereignty. Prime Minister Andy Burnham has unveiled a ten-year plan pledging to end the United Kingdom&#x27;s dependence on foreign A I and to make it one of the world&#x27;s leading manufacturers of A I chips. It is an ambitious target for a country with little chip fabrication today, but it fits a wider pattern of governments, Japan included, treating compute as national infrastructure. Via Sifted.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: plan the ending. Priya Parker writes about a group of playwrights who agreed from the start to produce exactly thirteen plays and then disband, however successful they were, with an implosion party to mark the end. Her argument is that endings are not failures but part of a group&#x27;s natural life, and that most communities drift into a slow fade instead of a connected goodbye. If you run a cohort, a meet-up series or a volunteer team, try deciding up front how and when it ends, and design a final gathering that names what the group achieved. Via Priya Parker.
+
+And a second: think smaller. In Community Inc, Joshua Zerkel, who has built community programmes at Evernote, Asana and now Anthropic, argues that as A I makes answers easy to find, a community&#x27;s value shifts away from question and answer forums and towards smaller, more focused spaces where interactions actually mean something. Smaller groups are also easier to tie to retention and growth, which is how community teams prove their worth. Via Community Inc.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+Economist Alex Tabarrok calls it the prediction market paradox. Americans are happy to bet on sports, where the odds add almost nothing to society, yet a bipartisan bill now wants to ban prediction markets on clinical trials, where knowing whether an Alzheimer&#x27;s drug will pass could genuinely improve investment decisions. He points out that when Eli Lilly let fifty employees trade on six drug candidates, their market picked all three winners and beat management&#x27;s own forecasts. His conclusion is that the socially responsible move is not to ban such markets, but to subsidise them. Via Marginal Revolution.
+
+That&#x27;s all for today. Thanks for listening to Byte-sized, and have a lovely weekend.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-19.mp3</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-19.mp3" length="4596336" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Friday, 18 December</title>
     <description>Good morning, and welcome to Byte-sized for Friday the eighteenth of December. We have six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1923,70 +1987,6 @@ That&#x27;s it for today. Thanks for listening to Byte-sized, have a lovely week
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-20.mp3</guid>
     <pubDate>Fri, 20 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-20.mp3" length="4457952" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Thursday, 19 November</title>
-    <description>Good morning, and welcome to Byte-sized for Thursday the nineteenth of November. Six sections today, starting as always in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, the three-way summit and the view from Tokyo. President Trump meets Xi Jinping and Vladimir Putin together today, the first ever sit-down between the leaders of the three countries, with nuclear non-proliferation officially on the agenda. Xi used his warm-up talks with his &quot;old friend&quot; Putin to say Moscow and Beijing should lead the move towards a multipolar world. International Intrigue doubts any meaningful deal will come out of it, but argues that Xi and Putin still win simply by having an American president sit at the table and appear to accept their idea of great-power spheres of influence. The Council on Foreign Relations, flagged in the CSIS nuclear policy briefing, adds that a breakthrough on bringing China into arms control is unlikely. For Japan, that framing is the worry: any hint of carving up regions between big powers leaves allies like Tokyo and Seoul wondering where they sit. Via International Intrigue and CSIS.
-
-Second, what it means for North Korea. The CSIS Korea Chair, Victor Cha, recorded a special episode of his podcast, The Impossible State, with the North Korea scholar Andrei Lankov and the Russia specialist Maria Snegovaya, on what the summit could mean for Pyongyang. The questions they focus on are what Putin hopes to gain, whether a separate Trump and Kim Jong Un meeting is back in play, and how the summit could reshape Russia&#x27;s growing military partnership with North Korea. For Japan, any Trump and Kim channel that skips over abductions and short-range missiles is a familiar fear, so this is worth watching closely over the next few days. Via CSIS.
-
-Third, Malaysia starts trading access to rare earths. On a state visit to Kuala Lumpur, President Macron raised France&#x27;s ties with Malaysia to a strategic partnership and won an exemption from Malaysia&#x27;s strict ban on exporting raw rare earths. Malaysia brought in the ban in twenty twenty-four to force more processing at home, but it created a bottleneck of stranded material, so the government is now easing the rules case by case for partners who invest locally. A French firm, Carester, announced a large local joint venture in July. Japan is one of the biggest players in Malaysian rare earths and has spent years building supply outside China, so the signal for Tokyo is clear: in Southeast Asia, access to critical minerals now comes in exchange for investment in local factories. Via International Intrigue.
-
-And fourth, a political crisis in Mongolia. President Ukhnaa says he will resign over accusations, which he denies, that he took twenty-five million dollars in kickbacks from a huge railway project carrying coking coal into China. Mongolia has also had three prime ministers in nine months. That instability makes it harder for the landlocked country to keep up its &quot;third neighbour&quot; policy of balancing China and Russia with partners such as Japan, America and South Korea. Via International Intrigue.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, OpenAI&#x27;s new models get rough reviews. OpenAI has released G P T six point two Astra, its top model, and G P T six point two Sol, a cheaper everyday model, in ChatGPT, its Codex coding tool and its developer platform. On the independent Artificial Analysis rankings, Astra now sits second, behind only Anthropic&#x27;s Fable five point two, and Sol matches September&#x27;s top model at roughly fifteen per cent of the cost per task. But there is no real improvement in coding, Sol actually slips backwards there, and some early testers were scathing, with one calling it the worst model OpenAI has released. OpenAI&#x27;s own safety assessment also puts Astra at its &quot;high&quot; threshold for A I self-improvement, a first for a public release. The Rundown&#x27;s read is that the timing is awkward, landing days before Anthropic goes public. Via The Rundown A I and T L D R A I.
-
-Second, Nvidia keeps growing without its founder or China. Nvidia reported third-quarter revenue of about one hundred and sixteen billion dollars, with data-centre sales up a hundred and ten per cent, and guided to around a hundred and thirty billion dollars next quarter while assuming zero data-centre revenue from China. On the same call, the board chair said the company does not intend to bring back Jensen Huang, despite Huang&#x27;s first public statement admitting &quot;serious mistakes&quot; and saying he would be honoured to return. Nvidia has set up an executive committee to oversee export-control compliance, and Huang testifies before Congress on the first of December. Via T L D R Hardware, The Rundown A I and International Intrigue.
-
-Third, A I finds a hole in Java, and NATO buys in. A startup called Calif says OpenAI&#x27;s cyber model helped it find a critical flaw in Java, the programming language running inside nine in ten of America&#x27;s largest companies, which let it break into a login system used by NASA and CERN. Oracle shipped a fix on Tuesday. On the same day, OpenAI revealed that NATO&#x27;s technology and cyber agency is using its security models to protect allied networks, and that Europe&#x27;s cybersecurity agency has already used them to find four flaws in E U systems. After a month of attacks and outages, this is the clearest sign yet that A I is now on both sides of cyber defence. Via The Rundown A I and T L D R InfoSec.
-
-And fourth, the cheaper end of the market gets crowded. Microsoft released seven new models built to be good enough at a low price, including a coding model in GitHub Copilot that reaches about ninety-eight per cent of OpenAI&#x27;s coding quality at about forty per cent of the price. Google&#x27;s Gemini app can now call businesses, book appointments and shop within a spending limit you set. For anyone buying A I for a team, the practical point is that &quot;good and cheap&quot; options are multiplying faster than the headline frontier models. Via T L D R A I.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, a five billion dollar round for A I drug discovery. Isomorphic Labs, the Alphabet-backed spin-out from DeepMind, has raised five billion dollars, co-led by Greenoaks and Sequoia, only six months after a two point one billion dollar round, at a reported valuation of around fifty billion dollars. The money pays for its drug-design engine, new foundational biology models, and its first programmes heading towards clinical trials, with partners including Eli Lilly, Novartis and Johnson and Johnson. Via Sifted and T L D R Hardware.
-
-Second, robots and agents keep pulling in money. Genesis A I raised a five hundred million dollar Series A at a three and a half billion dollar valuation to build Eno, a wheeled robot with no head that skips the human form altogether. In London, Model M L, which builds personal A I agents for bankers, consultants and investors, raised two hundred and fifty million dollars led by General Atlantic and QED. And in Paris, Remanence raised a thirty million dollar seed round to turn the work traces of A I agents into specialised models whose weights the customer owns. Sifted also notes Europe is bracing for Anthropic&#x27;s listing this week, with many hoping a strong debut frees up capital for the continent&#x27;s own A I companies, and others fearing it could trigger a correction. Via Sifted and T L D R Hardware.
-
-Third, the &quot;SaaS-pocalypse&quot; may be overstated. Software shares lost an estimated two trillion dollars earlier this year on fears that A I would replace business apps. But Stripe&#x27;s new weekly index of non-A I software companies billing through its platform shows revenue up more than thirty per cent on a year ago. The caveats matter: most of those firms sell self-serve products paid by card, not the big enterprise names whose shares fell, and companies that shut down simply drop out of the index. Still, it is a useful corrective to the idea that ordinary software businesses have stopped growing. Via T L D R Founders.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, the biggest banking leak in history. A consortium of more than fifty newsrooms has published Inside Deutsche Bank, built on fifteen million leaked emails, chats and audits, which is larger than the Panama Papers. Among the early findings: by twenty twenty, just seventeen clients on an American Treasury list generated half the bank&#x27;s private Russian revenue; payments tied to suspected North Korean front companies went through, some with &quot;North Korea&quot; written in the transfer; and in twenty nineteen the bank moved around twenty-two billion dollars a year of Colombian business without filing a single suspicious activity report. Deutsche shares are down nearly eight per cent this week, and the bank says these issues date back many years. For anyone with European banking relationships, expect compliance teams to get much stricter, very quickly. Via International Intrigue.
-
-Second, export controls: more enforcement, less help. A CSIS commentary, written with the University of Georgia, says the American Commerce Department is moving from engaging with industry to simply enforcing export controls. Rules are changing through website postings and letters to individual companies rather than formal regulations, penalties are rising, and lists of risky buyers are not being kept up to date, so firms have to make more judgement calls themselves. The authors propose clearer guidance, shared industry best practice, more trained compliance staff, and A I screening tools with humans checking the results. Small and mid-sized firms will feel this most, including Japanese suppliers selling into American supply chains. Via CSIS.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing, from Ramp: brand as infrastructure. Ramp&#x27;s in-house designers kept getting asked to remake the same decks and one-pagers for other teams. So they handed that work to a Slack agent that builds new materials from approved examples the designers create, with automated checks for broken layouts and missing fonts before anything goes back. One contractor automated about ninety per cent of the company&#x27;s whitepaper work in her second week. The trick is the loop: every new hand-made piece becomes another example the system learns from, so the designers spend their time on things nobody has made before. Via T L D R Founders.
-
-And a second idea, from David Spinks: build a village, not just a sounding board. In the middle of a product launch, with two of his three children ill, Spinks says what saved the week was neighbours and family who actually took work off his plate. He is applying that to his new small-group masterminds, of six to ten people, where the norm is to roll up your sleeves, for example by reviewing each other&#x27;s sponsorship decks or showing someone how you set up your sales system, rather than just giving advice. For anyone running a community, the test is simple: do your members only listen to each other, or do they actually help each other get work done? Via David Spinks.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-When MTV switched off its round-the-clock music video channels, a solo creator known as Flex rebuilt the experience in forty-eight hours from an apartment in Albania. The free, ad-free site has grown from about twenty thousand to more than a hundred and thirteen thousand hand-picked videos, with software doing the checks and a human deciding what goes on each channel and in what order. Measuring the archive has thrown up some lovely findings: Def Jam videos cut every two point seven seven seconds on average, while Sub Pop&#x27;s grunge videos really do have the least movement of any major independent label. The point, Flex says, is not a library you search, but a channel you leave on that takes you somewhere. Via Why Is This Interesting.
-
-That&#x27;s it for today. Thanks for listening to Byte-sized, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-19.mp3</guid>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-19.mp3" length="4468176" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
