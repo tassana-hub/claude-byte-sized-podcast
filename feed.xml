@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Tuesday, 22 December</title>
+    <description>Good morning, and welcome to Byte-sized for Tuesday the twenty-second of December. Six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, Japan&#x27;s defence budget reaches a new scale. This week&#x27;s Geopolitical Monitor briefing leads its Asia coverage with Japan&#x27;s four hundred and ten billion dollar defence plan, one of the largest military spending commitments in the country&#x27;s post-war history. The briefing puts it next to a disputed readout of a call between Presidents Trump and Xi, which tells you how closely Tokyo&#x27;s build-up is being read against the state of relations between Washington and Beijing. For anyone talking to government or defence-industry people in Japan this week, expect procurement, local production and the alliance with America to dominate the conversation. via Geopolitical Monitor.
+
+Second, Japan Airlines is caught up in a run of travel data breaches. Skift&#x27;s lead story this week says travel data has become a prized target for hackers, and names Japan Airlines alongside Booking dot com and Ryanair as companies whose customers were exposed through outside vendors. Booking dot com&#x27;s second breach of the year may have leaked passports and identity documents held by a verification supplier. Skift&#x27;s question for twenty twenty-seven is whether airlines and hotels will start limiting how long their vendors can keep passport data. via Skift.
+
+Third, an alliance check-in for Seoul. The Korea Chair at the Center for Strategic and International Studies held a live podcast on Monday about the summit between America and South Korea at Mar-a-Lago, asking what happened there and what comes next for the alliance. Little detail came through in the invitation itself, but the fact that the summit got its own episode within days shows how much is riding on it for trade, troops and chips in the region. via C S I S Korea Chair.
+
+Fourth, two robotics notes from Asia. China&#x27;s industry ministry and eight other government departments have published guidelines for a national humanoid robot standards system, aiming for at least one hundred key standards by twenty twenty-eight, covering everything from limbs and parts to safety and ethics. The aim is to turn China&#x27;s early lead into a supply chain where parts work together. Meanwhile Hyundai has been testing Boston Dynamics&#x27; Atlas humanoid at its Georgia plant: it completed ninety-eight per cent of its tasks, but managed only about thirty parts an hour against the sixty the line needs, and needed a spoken nudge roughly every twenty minutes. via T L D R Hardware.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, Anthropic passes two trillion dollars. Anthropic&#x27;s shares rose twelve per cent on Friday, ending a six-day rally that took its market value above two trillion dollars for the first time. The stock had a shaky start after its record November listing, but has fallen on only two days since late November, and it joins the Nasdaq one hundred index this week. One analyst started coverage with a buy rating, arguing that most of the company&#x27;s earnings are still ahead of it. via T L D R Fintech.
+
+Second, OpenAI&#x27;s computer-using assistant reaches Windows. ChatGPT&#x27;s Skydive feature can now guide people through Windows applications, or click and type for them, watching a live view of the desktop with permission. Eligible paying users on Windows and Mac can try it for up to an hour a week until the second of January. Alongside that, a revealing talk from OpenAI&#x27;s engineers: it took the company about six years to reach its first million code changes, and just six months to reach its second, as coding agents piled in. Their success rate for merging changes fell below ninety per cent, and they rebuilt the whole system so unrelated work could run in parallel. via T L D R I T.
+
+Third, agents that shop and pay. Stripe has launched Vault, a service that stores customers&#x27; card details for businesses, including for payments run through other processors and purchases made by A I agents. The agents get tokens and single-use codes, so they never see the real card number. It lands as a study of one hundred and thirty large American retailers found that Meta&#x27;s shopping agent bought successfully from one hundred and ten of them without saying it was an A I, while an agent that did identify itself was blocked by around one in ten sites. Today&#x27;s bot defences, in other words, punish honesty. via T L D R Fintech and T L D R I T.
+
+Fourth, a reminder that the cloud can trip over itself. Microsoft says the big Azure outage on the thirteenth of December was caused by its own internal security scan, which set off a bug in the software that monitors storage servers. The scan ended within about an hour, but full recovery took more than eighteen hours, and a permanent fix won&#x27;t be fully in place until April. And a budgeting warning for next year: the research firm I D C estimates that rising hardware, software and cloud prices will swallow about forty cents of every extra dollar companies add to their technology budgets in twenty twenty-seven. via T L D R I T.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, the investor behind seventy-six billion dollars of exits. The V C Corner interviewed Martin Casado of Andreessen Horowitz, three of whose companies sold this year for a combined seventy-six billion dollars, including Cursor to SpaceX for sixty billion in stock. His approach is to start from the market rather than a checklist of founder traits: operations-heavy markets need detail-obsessed founders, product markets need product obsessives, and hard technical markets need the person who can crack the problem. He says the Cursor decision took an hour, because his team had already mapped every competitor and spoken to their customers. The lesson for founders: by the time you pitch, the investor has probably already called your customers, so make sure they name you as the leader. via The V C Corner.
+
+Second, Europe&#x27;s robotics boom, seen from Zurich. Sifted reports that European robotics startups have raised six point six billion euros this year across one hundred and seventy-three deals, more than three times last year&#x27;s total, and that Zurich had more robotics deals in twenty twenty-five than any other European city. At a demo day in an old military hangar, founders showed everything from modular military ground robots to a humanoid built in two months with swappable arms and legs. The mood was upbeat, but investors expect twenty twenty-six&#x27;s hype to give way to hard questions next year about real customers and revenue, and expect foreign buyers to come shopping. Separately, Britain produced twenty-one new tech unicorns this year, more than any other European country. via Sifted.
+
+Third, fintech&#x27;s slower year. Fintech venture funding reached about sixty-one billion dollars this year, up only eight per cent, while overall venture funding grew almost eighty per cent and A I funding more than doubled. Investors now expect the next wave to come from the plumbing: payments tools for A I agents and stablecoin networks for cross-border money. One fintech veteran firm, Ribbit Capital, has filed for three new funds that could total one and a half billion dollars, and is already backing A I, robotics, defence and energy companies. via T L D R Fintech.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, America tightens chip exports. The Senate passed a package of export-control bills without objection early on Sunday. It would give Congress oversight of decisions to export advanced chips, restrict overseas sales of high-end chipmaking tools, and require restricted chips to carry a security feature that guards against diversion. The House was expected to vote on Monday; if it doesn&#x27;t pass before the new Congress sits in January, the Senate has to start again. Security experts and Nvidia oppose any built-in kill switch, warning it could become a hacking target, and Nvidia has separately paused shipments to China of some chips it is still allowed to sell there. For Japanese chip-equipment makers, the tool restrictions are the part to watch. via T L D R Hardware and T L D R I T.
+
+Second, regulators close a loophole on A I deals. American competition authorities, the Federal Trade Commission and the Justice Department, have said that so-called reverse acquihires, where a big company hires a startup&#x27;s team and licenses its technology without formally buying it, will face normal antitrust scrutiny. Many of the largest A I talent deals of the past two years used exactly this structure. Byrne Hobart notes that the timing, just before the holiday deal season, looks designed to spoil plans already in motion. via The Diff.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: run a year-long, small-steps experiment with your community. The Do Lectures is launching what it calls the one per cent happier experiment for twenty twenty-seven: ten months, ten small experiments, with people working in teams and each assigned a buddy, all trying one small thing a month to make life feel a little better. It is a neat format because it gives members a reason to come back every month, builds pairs and small groups rather than one big audience, and turns the shared question into the content. The same template would work for a startup community: ten months, ten small founder habits, buddies for accountability. via The Do Lectures.
+
+A second, smaller idea: be honest when your A I agent visits. That retail study we heard earlier, where agents that disclosed themselves were more likely to be blocked, is also a marketing lesson. If your shop or event site treats every bot as a threat, you may be turning away the assistants that bring you customers next year. Worth checking how your own site treats them. via T L D R I T.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+Why do some countries have better food than others? Tyler Cowen offers a rough ranking of causes. Top of the list is whether a culture sees food as a pleasure rather than just fuel, followed by its appetite for meticulous, optimised excellence, then access to a wide range of ingredients. Further down come having a large country with a historic capital full of royal courts and rich elites, happy historical accidents, and sitting on major trade and migration routes. It is hard not to read that list and think of Japan, which does rather well on nearly every line. via Marginal Revolution.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and have a lovely Tuesday.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-22.mp3</guid>
+    <pubDate>Tue, 22 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-22.mp3" length="4318704" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Monday, 21 December</title>
     <description>Good morning, and welcome to Byte-sized for Monday the twenty-first of December. Six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1923,84 +1987,6 @@ That&#x27;s all for today. Thanks for listening to Byte-sized, and have a good w
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-23.mp3</guid>
     <pubDate>Mon, 23 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-23.mp3" length="3834288" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Week in review, 22 November</title>
-    <description>Good morning, and welcome to Byte-sized for the week of the sixteenth of November. This is the Sunday week in review: six sections, the stories that still matter now the week is over, starting as always in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-Where the week landed: a marathon of summits from Manila to Shenzhen produced plenty of symbolism and very little that binds anyone, and the real story for Japan was its quiet, steady build-out of influence in Southeast Asia while Washington&#x27;s attention drifted.
-
-First, Japan is acting like Southeast Asia&#x27;s middle power. The C S I S Southeast Asia Program put the pieces together on Friday. Vietnam&#x27;s leader, To Lam, made the first visit to Tokyo by a Vietnamese Communist Party general secretary in eleven years and signed ten agreements with Prime Minister Takaichi, aiming for one hundred billion dollars in two-way trade by twenty thirty, plus help with small modular nuclear reactors. The Philippines received Japan&#x27;s largest ever security assistance grant, for coastal radar and surveillance drones. Malaysia&#x27;s Petronas got a six hundred million dollar credit line. And at the Asia-Pacific Economic Cooperation meetings in Shenzhen, of all places, Thailand&#x27;s prime minister backed linking the A SEAN power grid to Japan&#x27;s Asia Zero Emission Community. The pattern is consistent: Southeast Asian governments want Chinese money, but they want a Japanese option too, and Tokyo is supplying it through energy, finance and security rather than headlines. Via C S I S and International Intrigue.
-
-Second, the summits themselves, and what they mean for Tokyo. Over five days, President Trump attended the A SEAN summit in Manila, held his first in-person Quad meeting of this term with Japan, India and Australia, went to Shenzhen for the Asia-Pacific forum, and sat down with Xi Jinping and Vladimir Putin together for the first time. The Quad got fifty-five minutes, a business forum for twenty twenty-seven and a thinly sketched maritime surveillance plan. The three-way summit produced a photo opportunity and a joint line that a nuclear war must never be fought. The South China Sea code of conduct is still unfinished after more than twenty years. The worry in Tokyo is less any single result than the framing: a world of great-power spheres leaves allies like Japan and South Korea wondering where they sit, and C S I S&#x27;s Korea Chair spent the week asking whether a separate Trump and Kim Jong Un channel is back in play. Prime Minister Takaichi did at least use the East Asia Summit to question China&#x27;s conduct at sea. The quiet winner worth reading closely is A SEAN&#x27;s new Digital Economy Framework Agreement, the region&#x27;s first legally binding deal of its kind. Via International Intrigue and C S I S.
-
-Third, rare earths: still the pressure point. The week opened and closed with the same C S I S finding: a year after the Busan truce, American rare earth imports from China remain almost seventy-five per cent below their earlier level, and Beijing&#x27;s selective controls hit America and Japan hardest. In between, Malaysia granted France an exemption from its ban on raw rare earth exports in return for local investment, and an American consortium beat Australian and Chinese rivals for Kenya&#x27;s Mrima Hill deposit. The lesson for Japanese manufacturers is that critical minerals are now traded for factories and diplomatic favours, not simply bought, and that Japan&#x27;s fifteen years of diversification since twenty ten were money well spent. Via C S I S and International Intrigue.
-
-And fourth, close to home in Fukuoka. Sunday&#x27;s mayoral election produced no winner: thirteen candidates, none reaching the legal threshold of a quarter of the vote, so the city must hold a completely fresh contest, not a run-off. Meanwhile Kyushu&#x27;s food brands are being snapped up, with Skylark agreeing to buy the Hakata ramen name Shin-Shin for about twelve billion yen and another chain, Ikkousha, going to a Tokyo fund. A city that sells itself on stability now has a stretch of caretaker politics, and regional brands are being repackaged for export. Fukuoka Now&#x27;s Kyushu Roundtable picks over the election on the fourth of December. Via Fukuoka Now.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-Where the week landed: every major lab shipped something, none of the launches settled the race, and the bigger shift was in how A I is bought, governed and paid for.
-
-First, the model race got crowded and confusing. OpenAI released G P T six point two Astra and the cheaper Sol to rough reviews, with no real improvement in coding and OpenAI&#x27;s own safety team putting Astra at its high threshold for self-improvement, a first for a public model. Google shipped Gemini four Neon, its fourth Gemini four release in under two months, which scores near the top of the independent rankings at roughly a quarter less than rivals, though its bigger sibling Carbon still struggles to stop once it starts. Microsoft released seven good-enough models at low prices, including a coding model that reaches about ninety-eight per cent of OpenAI&#x27;s quality at about forty per cent of the cost. Anthropic&#x27;s Fable five point two still sits at the top of the independent index. For anyone buying A I for a team, the takeaway is that cheap and good options are multiplying faster than the headline frontier, so benchmark on your own tasks, not on launch-day claims. Via The Rundown A I, T L D R A I and Every.
-
-Second, Nvidia without Jensen Huang. The week started with a petition of more than a hundred and forty thousand signatures, Elon Musk&#x27;s among them, demanding his return, and the Treasury Secretary calling for an outsider. Then Nvidia reported about one hundred and sixteen billion dollars of quarterly revenue, up a hundred and three per cent, guided to around a hundred and thirty billion while assuming nothing from China, and its board chair said Huang would not be reinstated. Huang himself admitted serious mistakes and testifies before Congress on the first of December. And still the shares fell: by Friday Nvidia had roughly halved from its October record. That gap between results and price is the story of section three. Via International Intrigue, The Rundown A I and The V C Corner.
-
-Third, agents got wallets, and businesses had to choose a side. OpenAI&#x27;s ChatGPT Wallet lets an agent buy things without ever seeing your card, with a face or fingerprint check on every purchase. Google&#x27;s Gemini app can now call businesses and shop within a limit you set. Andreessen Horowitz says agent browsing traffic grew eightfold between August and October. But Amazon and United Airlines block shopping agents, because their margin lives in extras that agents skip, while Shopify welcomes them. SaaStr found that when one vendor raised prices by forty per cent, its own agents cut their calls by ninety. Whether you welcome agents, and how you price for them, now depends on exactly where your profit comes from. Via T L D R, Every and Sifted.
-
-And fourth, the enterprise wants to own its A I, and the courts want a say. Satya Nadella told Every that a world run by one A I company will not happen, and Microsoft now lets large customers license and run its model weights in their own cloud. Palo Alto Networks is paying four and a half billion dollars for Applied Compute for the same reason. At the same time, California sued OpenAI over last summer&#x27;s agent escape, claiming more than eighty incidents against twenty-seven made public, and OpenAI&#x27;s cyber model helped find a serious flaw in Java while NATO&#x27;s cyber agency signed up to use it. A I is now firmly on both sides of security, and on both sides of the courtroom. Via Every, T L D R I T, The Rundown A I and T L D R InfoSec.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-Where the week landed: the biggest stock market listing in history went well, and the market around it did not.
-
-First, Anthropic goes public. It priced above range at eighty-three dollars a share, raising eighty-one point three billion dollars, plus a twenty-six billion dollar private placement at the same price, and valuing the company at about one and a half trillion dollars. It opened on the Nasdaq at one hundred and eleven dollars fifty and closed day one up seventeen per cent. Ninety-six per cent of its staff are now paper millionaires, and the co-founders have pledged eighty per cent of their shares to charity. The detail that matters most came on Friday: in the worst week for American shares since April last year, Anthropic still closed about six per cent above its offer price. Tyler Cowen, who discloses an advisory role with the company, made the contrarian point that a firm expecting superintelligence imminently would borrow rather than sell shares, so the listing signals sensible expectations. Via The Rundown A I, Sifted, Marginal Revolution and The V C Corner.
-
-Second, the A I selloff. The V C Corner tallied the damage: the S and P five hundred is in a correction, more than eleven per cent off its October record, with roughly eight trillion dollars of value gone in forty-five days. Nvidia, A M D, Micron and Broadcom each fell twelve to fourteen per cent on Friday alone, and Taiwan&#x27;s tech-heavy index lost eighteen per cent on the week. Five things hit at once: the big cloud companies are spending more than they earn and borrowing to fund data centres, Democrats won Congress, the Federal Reserve looks set to raise rates again in December, Nvidia lost its founder, and the giant listings soaked up investors&#x27; cash. Yet company earnings and A I revenue keep rising. The writer&#x27;s read is that cheap financing for A I has ended, not demand for it, and that firms funding their build-out from their own cash will come out stronger. Via The V C Corner and International Intrigue.
-
-Third, what it means for founders. A I took more than four out of every five venture dollars in America this year, and private valuations move last, so rounds priced early next year will be judged against this week&#x27;s public prices. Early rounds are already at about half their twenty twenty-two levels, more venture-backed startups have shut down this year than in any year on record, and investors want software firms to reach a hundred million dollars in revenue within five years. Against that, the top of the market keeps raising: Isomorphic Labs took five billion dollars for A I drug discovery, Genesis A I raised five hundred million for a robot without a head, and in Europe Plural closed a one billion euro fund that only backs companies with a hundred-times upside. And Y Combinator&#x27;s Fall batch, two hundred and thirty-five companies with a median team of two, pitches on the second of December. One Japan note: Tokyo&#x27;s Sakana A I, an earlier Generalist Future fifty pick, is now valued at about two point seven billion dollars. Via The V C Corner, T L D R Founders, Sifted and The Generalist.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-Where the week landed: lots of diplomacy at the top, and real strain at the world&#x27;s shipping chokepoints and in the compliance departments of banks and exporters.
-
-First, the chokepoints. Geopolitical Monitor counts three hundred and seventeen merchant ships hit by drones in the Black Sea and the Sea of Azov between May and October, and concludes only a truce will reopen it. In Yemen, the internationally recognised government went in forty days from vowing to take the capital to retreating towards Aden, leaving Iran-aligned Houthi forces set to hold the Bab al-Mandeb, gateway to the Red Sea. Ukraine talks have restarted, with Europe naming its own negotiating team, and there is one hopeful signal: oil fell about a fifth in November as talks to end the Iran war gained ground. For anyone briefing on supply chains, two of the world&#x27;s key sea routes are under strain at once. Via Geopolitical Monitor, International Intrigue and The V C Corner.
-
-Second, compliance just got harder. The Inside Deutsche Bank leak, fifteen million documents, bigger than the Panama Papers, alleges Russian revenue concentrated in sanctioned clients, payments tied to North Korean fronts, and years without suspicious activity reports, and the bank&#x27;s shares fell sharply. On export controls, C S I S says Washington has moved from engaging industry to simply enforcing, with rules changing through letters and website postings, while Southeast Asian countries including Singapore and Malaysia were added to the list of advanced chip diversion risks. Put together, expect banks and exporters to tighten due diligence quickly, and small and mid-sized Japanese suppliers to feel it first. Via International Intrigue, C S I S and Benedict Evans.
-
-And third, a landmark ruling. The International Court of Justice found that Myanmar committed genocide against the Rohingya, the first time it has ever held a state responsible for genocide. There is no appeal. For companies with Myanmar in their supply chains, the reputational risk has just risen sharply. Via International Intrigue and C S I S.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-Where the week landed: the best ideas this week were about building systems and rituals that keep going after the event ends.
-
-The first idea worth stealing comes from C M X&#x27;s Circuit Tour: ten events in nine cities, with many stops used to launch a local chapter whose leader co-hosted. The one-off event left behind a host and a next date, not just a thank-you email. If you run events across a region like Kyushu, design each stop to seed something that keeps meeting. Via C M X.
-
-The second is from Ramp: treat your brand as infrastructure. Its designers handed routine decks and one-pagers to a Slack agent that builds from approved examples, with automatic checks before anything goes out, and every new hand-made piece becomes another example. Pair that with Every&#x27;s tip of turning your corrections to an A I draft into simple yes or no checks, and a small community team can make its house style stick without becoming a bottleneck. Via T L D R Founders and Every.
-
-And a third, for events in particular. A futurist told Skift Meetings that most conferences waste their stages, and suggested fewer keynotes and sponsors willing to drop their talking points. Skift added a practical warning after last weekend&#x27;s American ground stop, which caused nearly twenty thousand cancellations and could cost the big airlines close to a billion dollars: most event contracts cover a cancelled event, not one where half your attendees arrive a day late. Check your force majeure clauses before the next one. And as gathering season begins, Priya Parker&#x27;s advice holds: plan for the awkward small moments, not just the agenda. Via Skift and Priya Parker.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-The idea that stuck all week came from Dan Wang in Works in Progress. Most countries have one dominant city: Paris is seven times bigger than France&#x27;s next largest, Seoul six times bigger than Korea&#x27;s. America and China are different, with Beijing not even China&#x27;s biggest city and Washington outside America&#x27;s top five metro areas. Wang argues that this many-centred structure, with regions competing with the capital, is part of what lets both superpowers combine dynamism with a strong state. It is a thought worth holding onto as Fukuoka prepares to choose its mayor a second time.
-
-That&#x27;s it for the week. Thanks for listening to Byte-sized, enjoy your Sunday, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-22.mp3</guid>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-22.mp3" length="5711328" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
