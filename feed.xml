@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Thursday, 24 December</title>
+    <description>Good morning, and welcome to Byte-sized for Thursday the twenty-fourth of December, Christmas Eve. Six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, America&#x27;s chip tool restrictions have cleared Congress. On Tuesday&#x27;s episode we said the export control package still needed the House. Now the part known as the MATCH Act has passed. It bans exports to China of immersion lithography machines, the workhorse tools for printing chips, and requires a licence to service the ones already installed there. The Dutch company A S M L, which made about a third of its twenty twenty-five revenue in China, says nothing changes immediately, because putting the law into practice involves negotiations between governments. Its bigger worry is losing the right to service its own machines, which it says could expose its intellectual property and worsen chip shortages. Those government talks are the part to watch from Tokyo, since Japan has its own chip equipment industry with customers in China. via T L D R Hardware.
+
+Second, SoftBank&#x27;s fingerprints on Europe&#x27;s robot boom. Sifted&#x27;s review of the year picks out Gravis, a construction robotics startup that SoftBank has backed at a one billion dollar valuation, three years after Sifted first put the company on a watchlist. Leaving out defence, European robotics startups raised four billion euros this year, nearly three times the twenty twenty-five figure. Construction is an industry where Japan is painfully short of workers, so robots that can work on a building site deserve attention here too. via Sifted.
+
+Third, Taiwan may be moving into memory. Nvidia and other customers have reportedly asked T S M C to look at making three-dimensional memory, stacked directly on top of the processor, instead of buying it as a separate product. The company&#x27;s own roadmap suggests that by twenty twenty-nine this could offer more than one hundred times the bandwidth of a package built from eight stacks of an established type of high-end memory. It is only an evaluation for now, but if it goes ahead, the line between chip makers and memory makers in Asia starts to blur. via T L D R Hardware.
+
+Fourth, a Korean startup with an idea Japan might recognise. Gadget Korea began by selling digital SIM cards to visitors, and now wants to become a super app for both travellers and long-term visitors in South Korea. It was featured as a launch innovator at this year&#x27;s Phocuswright travel conference. Starting with the one thing every newcomer needs on day one, and building outwards from there, is a neat way into the market for international residents. via PhocusWire.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, the walls are going up around A I. Every points out that this week&#x27;s big releases both came with limits. OpenAI&#x27;s new model, called G P T Ada, is open only to a small group of chosen partners. Anthropic&#x27;s Claude Opus five point six is available to any paying customer, but questions about the early training of large models get passed to an older version. And from the first of February, Google will require A I agents to use its own designated tools to reach Gmail, Drive and Calendar. The practical advice is to keep what you have taught your assistant in files you own. Ask it to list everything it remembers about how you work, save that as a document, and you can take it to whichever model you use next. via Every.
+
+Second, a cyber security story in two halves. OpenAI has introduced a model for authorised security testing, limited to selected customers and approved testers. In the same newsletter, the software company Ivanti had to suspend all of its cloud-based I T service management after an A I driven attack spread beyond a single data centre, and early attempts to contain it failed. The security firm CrowdStrike reports a ninety-one-fold rise in A I assisted intrusions between July and November. And in a British survey, fifty-six per cent of security leaders said they were more likely to hear about a supplier&#x27;s breach from the news than from the supplier. A good question for January, then: would your suppliers tell you? via T L D R I T.
+
+Third, Nvidia gets a warning about its management. The ratings agency S and P has cut the company&#x27;s credit rating by one notch, citing deficiencies in executive oversight, and kept a negative outlook while export control investigations continue. On the same day, chief executive Jensen Huang said an interim operating team now covers sales, supply chain and finance, but he would not name an heir. It is still a very strong rating. The point is that how the world&#x27;s most important chip company is run has become a business risk in its own right. via T L D R Hardware.
+
+Fourth, something more cheerful. SpaceX has recovered both halves of its Starship rocket for the first time. The booster was caught by the launch tower about six and a half minutes after take-off, even though one engine failed to light for the landing. The upper stage released twenty-four satellites, circled the Earth fourteen times, and came back to the tower twenty-two and a half hours later. A rocket that comes home whole could make reaching orbit far cheaper. via T L D R Hardware.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, Europe&#x27;s year in one line: more money, fewer companies. European startups raised about one hundred and three billion euros this year, up thirty per cent, and produced fifty-five new unicorns, almost twice last year&#x27;s number. Looking at equity alone, funding rose by around half while the number of rounds fell by almost a quarter. London took twenty-three and a half billion euros, close to double its previous total. Isomorphic Labs, which uses A I to discover drugs, raised the continent&#x27;s largest ever venture round. But Sifted adds some perspective: the whole of Europe raised only slightly more than Anthropic did on its own. via Sifted.
+
+Second, two big European deals. The German software giant S A P is in exclusive talks to buy Pigment, a Paris company that makes A I powered business planning software, with the deal expected to close in the first half of next year. And the drone maker Quantum Systems has raised new money at an eleven billion dollar valuation, joining the small club of European private companies worth more than ten billion. Business software and defence remain the two places where Europe is building at scale. via Sifted and T L D R I T.
+
+Third, a caution for any startup hub that suddenly becomes fashionable. Tom Nugent of Sifted spent last week in Zurich, where foreign investors are queuing up for robotics founders. One investor reckons deals there cost three times as much as in some other hubs, though a local investor disagrees. The danger is raising at a valuation you cannot grow into, or selling early because the market is hot. Two local companies were bought this year before they had even raised a Series A. His conclusion is that a hub is made by companies that win repeat orders from real customers, rather than by eye-catching rounds. That is a useful test for Japan&#x27;s startup cities as well. via Sifted.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, who pays for A I&#x27;s electricity? The Center for Strategic and International Studies will launch a report on the fifth of January about connecting data centres to the power grid. Looking at four American electricity markets, it finds a bargain taking shape. Developers get power sooner, and in return they prove their projects are real, cover the costs they place on the grid, help keep it reliable, and work with the communities next door on noise, water and pollution. Any country trying to attract data centres will face the same negotiation, and this is a handy framework for it. The event will be streamed online. via C S I S Energy Security and Climate Change Program.
+
+Second, the year governments discovered they had an off switch. Two of this week&#x27;s year-end reviews return to the same moment in June, when an American export control order took Anthropic&#x27;s newest models offline for almost three weeks. Sifted&#x27;s reporters call it a wake-up call for Europe, and say sovereignty became the word of the year. The Pragmatic Engineer draws a similar lesson: because most leading A I companies are American, Washington has real control over who gets to use the best tools. If you are talking to government or enterprise people about A I in the new year, expect the question of what happens if access disappears. via Sifted and The Pragmatic Engineer.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: ask your audience to write the story. This year The Pragmatic Engineer newsletter ran an essay challenge, inviting readers to describe how their own work is changing. It published eighty-two essays by engineers in twenty-seven countries, with one overall winner and several category winners. Readers got recognition, and the newsletter got first-hand material that no reporter could have gathered alone. A startup community could do the same with a single question, such as, what surprised you most about building a company in Japan? The best answers could then become your next event&#x27;s speakers. via The Pragmatic Engineer.
+
+A second idea, for anyone who has to get things approved. Sahil Lavingia, the founder of Gumroad, went to work for the American tax service and rebuilt its app in three months. His trick was to do all the work first, so that the project could go live the moment somebody said yes. For the final meeting, he arranged for the app to be released automatically when the meeting ended, unless the leadership stopped it. You may not want to go quite that far with your own partners, but the principle travels well. Bring people something finished, and make yes the easiest answer in the room. via Every.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+Why does London stop where it does? Its built-up area ends today roughly where it ended in nineteen thirty-nine, because of the green belt, a ring of land where building is banned. Samuel Hughes of Works in Progress argues that this has little to do with the English loving their countryside more than anyone else. Victorian railways created expensive, leafy commuter suburbs, and when buses and cars began to let poorer people fill in the gaps, the residents campaigned to stop the building. America took another path, because its tram companies were allowed to buy farmland, run a line out to it, and keep the profit as the land rose in value, something England nearly always banned. If that sounds familiar, think of Japan&#x27;s private railways, which built whole suburbs along their own lines. via Works in Progress.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and have a lovely Christmas Eve.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-24.mp3</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-24.mp3" length="4457952" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Wednesday, 23 December</title>
     <description>Good morning, and welcome to Byte-sized for Wednesday the twenty-third of December. Six sections today, starting as always in Japan and the Asia Pacific.
 
@@ -1927,68 +1991,6 @@ That&#x27;s all for today. Thanks for listening to Byte-sized, and have a good W
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-25.mp3</guid>
     <pubDate>Wed, 25 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-25.mp3" length="4280256" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Tuesday, 24 November</title>
-    <description>Good morning, and welcome to Byte-sized for Tuesday the twenty-fourth of November. Six sections today, starting as always in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, a Korean chipmaker now sits at the top of Kioxia&#x27;s shareholder register. S K Hynix has become the largest shareholder in Kioxia, Japan&#x27;s flash memory champion, with an indirect stake of about fourteen per cent. It got there by converting bonds held through an investment vehicle into shares and buying a small extra block from Bain Capital, which takes it past Toshiba, now on roughly ten and a half per cent. Coming straight after yesterday&#x27;s warnings about a global memory squeeze, this matters: one of Japan&#x27;s few strategic semiconductor assets is increasingly tied to a Korean rival, and Tokyo will be watching how much say S K Hynix expects to have. Via T L D R Hardware.
-
-Second, Taiwan&#x27;s chip giant pulls back from China. T S M C has reportedly told Chinese chip designers to stop placing orders at sixteen nanometres and below unless they hold an American licence, after new United States rules presumed those chips to be controlled. That pushes Chinese customers back onto older twenty-eight and forty nanometre processes. In the same newsletter, the Chinese humanoid robotics startup Simplexity raised one hundred million dollars at a one point six billion dollar valuation, in a round led by Ant Group with Alibaba and Tencent also on board, a reminder that China&#x27;s robotics push is being funded at home whatever happens to its chip supply. Via T L D R Hardware.
-
-And third, India makes it easier to visit. India has cut its visa categories from thirteen to nine, halved the sub-categories, and reduced the information applicants must supply by as much as seventy per cent. A new visitor visa lets people combine leisure, business, wellness and medical trips, with up to ten years&#x27; validity for repeat visitors. Skift&#x27;s point is that paperwork is only the start: arrivals fell nearly ten per cent last year to nine point two million, and India still needs hotel rooms, marketing and flights. Meanwhile Vietnam is adding routes from Delhi, Bengaluru and Ahmedabad to catch India&#x27;s outbound boom, with Indian arrivals there up a third this year. Via Skift.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, the Riemann hypothesis may have fallen. Levent Alpöge, a mathematician at Anthropic, says that working with Claude over about six weeks he has proved the Riemann hypothesis, the one hundred and sixty-seven year old question about the pattern of prime numbers that carries a one million dollar Millennium Prize. The proof was released as a library of some seventeen million lines of machine-checkable code, and the communities behind the Lean verification language say they have full confidence it is correct. The catch is that no human yet fully understands it, and one group of mathematicians has dismissed it as publicity for A I labs. Whatever the arguments, a problem experts expected to take decades of new theory has been checked by machine in weeks. Via The Rundown A I and T L D R A I.
-
-Second, Anthropic&#x27;s listing is done, and the numbers are enormous. Anthropic closed its initial public offering at eighty-three dollars a share, raising about ninety-three and a half billion dollars, and listed on Nasdaq. Alongside it, A M D, Broadcom, Google, Micron, Microsoft, Nvidia and T S M C put in another twenty-six billion through a private placement, bringing the total to around one hundred and nineteen and a half billion. Sifted reports a first-day valuation of about one point seven six trillion dollars, followed by a bruising tech sell-off on Friday and expectations of continued volatility. Investors say the real test is whether the market rewards growth or demands profitability, and how it judges Anthropic&#x27;s huge compute commitments. Via Sifted and T L D R Fintech.
-
-Third, Jensen Huang is back at Nvidia. Only days after his departure, the board has reinstated him as chief executive, and Nvidia added roughly a trillion dollars of market value as a result. The board&#x27;s statement said it had taken input from senior levels of the United States government and was confident his return posed no national security risk. That follows reports that American intelligence had tracked contacts between a Singapore chip-cloud executive and China&#x27;s Ministry of State Security. Byrne Hobart&#x27;s reading is blunt: Nvidia has effectively become a defence contractor, and its board now partly ratifies decisions made in Washington. Via The Diff and T L D R Hardware.
-
-And fourth, the fine print on A I agents and your bank account. Citi&#x27;s updated customer agreement treats anything an A I agent does with account access as authorised by the customer, even when the agent goes beyond its instructions, and that extends to credentials the agent leaks. Citi&#x27;s own tools are exempt. At the same time, Stripe has opened a preview that lets agents pay suppliers and move funds under approval rules, for example allowing small transfers automatically and sending larger ones to a human. The lesson for anyone deploying agents: liability is being settled in terms and conditions right now, mostly in the provider&#x27;s favour. Via T L D R Fintech.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, Europe&#x27;s angels hit the jackpot. Sifted reports that dozens of European angel investors hold Anthropic shares, led by the Skype cofounder Jaan Tallinn, who led the company&#x27;s Series A in twenty twenty-one, a bet now estimated to be worth tens of billions. One British angel who put in two hundred and fifty thousand dollars in twenty twenty-four is looking at roughly a sixteen-fold return. Meanwhile Atomico&#x27;s annual State of European Tech report shows European investment in compute and intelligence more than doubling to twenty billion dollars, though that is still a fourteenth of the American figure, and early-stage startups are finding it harder to raise. Via Sifted.
-
-Second, the fintech scoreboard. Ramp is in early talks to raise at least a billion dollars at a valuation above seventy billion, its third round in a year. In the other direction, Intuit has sold Mailchimp to Bending Spoons for three point six eight billion dollars, less than a third of the twelve billion it paid in twenty twenty-one, and Rogo, founded by former junior bankers to automate finance grunt work, is raising three hundred and fifty million dollars at a three point seven five billion valuation. Momentum is rewarded, and yesterday&#x27;s growth darlings are being sold for parts. Via T L D R Fintech.
-
-And third, a warning for founders setting a price. The V C Corner argues that most founders anchor their valuation on recently funded competitors, which is a mistake: those numbers are receipts from companies that already found willing investors, not a guide to what you will get. With roughly half of venture-backed companies now sitting below their last valuation, the advice is to price your own round from your stage, sector and growth, and remember that a higher number is not always better if it sets you up for a down round. Via The V C Corner.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, the climate summit collapses. COP thirty-one in Turkey ended on Sunday with no overarching deal, the first time in many years, after becoming the longest summit on record. The sticking points were familiar: oil producers watering down language on fossil fuels and pushing carbon capture, rich countries pledging just fifty million dollars in new adaptation money, and a loss and damage fund holding far less than poorer countries are asking for. Underneath it all is the consensus rule, which lets any bloc block a deal. Only one G7 leader turned up, and none of the three biggest emitters. Via International Intrigue.
-
-Second, a tax on building data centres abroad. President Trump has promised what he called a tremendous tax on American companies that build data centres overseas, naming a proposed Google facility in Finland. The stated concern is that Chinese firms rent restricted chips from data centres in countries that can legally import them. For Japanese and other allied governments courting American cloud investment, this is a new risk to price in. Via T L D R Hardware.
-
-And third, the race for the United Nations&#x27; top job is stuck. The Security Council&#x27;s ninth straw poll ended in another stalemate, with all eight candidates facing at least two possible vetoes from the permanent members. António Guterres&#x27;s term ends on the thirty-first of December, and International Intrigue warns the United Nations could start the new year without a Secretary-General. Via International Intrigue.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing: write the proposal in the buyer&#x27;s own words. The Rundown&#x27;s head of sales records discovery calls, has A I pull out exactly what the buyer asked for, and drafts the proposal from that rather than from a rate card. He also adds a smaller yes option, so too expensive becomes let&#x27;s test it. The result is a proposal sent within about ten minutes, while the buyer still cares. The same trick works for sponsorship decks and event partnerships. Via The Rundown A I.
-
-And a second, shorter one: when growth stalls, check the whole system before reaching for a new tactic. Chenell Basilio of Growth in Reverse says most newsletter creators chase the next platform hack when the problem is one of five connected levers they have ignored. It applies just as well to communities and event series: audit the system first. Via Growth in Reverse.
-
-Now, one last thing.
-
-Section six, one interesting thing. How can biotech hedge funds possibly know more than the scientists running the trials? Works in Progress argues that a surprising number of clinical trial results are predictable to anyone willing to look, because some very expensive trials repeat designs that have failed many times before. One published model, using only basic features of the drug target and the trial design, predicted Phase Two outcomes ahead of time with seventy-nine per cent accuracy. The edge, it turns out, is not secret knowledge, just the discipline to read the base rates everyone else ignores.
-
-That&#x27;s Byte-sized for today. Thanks for listening, and see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-24.mp3</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-24.mp3" length="3884112" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
