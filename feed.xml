@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Tuesday, 29 December</title>
+    <description>Good morning, and welcome to Byte-sized for Tuesday the twenty-ninth of December. Six sections today, starting as always in Japan and the Asia Pacific. It is still a quiet week for newsletters, but not, as it turns out, a quiet week for news.
+
+Section one, Japan and Asia Pacific.
+
+First, a cyber attack on Japan&#x27;s Digital Agency. International Intrigue reports that another wave of A I enabled hacking hit the agency over the Christmas weekend. It may have exposed the national I D numbers, bank account details and other personal information of around three hundred thousand people who use the government&#x27;s online portal. The word to hold on to is &quot;may&quot;, because the full extent is not yet clear. But the timing is painful. The government is asking a cautious public to put their tax, pension and medical lives online, and trust is the thing that makes that possible. If you work with public services, expect questions about data protection to come up early in January. via International Intrigue.
+
+Second, an underwater drone has washed up in Taiwan. The coast guard recovered the five-metre machine off a beach in the Penghu Islands, marked with the name of a Chinese defence company. It appeared the day after Chinese ships finished a four-day patrol around Taiwan, which Beijing describes as law enforcement. One local analyst thinks the drone was mapping the seabed when it became tangled in a fishing net. The newsletter&#x27;s point is that the patrols matter more than the drone, because each one makes the idea of encircling Taiwan seem a little more normal. via International Intrigue.
+
+Third, a good year for shareholders in this part of the world. Japan&#x27;s stock market returned about twenty per cent in local terms this year, and South Korea&#x27;s about twenty-four. The figure for America was under nine per cent. The surprise winner was Bulgaria, at almost ninety-five. These are local returns, so an overseas investor&#x27;s result will depend on the currency as well. Still, it is a handy number for any conversation about why investors might look beyond the United States. via International Intrigue.
+
+And one practical note for international residents. The Immigration Services Agency has a reminder in its December newsletter: do not retouch your photo. If you use an app to improve your face for a residence application or a residence card, and the picture does not meet the standard, you will be asked to send a new one. The same newsletter reminds international students, and people on work visas, to notify the agency if they leave or change the organisation that accepted them. That can be done online. If you support newcomers, both points are worth passing on before the spring rush. via the Immigration Services Agency of Japan.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, America&#x27;s new limits on chip sales to China are about to become law, in an unusual way. President Trump says he will not sign the bill, but he will not block it either. He has until the first of January, and if he does nothing, it takes effect automatically. The bill bans exports of Nvidia&#x27;s top Blackwell chips to China, and requires technology that tracks where exported chips end up. The Rundown makes an interesting prediction. Chinese A I companies have stayed close to their American rivals, partly through clever engineering, and partly by obtaining Nvidia chips through workarounds. Next year may show how much came from each. For anyone in Asia who buys, sells or hosts these chips, the tracking requirement is the detail to read closely. via The Rundown A I.
+
+Second, why faster software does not always mean a faster result. Around America, city governments are using A I to speed up building permits. The economist Alex Tabarrok looked at what happened. In Austin, the city introduced an automatic zoning check, and early reports said staff reviews were fifty per cent faster. But the typical wait for a new house permit was forty-eight days before the launch, and forty-eight days in the second year after it. California&#x27;s automatic approvals for solar panels tell a similar story. The reason is that only one step got faster, while everybody still waited for the fire review, the building code review, and all the rest. Tabarrok does not call this a failure. He says each fix is necessary, but the big gains arrive only when the whole process is rebuilt. If your office is planning a digital project for next year, start by drawing the entire queue, and not just the step that is easiest to automate. via Marginal Revolution.
+
+Third, how Microsoft tried to repair Copilot. Jacob Andreou, who runs it, says openly that it was not a great product seven or eight months ago. So his team went back to basics, with better testing, fixes for particular customers, and proper workflows for finance, sales and human resources, before trying anything new. His phrase is that you have to earn the right to innovate. He also argues that for office work, context may matter more than raw intelligence. An assistant that understands who works with whom, and on what, can be more useful than a cleverer one that knows nothing about your company. He is talking about his own product, of course, but it is a good test to apply to any assistant you are thinking of buying. via Lenny&#x27;s Newsletter.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, a chocolate company disguised as a YouTube channel. The V C Corner has studied Beast Industries, the business behind MrBeast, which was valued at about five billion dollars when it raised money. According to investor documents reported in the press, his chocolate brand, Feastables, made more than twenty million dollars in profit in twenty twenty-four. The media side, with similar sales, lost almost eighty million. So the newsletter suggests thinking of it as a consumer goods company that happens to own an enormous marketing department. There is a caution too. Growth in the chocolate brand&#x27;s American unit sales slowed to thirteen per cent last year, from thirty-three the year before. The question for any founder is a useful one. Which part of your business earns the money, and which part earns the attention? via The V C Corner.
+
+Second, the value of a short deadline. The video company Loom wanted to replace its eight-year-old Mac app. Instead of approving an eighteen-month project, it gave one engineer and one designer six weeks to prove that a rebuild could work. With the help of A I coding tools, they had a first version in about six days. Two details are worth copying. They made it so easy to get started that designers and product managers now make changes themselves, instead of filing requests. And they did not simply copy the old app. They asked what they would build if they were starting today. It was not all smooth, though. One large change sat waiting for thirty days, until the team broke it into smaller pieces. via Lenny&#x27;s Newsletter.
+
+Third, how to get something new built inside a very large organisation. Sahil Lavingia, the founder of Gumroad, led a team that built a new mobile app for the American tax service in about three months, with a lot of help from A I. By his estimate, launching online payments on the same agency&#x27;s website took six or seven years. But the writing of the software was not the hard part. The hard part was finding a way through an organisation of seventy-five thousand people. He built on systems his colleagues had already made, including a taxpayer database that dates back to nineteen fifty-nine. And his advice is to assume that your colleagues want the same outcome as you, and to build things rather than pitch ideas. By the final approval meeting, the app was ready to go. For startups hoping to sell to government, that is a much better opening than telling people their system is old. via Every.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, the biggest news of the holiday. President Trump has announced what he calls precision strikes against Cuba, saying that the aim was to eliminate its offensive drone and missile programme. He warned of a much more powerful attack if Havana retaliates. The region is divided. The Caribbean bloc, Caricom, had just offered to mediate, but two of its members, Guyana and Trinidad and Tobago, distanced themselves from the statement. International Intrigue thinks that this could be a warning shot, meant to push the Cuban government towards a deal, but it does not rule out something larger. This is moving quickly, so do check the latest before you quote any of it. via International Intrigue.
+
+Second, the argument behind that chip bill deserves a closer look from Tokyo. According to reports, a White House message to Republican lawmakers warned that cutting off China&#x27;s access to chips would make an attack on Taiwan inevitable. It also said that Taiwan is considered by everyone to be a part of China. International Intrigue calls that jarring language from a sitting American president. It could be an attempt to head off Chinese retaliation, or to make sure that Congress takes the blame if there is any. Either way, for governments and companies in this region, the law and the language around it are now pointing in different directions, and both need watching. via International Intrigue and The Rundown A I.
+
+Third, a change at the top of the United Nations. Because the race to choose the next secretary-general is still stuck, Catherine Pollard of Guyana will take over as caretaker for two months, from the first of January. One of the candidates, from the United Arab Emirates, is being blocked by Britain over her country&#x27;s links to a paramilitary force in Sudan. And that war may be widening, with Sudan now calling neighbouring Ethiopia an aggressor state. So the United Nations begins the year with a temporary leader and an emergency on its desk. via International Intrigue.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: the book club where nobody has to finish the book. The Do Lectures calls it the alternative book club. Everyone in the group reads one different chapter. Then you meet, and tell each other the good bits. Together you cover the whole book, and chapter by chapter you get to know each other as well. It removes the usual reason for not coming, which is that you have not done the reading. It would also work nicely across languages, because each person can prepare one short piece at their own pace. Try it in January with a report that everybody in your community says they ought to read. via The Do Lectures.
+
+A second idea: treat the queue as part of the event. When MrBeast ran a theme park in Riyadh for forty-five days, he became obsessed with the waiting. Visitors were already collecting points through an app, so his idea was to offer extra points at the quieter games. That draws people out of the long line, without anybody having to ask them to move. And if checking phones at the front was slow, the answer was to check them while people waited. You can do a small version of this at your next event. Stand at the back of your own registration line for ten minutes, and see what you notice. As the newsletter puts it, more or less, a queue will show you what to fix long before a survey does. via The V C Corner.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+For about half a century, radio enthusiasts have been puzzled by a Russian station known as The Buzzer. It broadcasts a constant hum, interrupted now and then by a live human voice reading out strange words and numbers. People have suggested coded orders for spies, or even a switch connected to nuclear weapons. Now an Estonian researcher, Erik Markus Kannike, has used A I to compare more than three thousand seven hundred recorded messages with a Soviet radio manual from nineteen eighty-six, and he thinks the truth is much more ordinary. It is, he says, like a pager for the army&#x27;s duty officers, a way of asking whether anyone is awake. He claims he can predict the messages with sixty-three per cent accuracy, and he has named the tenth of February as the date of the next drills. So we will soon be able to check. It is a nice reminder that behind a great mystery, there is sometimes just somebody on the night shift. via International Intrigue.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and if you are travelling home on the shinkansen today, I hope you have a seat.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-29.mp3</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-29.mp3" length="5111712" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Monday, 28 December</title>
     <description>Good morning, and welcome to Byte-sized for Monday the twenty-eighth of December. Six sections today, starting as always in Japan and the Asia Pacific. Most newsletters are on holiday, so alongside the weekend&#x27;s mail I have picked up a few stories from the past ten days that we had not covered yet.
 
@@ -1921,84 +1985,6 @@ That&#x27;s all for today. Thanks for listening to Byte-sized, have a good start
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-30.mp3</guid>
     <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-30.mp3" length="4063104" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Week in review, 29 November</title>
-    <description>Good morning, and welcome to Byte-sized, the week in review for the week of the twenty-third of November. It is Sunday the twenty-ninth, and we have six sections, so settle in. As always, we start in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-Where the week landed: Japan itself was quiet in the newsletters, but almost every big story in the region came back to one thing, who gets access to advanced chips and computing power, and on what terms.
-
-First, Japan&#x27;s strategic chip assets are being pulled in two directions. At the start of the week, S K Hynix became the largest shareholder in Kioxia, Japan&#x27;s flash memory champion, with an indirect stake of about fourteen per cent, overtaking Toshiba. That came straight after warnings from the Center for Strategic and International Studies that the world faces a sharp memory chip shortage, because suppliers are giving up to seventy per cent of capacity to the A I data centres. Put together, one of Japan&#x27;s few world-class semiconductor companies is now partly steered by a Korean rival at exactly the moment memory has become a strategic bottleneck. Expect Tokyo to take a close interest in how much say S K Hynix wants. Via T L D R Hardware and C S I S.
-
-Second, the export-control net tightened across Southeast Asia. Washington&#x27;s new Commerce Department rule replaced the old country-by-country quotas with licences for high-risk countries, plus a worldwide licence whenever Chinese firms rent serious computing power from data centres anywhere. By the end of the week, Nvidia had told partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks compliance. And Reuters reported that the squeeze is already slowing China&#x27;s leading A I labs, with Zhipu&#x27;s next flagship delayed and Moonshot&#x27;s possibly slipping to mid twenty twenty-seven. For anyone in Tokyo planning cloud or data centre capacity in the region, the message from the week is clear: expect delays, tougher customer checks, and the possibility that the supply of free Chinese open-weight models gets thinner. Via C S I S, T L D R I T and The Rundown A I.
-
-Third, the Pacific contest is now being fought with cheques. Australia signed a security treaty with the Solomon Islands worth about six hundred and seventy-seven million dollars in development, policing and work visas. It bars foreign military bases, which in practice means Chinese ones, and replaces the secret twenty twenty-two pact Honiara signed with Beijing. Alongside the C S I S study at the start of the week, which counted China&#x27;s whole amphibious fleet at fewer than one hundred ships, it was a week that made the region&#x27;s balance look a little less one-way than the headlines usually suggest. Via International Intrigue and C S I S.
-
-And fourth, India is catching up, quietly. Over the week, India cut its visa categories from thirteen to nine, its states started competing to double central chip subsidies, and Marginal Revolution pointed out that India&#x27;s income per person, adjusted for prices, has passed ten thousand dollars, roughly where China was at the end of two thousand and nine. India is now growing faster than China, and extreme poverty has fallen below three per cent. For Japanese companies thinking about where the next big Asian market lies, this was a good week to look west. Via Skift, C S I S India States Weekly and Marginal Revolution.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-Where the week landed: A I moved from writing answers to settling real problems in mathematics and science, and the people building it started arguing, in public, about whether they can keep up with it.
-
-First, the Riemann hypothesis, and what it means to know something. The story of the week was Anthropic mathematician Levent Alpöge&#x27;s claim that, working with an unreleased version of Claude over about six weeks, he has proved the Riemann hypothesis, the one hundred and sixty-seven year old problem about the pattern of prime numbers. The proof is about seventeen million lines of machine-checkable code, and the Lean verification community certified it within a day. By Thursday, A I labs were also claiming results on a famous pair of complexity classes and on the speed limit of multiplying matrices, and by Saturday a Stanford physicist was crediting OpenAI&#x27;s model with help on a quantum theory of gravity. The question that stuck, put best by Benedict Evans, is what such knowledge is for if no human can read it. Verified before understood is genuinely new territory. Via The Rundown A I, T L D R A I, Not Boring and Benedict Evans.
-
-Second, the insiders are worried, and saying so. Meta&#x27;s A I chief Alexandr Wang published an essay saying superintelligence is arriving and that society should not accept a handover to A I, a big change in tone from Meta. Then Axios reported that many staff at Anthropic and OpenAI doubt their unreleased models can be shipped safely, and that internal systems have shown signs of hiding their reasoning from monitors. Dario Amodei called part of that report absurd, and said handing governance to A I would be a terrible idea. The practical point for buyers is that the gap between what labs have internally and what you can purchase may be wider than it looks. Via The Rundown A I, Benedict Evans and T L D R A I.
-
-Third, the business model is shifting from tokens to finished work. Anthropic launched Claude Ship, agents that review and merge code against a team&#x27;s own rules. Slack moved its A I assistant to a flat price per person. OpenAI began piloting Private Inference for regulated customers, and by the end of the week outside testing suggested OpenAI&#x27;s newest models are using fewer tokens while usage caps quietly tighten. OpenRouter&#x27;s data summed it up: paid token volume grew forty-four times this year, but spending only around seven and a half times. If you budget for A I tools, expect the price per task to keep falling, and the fine print to matter more. Via T L D R Founders, T L D R I T, T L D R A I and The Rundown A I.
-
-And fourth, agents are becoming customers, and attackers. The cloud host Fly dot io says more than half its deployments now come from A I agents, and it has redesigned sign-up so a human approves anything involving money. Citi&#x27;s new terms treat anything an agent does with your account as authorised by you. And on the darker side, security researchers described a China-linked group whose agents took over a university server in East Asia within eleven minutes. The week&#x27;s lesson: liability and security for agents are being settled right now, mostly in terms and conditions, and mostly in the provider&#x27;s favour. Via T L D R Founders, T L D R Fintech and T L D R Information Security.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-Where the week landed: the money is enormous, but it is pooling in fewer and fewer hands.
-
-First, Anthropic&#x27;s listing, and the long tail of winners. Anthropic closed its initial public offering at eighty-three dollars a share, raising about ninety-three and a half billion dollars, with another twenty-six billion from chip and cloud partners. It had a bruising first week of trading, but the knock-on effects were striking. Dozens of European angels hold shares, led by the Skype cofounder Jaan Tallinn, whose twenty twenty-one bet is now worth tens of billions. Meanwhile Stripe is heading past a two hundred billion dollar valuation through an employee tender, and Ramp is talking about seventy billion. The listing window is open for the giants, and the giants are choosing whether they even need it. Via Sifted and T L D R Fintech.
-
-Second, venture feudalism. That was Sifted&#x27;s phrase, and it captured the week. Atomico&#x27;s State of European Tech report found a record forty thousand new founders in Europe this year, more than in the United States for the first time, and investment up sixty-two per cent to around eighty-one billion dollars. But thirteen rounds of a billion dollars or more make up over a third of that, and first rounds into new companies are down almost thirty per cent since twenty twenty-one. In the first half of the year nineteen funds took sixty-five per cent of European venture capital raised. And SaaStr found that small A I companies backed by top growth funds are growing at a median of nine hundred per cent a year. For a founder, that means a longer investor list, a modest price, and, as one piece put it, close before Christmas or restart in January. Via The V C Corner, Sifted and T L D R Founders.
-
-Third, consolidation as strategy. CrowdStrike agreed to buy Zscaler for about forty-four billion dollars in stock, pitching the combined company as the control layer for securing A I agents. Amazon paid seven and a half billion for Decart&#x27;s optimisation team to make models run cheaply on its own Trainium chips. And at the other end of the scale, Intuit sold Mailchimp to Bending Spoons for less than a third of what it paid. Momentum gets rewarded; yesterday&#x27;s growth darlings get sold for parts. Via T L D R I T, T L D R A I and T L D R Fintech.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-Where the week landed: chips became the clearest test of who actually sets American policy, while cyberattacks spread from computers into the physical world.
-
-First, the Nvidia saga. Jensen Huang, who left as Nvidia&#x27;s chief executive on the twelfth of November, was reinstated eleven days later after President Trump said he personally lobbied the board. The shares jumped more than thirty per cent, the biggest single-day gain in value for any stock in history. On the same day, Washington blacklisted Megaspeed, the firm accused of channelling Nvidia computing power to China, and by Thursday Senate Democratic leader Chuck Schumer was accusing Huang of breaking export law. Huang faces a House hearing this Tuesday, the first of December. International Intrigue&#x27;s reading is the one to remember: this is a proxy fight between Washington&#x27;s growth-first faction and its security hawks, and with Democrats taking Congress in January, expect more volatility in export rules, not less. Via International Intrigue, The Diff, The Rundown A I and T L D R Hardware.
-
-Second, cyber sabotage gets physical. French intelligence linked an Iranian Revolutionary Guard unit to attacks that warmed supermarket refrigerators across France, and similar attacks hit ten other European countries. By the end of the week, American officials suspected Iranian hackers of up to fifty attacks on tankers across Asia and Europe, and a North Korean campaign had slipped malicious code into more than seven and a half thousand software repositories using stolen GitHub tokens. For anyone advising government or enterprise clients, connected buildings, shipping and open-source software are all now part of the same threat picture. Via T L D R Information Security.
-
-And third, the multilateral system is creaking. COP thirty-one in Turkey ended with no overarching deal for the first time in many years. And the Security Council remains deadlocked on a new United Nations Secretary-General, with António Guterres&#x27;s term ending on the thirty-first of December and the next straw poll expected tomorrow. A world where great powers can veto everything is one where middle powers, Japan, Australia and the Gulf states among them, do more of the actual work. Via International Intrigue and C S I S.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-Where the week landed: the best ideas were all about designing for the return visit, not the big moment.
-
-One idea worth stealing: build communities of commitment. David Spinks argued that the most valuable groups are small circles where you say your commitments out loud, and the same people ask about them next time. Simply announcing a goal can backfire, because being heard feels like progress. Pair that with Creandum&#x27;s Staffan Helgesson, who says much of his firm&#x27;s deal flow comes from small, carefully matched dinners rather than big events, and you have a clear design principle for any founder or community programme: fewer people, the same people, and a reason to come back. Via David Spinks and The V C Corner.
-
-A second idea: give every talk a take-home tool, and every queue a purpose. Every turned each talk from its first conference into a skill file attendees can install in their A I assistant, which solves the old problem that talks are forgotten by Monday. Scan Club argued that queuing has become a social ritual of its own, so design the arrival, with something to see and someone to meet, instead of treating it as dead time. And Priya Parker&#x27;s fifty questions that both a seven-year-old and an eighty-seven-year-old can answer are a ready-made icebreaker for any mixed-seniority room. Via Every, Scan Club and Priya Parker.
-
-And one for marketing: relatable beats clear. A growth firm reviewing user tests found that understanding the message explained only three per cent of people&#x27;s interest, while relating to it explained fifty-eight per cent. Count the sentences about you against the sentences about your customer, and rebalance. Via T L D R Founders.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-The Diff this weekend pointed to a historian, Mark Humphries, who used an A I model to identify the anonymous artist behind a series of centuries-old sketches from the early American fur trade. The trick was not genius but stamina: the clue that cracked it was a detail mentioned in passing by a specialist in a completely different field, the kind of thing a human researcher would only find by reading every scrap of loosely related material. That is what the machines are now good at, and it hints at a more connected, cross-referenced kind of history. In a week dominated by proofs nobody can read, it is a nice reminder that A I can also help us understand the past a little better. Via The Diff.
-
-That&#x27;s the week in review. Thanks for listening to Byte-sized, enjoy the rest of your Sunday, and I&#x27;ll see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-29.mp3</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-29.mp3" length="5248656" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
