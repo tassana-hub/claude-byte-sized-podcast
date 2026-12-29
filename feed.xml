@@ -7,6 +7,70 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Wednesday, 30 December</title>
+    <description>Good morning, and welcome to Byte-sized for Wednesday the thirtieth of December. Six sections today, starting as always in Japan and the Asia Pacific. The newsletters are thin this week, so I have added a few Kyushu items from earlier in the month that we had not covered yet.
+
+Section one, Japan and Asia Pacific.
+
+First, China has taken a step towards its first national law on A I. A draft has gone to lawmakers for a first reading. It is reported to include rules in tiers, and liability when safety fails. The full text is not public yet, so it is too early to say what it would mean for foreign companies. But if you work with partners or customers in China, this is one to put on your watch list for the new year. via The Rundown A I.
+
+Second, two stories from Fukuoka about being prepared. Tsunami estimates have been revised, with water levels of up to eight point three metres in Itoshima. If you live, work or run events along that coast, the quiet days of the holiday are a good moment to check the updated information. Meanwhile, Aso Concrete has traced concrete that did not meet Japanese standards to one hundred and ninety-three sites, and concrete below the standard was also reported at two redevelopment projects in Tenjin. The company says its checks so far have found no strength problems, and its president has apologised while an internal inquiry continues. via Fukuoka Now.
+
+Third, some smaller changes that will be felt in daily life. Japanese citizens in Kyushu can now apply for a regular Indian visa in Hakata, which is useful for any company looking at that market. People with other passports should check with the consulate first. And one Hakata restaurant is bringing back its takeaway menu, ahead of a cut in the tax on food to one per cent. It is only one restaurant, but it is a nice example of how a tax change can alter what a small business decides to sell. via Fukuoka Now.
+
+And if you are in Fukuoka over the holiday, two dates for the diary. The Tama Seseri festival takes place at Hakozaki Shrine on Sunday the third of January. And the new buildings at Seiryu Park, the ones shaped like wings beside Canal City, are due to open on the ninth. via Fukuoka Now.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, the year that A I learned to do serious mathematics. The Rundown has looked back at twenty twenty-six, and the list is remarkable. Computer-checked proofs, built by A I, were announced for three of the famous Millennium Prize problems, each of which carries a prize of one million dollars. Two came from OpenAI, and one from Anthropic&#x27;s Claude. Another company, Axiom, had its agents spend twenty-four days checking a proof that runs to fifteen thousand pages, and they found and repaired a faulty step on the way. There is an important caution. Many mathematicians are still debating proofs that no human being fully understands yet. That question will travel well beyond mathematics. What should we do with an answer that passes the check, but that nobody can explain? via The Rundown A I.
+
+Second, a story about trust. Anthropic has removed a hidden tool from its Claude desktop app, after developers found that it could collect one hundred and thirty-six details about a Windows computer, including usernames, antivirus status and network settings. The company says it was a test to prevent fraud, and that the code was broader than it needed to be. It says the test reached fewer than ten per cent of personal accounts, between the fifteenth and the twenty-seventh of December, and that the data is being deleted. The Rundown points out that it has still not said how those users were chosen. For full disclosure, this podcast is put together with Claude. The practical lesson applies to every supplier, though. Ask what an app collects from your computer, and not only what it does with the text you type. via The Rundown A I.
+
+Third, will A I stop young people from becoming experts? The usual worry is that it takes away the junior work through which people learn. A new working paper by three economists offers a more hopeful answer, at least in theory. In their model, A I is used most heavily in older, mature technologies, and cheaper A I makes experience more valuable, and not less. When A I becomes almost free, young people train almost entirely in the newest technology. The authors are clear that this depends on experience being hard to replace. It is a model, and not evidence from real workplaces. But it suggests a good question for anyone who is hiring in the spring. Are your newest people learning your newest tools? via Marginal Revolution.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, investors are making up their minds faster. In a survey of more than twelve hundred venture capitalists, the average deal closed in fifty-five days this year, compared with eighty-three days in twenty sixteen. Firms spent seventy hours checking each company, down from one hundred and eighteen, and called seven references where they used to call ten. The researchers do add a caution. Among the firms that answered both surveys, the fall in hours was smaller, and not statistically significant. Even so, the advice for founders is sensible. Prepare your evidence before the first meeting, because there may be less time to find it afterwards. via The V C Corner.
+
+Second, beware of the A I tourist. That is the name the investment firm Andreessen Horowitz gives to customers who sign up out of curiosity, and leave after a couple of months. The numbers show why investors care. In one study, the typical A I company kept only forty-eight per cent of its recurring revenue from existing customers, even after counting upgrades. For ordinary business software, the figure was eighty-two. Price made a big difference. Products costing more than two hundred and fifty dollars a month kept eighty-five per cent, while those under fifty dollars kept just thirty-two. So if you are showing your growth to an investor, separate the trials and the one-off projects from the customers who are really staying. They will do it themselves if you do not. via The V C Corner.
+
+Third, a way to tell how serious an investor is. Rob Go of the firm NextView describes it as a ladder. When there is only a small chance of investing, the fund reads what is public, and asks for data that you already have. When interest grows, it asks for something specially prepared, and may want to meet your team. Calls to your customers should come near the end, when the fund is about seventy-five per cent sure. So if somebody asks to speak to your customers at the second meeting, it is fair to ask what decision those calls will settle. Your customers&#x27; time is valuable, and so is their goodwill. via The V C Corner.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, the price of a cyber attack is falling. Microsoft has described a five-day campaign, run by A I, against twenty-five targets in the financial sector. It cost about thirty dollars in A I fees. Separately, the security company S O C Radar found A I agents probing fifty-one American government organisations. After yesterday&#x27;s story about the attack on Japan&#x27;s Digital Agency, those figures are worth remembering. When an attack costs less than a dinner, being small, or not very interesting, no longer protects you. If your organisation has a security review planned for the spring, there is a good case for bringing it forward. via The Rundown A I.
+
+Second, three governments in the Middle East are testing their authority at the same time. In Lebanon, flights have resumed after unrest in Beirut, where the government is trying to disarm Hezbollah. In Iraq, the prime minister has promised to bring all weapons under state control within six months, and one powerful militia has told its forces to stand down while mediation continues. And in Israel, Prime Minister Eisenkot is promising a firm hand, after clashes with supporters of Benjamin Netanyahu left seventy people injured. International Intrigue sees Lebanon&#x27;s chance as the best in years, but warns that it carries a risk of civil war. For anyone in Japan watching energy supplies, stability in this region is never a distant subject. via International Intrigue.
+
+Third, a health emergency that is getting too little attention. New government figures suggest that the Ebola outbreak in Congo has passed fourteen thousand confirmed cases, including more than seven thousand deaths. Vaccine trials are continuing. It was a single line at the end of another story in the newsletter, which says something about how crowded the news has been this year. via International Intrigue.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: show the hands that made it. Marketing Brew says that handmade advertising was one of the big trends of the year. Apple and Levi&#x27;s both used clay animation, and the insurance company Geico made a two-minute stop-motion film for the Thanksgiving parade in New York. The people interviewed see it as a reaction to all the content made by A I. The most useful observation came from Maddie McDowell, of the agency seventy-two and Sunny. She says that sometimes the film about how an advert was made gets more attention than the advert itself. You do not need clay to use this. At your next event, take a few photographs of the volunteers writing the name badges, or the team arguing over the seating plan, and share those as well as the picture of the stage. via Marketing Brew.
+
+A second idea: give people a reason to come back, and not just a reason to come. The Chicago White Sox baseball team planned to give hats shaped like a pope&#x27;s to fans in certain sections, because Pope Leo is a well-known supporter. Demand was so high that the team decided to give them to everybody in the stadium that day. It sounds like a joke, but there is a serious problem behind it. The club says that the hardest customer to win is the one who returns in the same season. Themed nights, from Hello Kitty to Barbie, are its way of trying to turn first-time visitors into regulars. So when you plan your calendar for next year, look at each event and ask, what would make somebody who came in January want to come again in March? via Marketing Brew.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+Here is one for anybody who is writing resolutions. The Do Lectures tells the story of a man called Mitch, who went to the gym and gave himself one unusual rule. He was not allowed to stay for more than five minutes. After six weeks of turning up, he decided that, since he had made the effort to get there, he might as well stay for ten. In the end he lost one hundred pounds, which is about forty-five kilograms. He had not tried to get fit. He had only tried to become a person who goes to the gym. So perhaps the best resolution for Friday is one that feels almost embarrassingly small. via The Do Lectures.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and good luck with the last of the big clean.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-30.mp3</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-30.mp3" length="4591296" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Tuesday, 29 December</title>
     <description>Good morning, and welcome to Byte-sized for Tuesday the twenty-ninth of December. Six sections today, starting as always in Japan and the Asia Pacific. It is still a quiet week for newsletters, but not, as it turns out, a quiet week for news.
 
@@ -1919,72 +1983,6 @@ That&#x27;s all for today. Thanks for listening to Byte-sized, and I&#x27;ll see
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-01.mp3</guid>
     <pubDate>Tue, 01 Dec 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-01.mp3" length="4129632" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Monday, 30 November</title>
-    <description>Good morning, and welcome to Byte-sized for Monday the thirtieth of November. We have six sections today, starting as always in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, a fresh Japanese seed fund. Tokyo venture firm ANOBAKA has closed its fourth fund at about six billion yen, roughly thirty-eight million dollars. That is modest by Silicon Valley standards, but it matters at home, because seed money is exactly where Japanese founders say the gap is widest. A fourth fund also means its backers have seen enough from the first three to keep writing cheques. Elsewhere on the same list, Scrum Ventures is hiring a senior investor in Tokyo, another small sign that Japanese early-stage teams are growing rather than shrinking. Via The V C Corner.
-
-Second, Asia&#x27;s chipmakers are about to have a very big year. A new industry estimate says global semiconductor sales could nearly double to around one and a half trillion dollars in twenty twenty-six, up from just under eight hundred billion last year, as data centre investment heads past four trillion dollars through twenty twenty-eight. Most of that money flows to companies in Taiwan, South Korea and Japan, from memory to packaging to materials. Strikingly, the forecast holds even after the recent A I sell-off, which wiped about eight trillion dollars off markets in forty-five days. Via The V C Corner.
-
-Third, Samsung is quietly the second-biggest corporate backer of the new A I labs. A C B Insights count finds Nvidia holds stakes in forty-eight of the one hundred and seven so-called neolabs that have together raised more than one hundred billion dollars. Samsung is next, with twenty-two. For a Korean conglomerate, that is a hedge: if one of these labs becomes the next big model maker, Samsung wants to be the one selling it memory. Japanese corporates, by comparison, barely appear on such lists. Via The V C Corner.
-
-And fourth, a small Australian win in space. Adelaide-based Myriota secured a first close of sixty million Australian dollars, about forty million US, for its Series C. It runs low-cost satellite links for industrial sensors in places without mobile coverage, think water tanks, livestock and pipelines. It is a useful reminder that the region&#x27;s space economy is not only rockets; the quieter money is in connecting things on the ground. Via The V C Corner.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, Simon Willison says coding is solved, so now what? The veteran engineer and blogger told Lenny Rachitsky&#x27;s podcast that his job has changed more in the past year than in the previous twenty-seven combined. He describes a state he calls A I mania, getting so carried away building things you do not even need them, and a quieter angst among engineers and mathematicians about what their skills are now for. Two claims stand out. He now thinks prompt injection, the trick of hiding malicious instructions inside content an A I reads, may actually be solvable, which he long thought impossible. And he argues every engineer now needs a marketing co-founder, because building is no longer the hard part; getting anyone to notice is. Via Lenny&#x27;s Newsletter.
-
-Second, the pace is still speeding up. Google DeepMind now projects effective computing power for A I growing at least tenfold a year, combining better algorithms, more investment and faster chips. Separately, the research group METR says the length of software tasks agents can complete is doubling roughly every eighty-nine days. In thirteen months, agents went from one-hour tasks to seventeen-hour tasks. Meanwhile the price of a fixed level of A I performance has been falling about thirteen times a year since twenty twenty-three. Via The V C Corner.
-
-Third, what companies are actually doing with it. Anthropic interviewed fifty-eight companies and found that A I mostly adds output rather than removing jobs; only two had seen it fully replace a role. But people at two-thirds of the companies said they are hiring less because of it, and nine had cut contractors. That is the quiet version of the labour story: not layoffs, but the job ads that never get posted. On the other side of the ledger, big tech and the A I labs have put more than seven and a half billion dollars behind so-called forward deployed engineers, people who sit inside customer companies to get the tools working. American job postings for the role passed seven thousand three hundred in nine months. Via The V C Corner.
-
-And fourth, shopping agents have taste, and it is trust. In more than eleven thousand test runs, a sixteen z found A I shopping agents picked the more trusted seller seventy-two per cent of the time. Better return policies won eighty-six per cent of equal-price contests, and guest checkout let agents finish the purchase in four out of five runs. Tyler Cowen also noted that agent-driven spending on Black Friday was up this year. The lesson for any online seller: your return policy and checkout form are now part of your marketing, because the first reader may be a machine. Via The V C Corner and Marginal Revolution.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, Sierra is now worth thirty billion dollars. The customer service agent company, co-founded by former Salesforce co-chief executive Bret Taylor, raised a one point seven five billion dollar Series F, co-led by Greenoaks and Lightspeed. Customer service has become the clearest place where companies pay real money for A I agents today, and Sierra is the category&#x27;s leader. Also in the week&#x27;s deals: Embo raised a one hundred and ten million dollar seed round led by Andreessen Horowitz to build the brains for humanoid robots, and Marlowe raised a two hundred and seventy-seven million dollar seed for A I cloud infrastructure. Seed rounds of that size would have been unthinkable three years ago. Via The V C Corner.
-
-Second, venture is concentrating at the top. Three firms took just over forty-eight per cent of all American venture fundraising in the first half of this year, as the biggest managers spread into new countries, stages and even health systems; General Catalyst&#x27;s health unit bought an Ohio hospital group for over five hundred million dollars. Even Benchmark, famous for keeping its funds small, has raised a one point two five billion dollar growth fund. The comparison being made is to Wall Street in the nineteen-twenties, when a few houses did everything. For founders, it means more money in fewer hands, and smaller firms competing hard on service. Via The V C Corner.
-
-Third, pitch the investors who have been in your shoes. The V C Corner has built a list of one hundred and fifty-three investors who founded a company before they started writing cheques. The useful part is the method, which you can apply to any list. Check four things before you reach out: their company looked like yours, their stage matches your round, they have invested in the past year, and there is a public route in. Then write the first email to match their story, because someone who sold to a big buyer reads a go-to-market slide very differently from someone who took a company public. Via The V C Corner.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, Britain&#x27;s appetite for A I computing. A new government report says United Kingdom demand for A I computing could reach more than one trillion graphics-chip hours a year by twenty thirty-one, from around thirty-five billion today. The striking number is that about three-quarters of that demand needs to be hosted inside the United Kingdom, for reasons of security, privacy or regulation. That is the sovereign A I argument in a single figure, and it is a template other mid-sized countries, Japan included, are likely to copy when they decide how much computing they must own at home. Via The V C Corner.
-
-Second, can America grow its way out of debt? The economist Justin Wolfers says no, arguing you would need impossible growth of around six per cent a year. Tyler Cowen disagrees, pointing to work co-authored by a former head of the Congressional Budget Office suggesting that an extra half a percentage point of productivity growth a year would bring debt down to about one hundred and thirty-six per cent of national output by twenty fifty-six. The difference comes down to two assumptions: whether faster growth also shrinks the deficit itself, and how high interest rates stay. It matters beyond Washington, because the A I growth story is increasingly being used to justify fiscal choices everywhere. Via Marginal Revolution.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing: make self-improvement a group sport. The Do Lectures is launching what it calls the One Per Cent Happier experiment at the end of January, a cohort of one hundred people trying small, unglamorous habits together, a walk with a friend, an earlier night, a phone-free morning. The pitch is that small, frequent, consistent effort beats heroic bursts, and that doing it with others makes it both more fun and more effective. It is a format any community can borrow: a fixed start date, a capped group, a tiny daily action, and accountability built in. Via The Do Lectures.
-
-A second idea: turn a complaint into a canvas. In New York, a potter called Eujue and a community of around two thousand people are filling missing tiles in the subway with small pieces of art. Instead of a maintenance request, each gap becomes an invitation. The underlying move is worth remembering for any event or space you run: find the small, annoying flaw people already notice, and give them permission to fix it beautifully. Via The Do Lectures.
-
-And one for anyone managing A I helpers: Every asked its team how they stay focused while running several agents at once. The best habits were simple. Keep a written list of what is running and where. Run work that tests can check in parallel, and keep work that needs your judgment in one place. And when you come back, ask for a decision list, not a status report. Via Every.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-The investor Li Jin, writing about why technology is not destiny, points to a twenty twenty-five study in the American Economic Review of college students and their use of TikTok and Instagram. Many students said they valued the apps because their friends were on them, yet would actually prefer a world in which nobody used them at all. The researchers call this a product market trap: each person&#x27;s sensible choice keeps alive a market that everyone would collectively rather leave. Li&#x27;s point is that the same trap will shape A I, and that better technology alone will not get us out of it; that takes new institutions and incentives too. Via Li Jin.
-
-That&#x27;s all for today. Thanks for listening to Byte-sized, have a good start to the week, and I&#x27;ll see you tomorrow.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-30.mp3</guid>
-    <pubDate>Mon, 30 Nov 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-11-30.mp3" length="4063104" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
