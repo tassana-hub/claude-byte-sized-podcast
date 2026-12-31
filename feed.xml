@@ -7,6 +7,74 @@
   <description>Ana's daily newsletter digest</description>
   <itunes:author>Ana</itunes:author>
   <item>
+    <title>Byte-sized — Friday, 1 January</title>
+    <description>Good morning, a very happy new year, and welcome to Byte-sized for Friday the first of January, twenty twenty-seven. Six sections today, starting as always in Japan and the Asia Pacific.
+
+Section one, Japan and Asia Pacific.
+
+First, the energy question that Japan carries into the new year. The energy team at C S I S has picked its most important work of twenty twenty-six, and one of the two top commentaries is about Japan. It was written in March, as the war in Iran disrupted shipping, and it looked at how exposed Japan is to trouble in the Strait of Hormuz, and to rising energy costs. The authors explored how the crisis could speed up nuclear power in Japan, deepen energy cooperation with America, and change national security priorities. Nine months later, those are still the right three headings for any conversation about energy policy here. via C S I S.
+
+Second, a date that is now very close. The trade truce between America and China is due to expire on the tenth of January. Ilaria Mazzocco of C S I S says the past year was stable, but that most of the structural problems have not been solved, so tension could return very easily in twenty twenty-seven. Her colleague Scott Kennedy argues that the present arrangement suits Beijing rather well. For companies in Japan that sell to both sides, next week is a good time to ask which of your plans depend on the truce being extended. via C S I S.
+
+Third, an Indian state is making a very large offer to chip companies. Gujarat has launched the second version of its semiconductor policy. It covers design, manufacturing, research, local suppliers and training, with financial aid of up to seventy-five per cent of a project&#x27;s costs, and an electricity subsidy that lasts ten years. We have talked a lot about Kumamoto and Taiwan this month. This is a reminder that the competition for chip factories, and for the people who can run them, is spreading across Asia. via C S I S.
+
+Fourth, a religious ceremony with a political shadow. Mongolia has enthroned an eleven-year-old boy, born in America, as the tenth reincarnation of its most senior Tibetan Buddhist leader. The Dalai Lama helped to select him, and Beijing has urged Mongolia to resist what it calls interference from external forces. Mongolian politicians stayed away from the ceremony, which is understandable in a country that sends about ninety per cent of its exports to China. International Intrigue says the real question is about precedent, because China wants to choose the next Dalai Lama itself. via International Intrigue.
+
+And two practical notes for the holiday. If you are coming back by shinkansen, J R expects the return rush on the Sanyo and Kyushu lines on Sunday the third, and Nozomi trains are reservation only until the fifth. And if you would like a slower kind of travel, the boats in Yanagawa with heated kotatsu tables are running until late February. via Fukuoka Now.
+
+Now, over to A I and tech.
+
+Section two, A I and tech.
+
+First, seven current and former researchers from OpenAI, Anthropic and Meta have given sworn statements in a lawsuit about A I that was brought by four American states. They allege that the laboratories let their safety standards slip in order to move faster. OpenAI and Anthropic dispute that. For full disclosure, this podcast is put together with Claude, which is made by Anthropic. These are claims and not findings, but sworn statements are harder to ignore than posts on social media. With company leaders due to testify in Congress in February, safety looks likely to stay in the news. via The Rundown A I.
+
+Second, A I is being used to check science itself. Scans of about nine million research papers found more than seven hundred containing numbers that look as if a computer made them up. America&#x27;s National Institutes of Health has now promised to send suspected fraud to a federal watchdog, and to take back grant money in proven cases. Seven hundred is a tiny share of nine million, and a suspicious number is not proof. But for universities and funders everywhere, old papers can now be checked at a scale that was not possible before. via The Rundown A I.
+
+Third, why new data centres cannot simply plug in. Among the favourite essays of the year at Works in Progress is one about the queue for electricity. In Texas alone, data centres asking for a connection add up to more than four times the state&#x27;s highest ever level of demand. Many of those requests are speculative, because it costs very little to join the line. In Germany and Britain, a connection can take up to seven years, and in the Netherlands, ten. One hopeful idea is that many data centres would agree to leave the grid for the few hours a year when demand is highest, in return for a faster start. That could be a useful question for any city that is debating a data centre, including some in Kyushu. via Works in Progress.
+
+Fourth, one good question to ask before you give A I a job. How expensive will it be to check the answer? It comes from Nate Grahek, who teaches teams to use these tools. He says it is easy to be delighted by a fifteen-page report, and then remember that you now have to read it. His suggestion is to take one hundred examples that your team has already judged, keep the answers to yourself, and see how well the A I does. After that, you can change your instructions and test them again, without reading everything from the beginning. via The Rundown A I.
+
+Now, over to startups and venture.
+
+Section three, startups and venture.
+
+First, investors do not quite believe their own prices. In a large survey of venture capitalists, eighty-seven per cent said that A I startups are overvalued. And eighty-five per cent said that they invest in them. Meanwhile, the money is going to fewer companies. In the third quarter of last year, the equity platform Carta recorded about forty-nine billion dollars raised, but the number of deals fell by twenty-one per cent. If you are raising money outside the most fashionable group, do not read the big headlines as a sign that it will be easy. Plan for more conversations, and stronger evidence. via The V C Corner.
+
+Second, know what each customer really costs you. A I companies often keep only fifty to sixty per cent of their revenue after the cost of serving customers. For ordinary software, it is eighty to ninety. One survey described an automated task that was budgeted at ten cents each time. It drifted to more than one dollar fifty, because the agent kept trying again. So before you set a price, work out the margin for each customer, including the human checking. And look at what happens on the day when your free cloud credits run out. via The V C Corner.
+
+Third, a bold prediction about a familiar job. S C Moatti, an investor who also runs a community for product leaders, says that by twenty thirty the role of product manager will no longer exist. In its place, companies would look for product builders, meaning one person who can design something, build it, and release it. Figma and Apollo are among those already advertising jobs with that title. Do be a little careful, because the newsletter reporting this was also launching a course for product builders. But the direction is worth noticing, especially for small teams, where one person has always done three jobs. via Aakash Gupta.
+
+Now, over to policy and geopolitics.
+
+Section four, policy and geopolitics.
+
+First, an update on Cuba. President Trump says that his Secretary of State, Marco Rubio, is holding hourly talks with Havana after this week&#x27;s American air strikes. Cuba&#x27;s president insists that the country will not kneel. Analysts at C S I S conclude that the attack does not make a change of government imminent, but that it does make one more likely. International Intrigue adds that most of the world has objected to the strikes, with a few exceptions, including Ukraine and Slovenia. It also offers a warning from Venezuela, that removing a leader does not guarantee freedom afterwards. via International Intrigue and C S I S.
+
+Second, who controls the connection? After reports of restrictions on Ukraine&#x27;s use of Starlink, the satellite internet service, C S I S has been asking what happens when a country&#x27;s defence depends on a commercial network that it does not control. It is a question for every American ally, and not only for armies. Many local governments and companies now see satellite internet as their back-up in a disaster. That can be a very sensible plan. But it is worth asking who could switch it off, and what your second back-up would be. via C S I S.
+
+Third, new unrest in Bangladesh. The former prime minister, Sheikh Hasina, tried and failed to cross back into the country by land from exile in India. It was her first public appearance since twenty twenty-four, and it set off more violence and a wide security crackdown. The government has a difficult balance to find, because a heavy response could give her the sympathy that she needs. If you have suppliers or colleagues there, this is a good day to send a message and ask how they are. via International Intrigue.
+
+Now, over to community, events and marketing.
+
+Section five, community, events and marketing.
+
+One idea worth stealing: sell the wall in small pieces. Shayla Wolfe, an American high school student, wanted to pay for college. She divided her wall into rectangles with tape, gave each one a price from twenty-five to five hundred dollars, and offered them to advertisers on TikTok. At first, nobody noticed. She nearly deleted the video, but her brother told her to leave it up for the night. Now she has added five more walls, and brands like Lyft and the New York Mets have joined in. Think about your next event. A large sponsorship package needs a meeting and an approval. A small square on a shared wall, at a price that a local bakery can afford, might need only a yes. And the finished wall becomes a picture of everybody who supports you. via Marketing Brew.
+
+A second idea: publish something that only you know. In a survey of almost nineteen hundred journalists, forty-seven per cent wanted more data or research from public relations teams, while only twenty-two per cent wanted more press releases. You do not need a research department. If you run a community, you already know which topics fill a room, what time people really arrive, and how many come back. Choose one number, protect people&#x27;s privacy, and share it once a year. It gives a journalist a reason to write to you, and it gives your members something to talk about. via The V C Corner.
+
+Now, over to one interesting thing.
+
+Section six, one interesting thing.
+
+In the north of the Netherlands, there is an ice skating race that almost never happens. The Elfstedentocht, or eleven cities tour, runs for about two hundred kilometres along frozen canals and rivers, and the ice has to be at least fifteen centimetres thick. Since nineteen oh nine, it has been held only fifteen times, and the last was in nineteen ninety-seven. When the winter does turn cold, local ice masters go out to measure, and the whole country catches what they call eleven cities fever. Warmer winters mean that it may never be held again. And yet people still learn to skate, and if the race were announced, tens of thousands would sign up within two days. It is a nice thought for the first of January. You cannot choose when the ice will come, but you can keep your skates ready. via Why Is This Interesting.
+
+That&#x27;s all for today. Thank you for listening to Byte-sized, and I hope that your first dream of the year is a good one.
+</description>
+    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2027-01-01.mp3</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0900</pubDate>
+    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2027-01-01.mp3" length="4804416" type="audio/mpeg"/>
+  </item>
+  <item>
     <title>Byte-sized — Thursday, 31 December</title>
     <description>Good morning, and welcome to Byte-sized for Thursday the thirty-first of December, New Year&#x27;s Eve. Six sections today, starting as always in Japan and the Asia Pacific. There is little fresh Japan news in the newsletters this week, so that part draws on a few Kyushu items from earlier in the month that we had not covered yet.
 
@@ -1917,72 +1985,6 @@ That is all for today. Thanks for listening to Byte-sized, and have a good Thurs
     <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-03.mp3</guid>
     <pubDate>Thu, 03 Dec 2026 06:00:00 +0900</pubDate>
     <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-03.mp3" length="3939840" type="audio/mpeg"/>
-  </item>
-  <item>
-    <title>Byte-sized — Wednesday, 2 December</title>
-    <description>Good morning, and welcome to Byte-sized for Wednesday the second of December. We have six sections today, starting as always in Japan and the Asia Pacific.
-
-Section one, Japan and Asia Pacific.
-
-First, Japan may quietly rewrite the preamble to its arms export rules. Government officials say Tokyo is considering removing the reference to the three non-nuclear principles from the opening of its guidelines on transferring defence equipment abroad. Those principles, no possession, no production and no introduction of nuclear weapons, have been a fixture of post-war policy, so even a change of wording in a preamble will be read closely, at home and in the region. For anyone working with Japan&#x27;s growing defence industry, it is another signal that export policy is still being loosened step by step. Via the C S I S Project on Nuclear Issues.
-
-Second, the Philippines is hedging, and Japan is part of the hedge. A new C S I S report on this year&#x27;s Manila Strategy Forum says the American alliance with the Philippines is enjoying a renaissance, with a new economic corridor on Luzon, a planned four-thousand-acre industrial hub for chips and critical minerals, and the largest ever Balikatan exercises. Those exercises included one thousand four hundred ground troops from Japan&#x27;s Self-Defence Forces, a first. But the authors also note that Manila, faced with a less predictable Washington, is deliberately diversifying its partners, and that promised investment hit record highs this year while actual foreign direct investment fell. Via the C S I S Southeast Asia Program.
-
-Third, Kim Jong Un gets the full red carpet in Beijing. The North Korean leader arrived by armoured train for his first formal state visit to China, three days of tightly scripted talks with Xi Jinping. His earlier trips were all lower-key working visits, so the upgrade in ceremony is being read as a sign of Pyongyang&#x27;s growing leverage, helped by its close ties with Moscow. It comes days after Kim toured nuclear material facilities and called for more weapons, having ignored President Trump&#x27;s offer to meet. Via International Intrigue and C S I S.
-
-And fourth, Papua New Guinea trades Taiwan for Beijing&#x27;s backing. Prime Minister Marape has confirmed he shut Taiwan&#x27;s trade office in Port Moresby to secure China&#x27;s support, ahead of a parliamentary vote on whether to ratify Bougainville&#x27;s twenty nineteen independence referendum. The logic is that China, with a Security Council veto, could block a breakaway Bougainville from joining the United Nations. It is a sharp reminder of how Beijing&#x27;s diplomatic weight is being spent across the Pacific. Via International Intrigue.
-
-Now, over to A I and tech.
-
-Section two, A I and tech.
-
-First, it was pacing day at the frontier labs. Anthropic&#x27;s chief executive, Dario Amodei, revealed that the company has pushed back pretraining of its next model from November to at least January, to harden security and alignment, and is moving more than a hundred staff onto safety work. He also set out the frontier A I law he wants, including a wait of sixty to ninety days before a much more capable model can be used to help build the next one. On the same day, Sam Altman and Greg Brockman published an OpenAI essay calling for industry-wide caps on how far superintelligence can outstrip people, rising only as safety methods prove themselves, and proposing a model&#x27;s perplexity as a rough shared yardstick for capability. Critics, including the former White House A I adviser David Sacks, say the Anthropic proposal is drawn so widely it would catch small startups too, and nobody yet has a plan to bring China along. Via The Rundown A I and T L D R.
-
-Second, the encryption bombshell turns out to be theoretical, for now. After a week of rumours that an A I lab had cracked the encryption that protects online banking, Anthropic published four papers from an internal Claude model. The headline finding is a weakness in one of the new post-quantum encryption schemes, but it only pays off on versions far bigger than anything in use, and it would need a quantum computer that an outside panel of cryptographers called galactic. The practical message for organisations is unchanged but more urgent: hostile actors are already harvesting encrypted data to unlock later, so build systems that can swap encryption methods quickly. Via The Rundown A I and International Intrigue.
-
-Third, the model market is shifting under our feet. For the first time this year, users of OpenRouter, a popular marketplace for A I models, spent more on Google&#x27;s models than on Anthropic&#x27;s in a single day, with Google the top model maker overall. Meanwhile the coding tool Cursor has been renamed Grok Build, with SpaceX&#x27;s own terminal coding tool now running on Cursor&#x27;s software, and users told to tag the new name from the seventh of December. The lesson for anyone choosing tools is that vendor loyalty is cheap and switching is easy. Via T L D R A I.
-
-And fourth, Amazon comes for the office suite, while finance chiefs come for headcount. At its annual cloud conference, Amazon Web Services launched Quick Docs, Quick Sheets and Quick Slides, where people and A I agents edit the same files, make tracked changes and respond to comments. And a Gartner survey found fifty-four per cent of finance executives plan to pay for higher A I spending next year by cutting administrative costs and headcount. Gartner warns that cutting staff before A I workflows actually work could create bottlenecks and wipe out the returns. Via T L D R I T.
-
-Now, over to startups and venture.
-
-Section three, startups and venture.
-
-First, Ramp lands in Europe with a very big chequebook. The American spend management company went live in the United Kingdom in September and recently raised one point eight five billion dollars at a sixty billion dollar valuation, more than ten times the peak valuation of Pleo, one of Europe&#x27;s biggest players. Its vice president for international expansion told Sifted that more European acquisitions are possible, never say never. Elsewhere in fintech, Starling&#x27;s chief financial officer, Declan Ferguson, is set to become chief executive in the new year. Via Sifted.
-
-Second, Britain&#x27;s seed investors are vanishing. New research from the venture firm Antler finds the number of investors regularly backing British seed-stage startups has almost halved since twenty twenty-two, as pioneers moved up to bigger cheques and overseas funds pulled back. Unlike France and Germany, the U K has not grown a new generation of seed funds to replace them. At the other end of the market, the quantum chip startup Riverlane raised one hundred and forty million dollars at a one point two billion dollar valuation, with Nvidia and A M D among the backers. Via Sifted.
-
-And third, the Revolut mafia is real. An analysis of nearly two thousand former Revolut staff found ninety-seven now run companies they started after leaving, eighty-five companies in all, and seventy-four of those founders started up in twenty twenty-three or later. About one in ten former heads, directors and vice presidents became founders, against fewer than three in a hundred engineers. It is a useful reminder for any ecosystem, Tokyo included: a fast-growing scale-up is also a founder factory, and its alumni are a pipeline worth tracking. Via Sifted.
-
-Now, over to policy and geopolitics.
-
-Section four, policy and geopolitics.
-
-First, why the H two hundred still matters. Nvidia&#x27;s acting chief executive has said the company will stop selling its H two hundred chips to China altogether, effectively ending a licensing deal that had cleared hundreds of thousands of sales. The H two hundred is no longer Nvidia&#x27;s best chip, but it pairs fast memory with Nvidia&#x27;s software ecosystem, two things China&#x27;s domestic chipmakers still struggle to match at scale, with a reported two to three year lag in high-bandwidth memory. The sharp point in the analysis: by cutting China off completely, Washington and Nvidia may have handed Huawei and its peers the one thing they needed most, a captive market with no alternatives. Via Why Is This Interesting.
-
-Second, the industrial policy arms race. A new C S I S report, More Red Ink, documents how China&#x27;s spending on subsidies, tax breaks, cheap credit, state funds and procurement kept growing from twenty nineteen to twenty twenty-four, and argues it has pushed others into a spending race of their own. Seven economies have accelerated their industrial policy spending, including Japan, South Korea, Taiwan, Germany, France, Brazil and the United States. The report comes with a calculator for estimating spending, and is launched at an online event on the eighth of December. For conversations with government or enterprise people, this is the frame: the question is no longer whether to subsidise, but how to stop the race escalating. Via C S I S.
-
-And third, the A I cyber wave keeps rolling. Ghana&#x27;s central bank has put temporary daily caps on cash and mobile money withdrawals after weekend cyber attacks, reportedly involving swarms of A I agents, disrupted digital payments, in a country that moves around three hundred billion dollars a year through mobile money. Canada says it has detected A I-enabled attacks and taken some systems offline, and Benedict Evans notes banks worldwide scrambling to patch decades of old code, alongside outages at Britain&#x27;s benefits system and a reported breach of a United States Air Force radar and satellite system. Via International Intrigue and Benedict Evans.
-
-Now, over to community, events and marketing.
-
-Section five, community, events and marketing.
-
-One idea worth stealing: give away the do-it-yourself version of your paid programme. David Spinks is currently selling places on a facilitated mastermind for creators, and at the same time he has published a free kit for running a peer-led mastermind without him: how to pick members, how to run a session, the group agreements and the templates. His reasoning is that some people want a facilitator to hold the room, and others want to hand-pick trusted peers or cannot afford a paid group. Giving away the playbook builds trust, widens the funnel, and makes the paid version the obvious upgrade for those who want it. Via David Spinks.
-
-And a second idea: put the people behind your programme on stage. The C M X community awards received more than three hundred nominations this year, up from two hundred and ten, and the organisers are using the run-up to voting to publish a series called People Behind the Programs, short profiles of community professionals, including several of the judges. One profile follows a former art teacher who began by answering two questions a week in a user forum and is now a senior community strategist. If you run a community or an event series, profiling your volunteers and judges turns an announcement into a reason for people to come back. Via C M X.
-
-Now, over to one interesting thing.
-
-Section six, one interesting thing.
-
-The supermarket was an invention, and it began in a copper-mining town. On the seventh of February nineteen twelve, a grocer in Butte, Montana, opened the Marketeria, where customers picked up a basket, chose goods from low shelves and paid at a checkout, instead of asking a clerk to fetch everything. Self-service needed whole new practices, from price marking to pre-packaged national brands, and it made shoppers responsible for their own choices. And, as a nineteen forty-three study of segregation in the American South recorded, it had an unexpected social effect: in a store where everyone served themselves, Black customers no longer had to wait until every white customer had been served first. Via Works in Progress.
-
-That&#x27;s all for today. Thanks for listening to Byte-sized, and have a good Wednesday.
-</description>
-    <guid>https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-02.mp3</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
-    <enclosure url="https://tassana-hub.github.io/claude-byte-sized-podcast/episodes/2026-12-02.mp3" length="4351680" type="audio/mpeg"/>
   </item>
 </channel>
 </rss>
